@@ -12,7 +12,11 @@ private val cache = HashMap<Pair<Boolean, String>, String?>()
 
 internal fun mapLayersAssetName(dark: Boolean, language: String): String {
     val theme = if (dark) "dark" else "light"
-    return if (language == "en") "map-layers-$theme-en.json" else "map-layers-$theme.json"
+    return when (language) {
+        "en" -> "map-layers-$theme-en.json"
+        "pt" -> "map-layers-$theme-pt.json"
+        else -> "map-layers-$theme.json"
+    }
 }
 
 /**
@@ -33,7 +37,7 @@ fun readMapLayersAsset(context: Context, dark: Boolean): String? {
     }
     val name = mapLayersAssetName(dark, language)
     val result = readAsset(context, name)
-        ?: if (language == "en") readAsset(context, mapLayersAssetName(dark, "es")) else null
+        ?: if (language == "en" || language == "pt") readAsset(context, mapLayersAssetName(dark, "es")) else null
     synchronized(cacheLock) { cache[key] = result }
     return result
 }

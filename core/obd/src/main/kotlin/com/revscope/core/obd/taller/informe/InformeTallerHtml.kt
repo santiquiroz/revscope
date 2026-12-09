@@ -228,7 +228,8 @@ object InformeTallerHtml {
         "${LocaleNumbers.decimal(valor, if (unidad == "V") 2 else 1, resolver.locale)} $unidad".trim() // i18n-ignore
 
     private fun fecha(instante: Long, resolver: StringResolver): String {
-        val pattern = if (resolver.locale.language == "es") "d 'de' MMMM 'de' yyyy, HH:mm" else "MMM d, yyyy, h:mm a" // i18n-ignore
+        val usaDeMes = resolver.locale.language == "es" || resolver.locale.language == "pt"
+        val pattern = if (usaDeMes) "d 'de' MMMM 'de' yyyy, HH:mm" else "MMM d, yyyy, h:mm a" // i18n-ignore
         return DateTimeFormatter.ofPattern(pattern, resolver.locale).format(
             Instant.ofEpochMilli(instante).atZone(ZoneId.systemDefault()),
         )

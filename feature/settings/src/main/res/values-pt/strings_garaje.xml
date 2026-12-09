@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_fuel_regular_price">Preço do comum por galão (%1$s)</string>
+    <string name="settings_fuel_premium_price">Preço do premium por galão (%1$s)</string>
+    <string name="settings_fuel_diesel_price">Preço do diesel por galão (%1$s)</string>
+    <string name="settings_fuel_regular_price_liter">Preço do comum por litro (%1$s)</string>
+    <string name="settings_fuel_premium_price_liter">Preço do premium por litro (%1$s)</string>
+    <string name="settings_fuel_diesel_price_liter">Preço do diesel por litro (%1$s)</string>
+    <string name="settings_fuel_price_description">O tipo de combustível do veículo ativo determina o preço usado para estimar o custo de cada viagem. Não há atualmente um feed oficial online do data.gov.co com preços municipais de gasolina/diesel (veja o código para detalhes) — ajuste isto manualmente conforme o seu posto.</string>
+    <string name="settings_fuel_price_hint">Informe o que você paga no seu posto.</string>
+    <string name="settings_fuel_price_invalid">Informe preços maiores que zero ou deixe em branco</string>
+</resources>

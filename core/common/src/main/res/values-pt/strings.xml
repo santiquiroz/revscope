@@ -1,0 +1,7 @@
+<resources>
+    <string name="common_csv_export_failed">Não foi possível exportar o arquivo CSV</string>
+    <string name="common_csv_export_title">Exportar CSV</string>
+    <string name="common_share_file_title">Compartilhar arquivo</string>
+    <string name="common_file_share_failed">Não foi possível compartilhar o arquivo</string>
+    <string name="common_cleartext_blocked">O Android bloqueia http:// fora deste celular: use https (por exemplo, um proxy com certificado) ou um túnel</string>
+</resources>

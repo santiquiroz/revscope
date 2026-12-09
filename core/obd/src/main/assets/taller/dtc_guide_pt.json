@@ -1,0 +1,1910 @@
+{
+  "version": 1,
+  "fuenteDescripciones": "SAE J2012 (descrições genéricas dos códigos P0xxx)",
+  "aviso": "Orientação geral, não é o procedimento do fabricante",
+  "codigos": [
+    {
+      "codigo": "P0105",
+      "titulo": "Circuito do sensor de pressão absoluta do coletor (MAP) / pressão barométrica: falha no circuito",
+      "sistema": "MAP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Conector do MAP solto ou corroído",
+        "Fio de sinal, de referência ou de massa interrompido",
+        "Sensor MAP com defeito",
+        "Falha na referência de 5 V compartilhada com outros sensores (TPS)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique se há corrosão e pinos soltos ou tortos; limpe com limpa-contatos elétricos e meça novamente."
+        },
+        {
+          "paso": "Meça referência, massa e sinal no conector",
+          "detalle": "Com a ignição ligada, o esperado é ≈5 V na referência e ≈0 V na massa (valores típicos). Com o motor desligado, o sinal deve ser proporcional à pressão barométrica.",
+          "accion": "MULTIMETRO:MAP"
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado e a ignição ligada, o MAP deve indicar um valor próximo da pressão atmosférica local.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motores monocilíndricos, o vácuo do coletor pulsa com força: as leituras do MAP oscilam mais com o motor em funcionamento do que em um carro, o que é normal."
+      ],
+      "relacionados": [
+        "P0106",
+        "P0107",
+        "P0108",
+        "P0109"
+      ]
+    },
+    {
+      "codigo": "P0106",
+      "titulo": "Circuito do sensor de pressão absoluta do coletor (MAP) / pressão barométrica: faixa ou desempenho",
+      "sistema": "MAP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Mangueira de vácuo rachada, solta ou obstruída",
+        "Vazamento de ar no coletor ou no corpo de borboleta",
+        "Sensor MAP descalibrado ou com defeito",
+        "Problema mecânico que afeta o vácuo (válvulas ou compressão)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado e a ignição ligada, o MAP deve indicar um valor próximo da pressão atmosférica local.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Inspecione a conexão de vácuo",
+          "detalle": "Se o sensor usa mangueira, verifique se ela não está rachada, dobrada ou solta e se não há água nem óleo em seu interior."
+        },
+        {
+          "paso": "Meça referência, massa e sinal no conector",
+          "detalle": "Com a ignição ligada, o esperado é ≈5 V na referência e ≈0 V na massa (valores típicos). Com o motor desligado, o sinal deve ser proporcional à pressão barométrica.",
+          "accion": "MULTIMETRO:MAP"
+        },
+        {
+          "paso": "Procure vazamentos de ar",
+          "detalle": "Com o motor em marcha lenta, verifique as abraçadeiras e a conexão do corpo de borboleta com o coletor."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "A ECU compara o MAP com a posição da borboleta e as RPM. Uma divergência prolongada pode gerar este código mesmo com o circuito íntegro."
+      ],
+      "relacionados": [
+        "P0105",
+        "P0107",
+        "P0108",
+        "P0109"
+      ]
+    },
+    {
+      "codigo": "P0107",
+      "titulo": "Circuito do sensor de pressão absoluta do coletor (MAP) / pressão barométrica: sinal baixo",
+      "sistema": "MAP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Fio de sinal em curto com a massa ou rompido",
+        "Referência de 5 V ausente ou baixa",
+        "Conector do MAP desconectado ou corroído",
+        "Sensor MAP com defeito"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique se há corrosão e pinos soltos ou tortos; limpe com limpa-contatos elétricos e meça novamente."
+        },
+        {
+          "paso": "Meça referência, massa e sinal no conector",
+          "detalle": "Com a ignição ligada, o esperado é ≈5 V na referência e ≈0 V na massa (valores típicos). Com o motor desligado, o sinal deve ser proporcional à pressão barométrica.",
+          "accion": "MULTIMETRO:MAP"
+        },
+        {
+          "paso": "Verifique se o TPS também está com defeito",
+          "detalle": "Se houver também um código do TPS, suspeite da referência de 5 V compartilhada ou da massa do sensor."
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado e a ignição ligada, o MAP deve indicar um valor próximo da pressão atmosférica local.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "O MAP e o TPS costumam compartilhar a referência de 5 V: um curto em um sensor pode afetar o outro."
+      ],
+      "relacionados": [
+        "P0105",
+        "P0106",
+        "P0108",
+        "P0109",
+        "P0122"
+      ]
+    },
+    {
+      "codigo": "P0108",
+      "titulo": "Circuito do sensor de pressão absoluta do coletor (MAP) / pressão barométrica: sinal alto",
+      "sistema": "MAP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Massa do sensor interrompida ou com resistência",
+        "Sinal em curto com a referência de 5 V ou com 12 V",
+        "Mangueira de vácuo desconectada (o sensor sempre vê a pressão atmosférica)",
+        "Sensor MAP com defeito"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione a conexão de vácuo",
+          "detalle": "Se o sensor usa mangueira, verifique se ela não está rachada, dobrada ou solta e se não há água nem óleo em seu interior."
+        },
+        {
+          "paso": "Meça referência, massa e sinal no conector",
+          "detalle": "Com a ignição ligada, o esperado é ≈5 V na referência e ≈0 V na massa (valores típicos). Com o motor desligado, o sinal deve ser proporcional à pressão barométrica.",
+          "accion": "MULTIMETRO:MAP"
+        },
+        {
+          "paso": "Meça a massa em relação ao negativo da bateria",
+          "detalle": "Com a ignição ligada, o esperado é ≈0 V (valor típico); uma leitura maior indica resistência na conexão de massa.",
+          "accion": "MULTIMETRO:MAP"
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado e a ignição ligada, o MAP deve indicar um valor próximo da pressão atmosférica local.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0105",
+        "P0106",
+        "P0107",
+        "P0109",
+        "P0123"
+      ]
+    },
+    {
+      "codigo": "P0109",
+      "titulo": "Circuito do sensor de pressão absoluta do coletor (MAP) / pressão barométrica: intermitente",
+      "sistema": "MAP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Mau contato no conector ou nos terminais",
+        "Fiação desgastada que entra em curto ao esterçar o guidão ou com a vibração",
+        "Sensor MAP com defeito intermitente"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique se há corrosão e pinos soltos ou tortos; limpe com limpa-contatos elétricos e meça novamente."
+        },
+        {
+          "paso": "Movimente o chicote enquanto observa a leitura",
+          "detalle": "Com o motor desligado e a ignição ligada, movimente com cuidado a fiação e o guidão: a leitura do MAP deve permanecer estável."
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado e a ignição ligada, o MAP deve indicar um valor próximo da pressão atmosférica local.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Na moto, o chicote passa perto da direção e do motor: a vibração e o calor podem soltar os terminais com o tempo."
+      ],
+      "relacionados": [
+        "P0105",
+        "P0106",
+        "P0107",
+        "P0108"
+      ]
+    },
+    {
+      "codigo": "P0110",
+      "titulo": "Circuito do sensor 1 de temperatura do ar de admissão (IAT): falha no circuito",
+      "sistema": "IAT",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Conector do IAT solto ou corroído",
+        "Fio interrompido ou em curto",
+        "Sensor IAT com defeito"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios desgastados perto da caixa do filtro de ar."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:IAT"
+        },
+        {
+          "paso": "Compare o IAT com a temperatura ambiente a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o IAT deve estar próximo da temperatura ambiente e da temperatura do motor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em algumas motos, o IAT e o MAP formam um único sensor: consulte o catálogo de peças do modelo antes de comprar a reposição."
+      ],
+      "relacionados": [
+        "P0111",
+        "P0112",
+        "P0113",
+        "P0114"
+      ]
+    },
+    {
+      "codigo": "P0111",
+      "titulo": "Circuito do sensor 1 de temperatura do ar de admissão (IAT): faixa ou desempenho",
+      "sistema": "IAT",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Sensor IAT descalibrado",
+        "Sensor posicionado perto de uma fonte de calor (motor ou escapamento)",
+        "Mau contato que afeta a resistência"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Compare o IAT com a temperatura ambiente a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o IAT deve estar próximo da temperatura ambiente e da temperatura do motor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:IAT"
+        },
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios desgastados perto da caixa do filtro de ar."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "O ar sob o tanque esquenta bastante quando a moto está parada e quente: faça essa comparação com o motor frio."
+      ],
+      "relacionados": [
+        "P0110",
+        "P0112",
+        "P0113",
+        "P0114"
+      ]
+    },
+    {
+      "codigo": "P0112",
+      "titulo": "Circuito do sensor 1 de temperatura do ar de admissão (IAT): sinal baixo",
+      "sistema": "IAT",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Fio de sinal em curto com a massa",
+        "Sensor IAT em curto interno",
+        "Umidade no conector"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios desgastados perto da caixa do filtro de ar."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:IAT"
+        },
+        {
+          "paso": "Compare o IAT com a temperatura ambiente a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o IAT deve estar próximo da temperatura ambiente e da temperatura do motor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Um sinal baixo em um sensor de temperatura NTC é interpretado como temperatura muito alta."
+      ],
+      "relacionados": [
+        "P0110",
+        "P0111",
+        "P0113",
+        "P0114"
+      ]
+    },
+    {
+      "codigo": "P0113",
+      "titulo": "Circuito do sensor 1 de temperatura do ar de admissão (IAT): sinal alto",
+      "sistema": "IAT",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Sensor IAT desconectado",
+        "Fio de sinal ou de massa interrompido",
+        "Sensor IAT com defeito (circuito aberto)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios desgastados perto da caixa do filtro de ar."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:IAT"
+        },
+        {
+          "paso": "Compare o IAT com a temperatura ambiente a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o IAT deve estar próximo da temperatura ambiente e da temperatura do motor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Um sinal alto em um sensor NTC é interpretado como temperatura muito baixa (por exemplo, −40 °C), o que geralmente indica circuito aberto."
+      ],
+      "relacionados": [
+        "P0110",
+        "P0111",
+        "P0112",
+        "P0114"
+      ]
+    },
+    {
+      "codigo": "P0114",
+      "titulo": "Circuito do sensor 1 de temperatura do ar de admissão (IAT): intermitente",
+      "sistema": "IAT",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Mau contato no conector",
+        "Fio desgastado que entra em curto com a vibração",
+        "Sensor IAT com defeito intermitente"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios desgastados perto da caixa do filtro de ar."
+        },
+        {
+          "paso": "Movimente o chicote enquanto observa a leitura",
+          "detalle": "Com a ignição ligada, movimente a fiação do sensor: a leitura de temperatura deve permanecer estável."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:IAT"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0110",
+        "P0111",
+        "P0112",
+        "P0113"
+      ]
+    },
+    {
+      "codigo": "P0115",
+      "titulo": "Circuito do sensor 1 de temperatura do motor (ECT): falha no circuito",
+      "sistema": "ECT",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Conector do sensor solto ou corroído",
+        "Fio interrompido ou em curto",
+        "Sensor de temperatura com defeito"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios danificados pelo calor do motor."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:ECT"
+        },
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o ECT e o IAT devem estar próximos. Uma diferença maior que ≈5 °C (valor típico) indica defeito no sensor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos arrefecidas a ar, este sensor geralmente mede a temperatura do cabeçote ou do óleo, não a do líquido de arrefecimento.",
+        "Sem uma leitura de temperatura confiável, a ECU enriquece a mistura e a partida a frio fica difícil."
+      ],
+      "relacionados": [
+        "P0116",
+        "P0117",
+        "P0118",
+        "P0119"
+      ]
+    },
+    {
+      "codigo": "P0116",
+      "titulo": "Circuito do sensor 1 de temperatura do motor (ECT): faixa ou desempenho",
+      "sistema": "ECT",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Sensor descalibrado (a leitura difere da temperatura real)",
+        "Válvula termostática presa aberta ou ausente em motos arrefecidas a líquido",
+        "Mau contato que afeta a resistência"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o ECT e o IAT devem estar próximos. Uma diferença maior que ≈5 °C (valor típico) indica defeito no sensor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Observe a subida da temperatura durante o aquecimento",
+          "detalle": "A temperatura do motor deve subir de forma constante nos primeiros minutos em marcha lenta, sem picos."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:ECT"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos arrefecidas a ar, este sensor geralmente mede a temperatura do cabeçote ou do óleo, não a do líquido de arrefecimento."
+      ],
+      "relacionados": [
+        "P0115",
+        "P0117",
+        "P0118",
+        "P0119"
+      ]
+    },
+    {
+      "codigo": "P0117",
+      "titulo": "Circuito do sensor 1 de temperatura do motor (ECT): sinal baixo",
+      "sistema": "ECT",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Fio de sinal em curto com a massa",
+        "Sensor em curto interno",
+        "Umidade ou corrosão no conector"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios danificados pelo calor do motor."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:ECT"
+        },
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o ECT e o IAT devem estar próximos. Uma diferença maior que ≈5 °C (valor típico) indica defeito no sensor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Um sinal baixo em um sensor NTC é interpretado como motor superaquecido: a ECU pode empobrecer a mistura com o motor frio."
+      ],
+      "relacionados": [
+        "P0115",
+        "P0116",
+        "P0118",
+        "P0119"
+      ]
+    },
+    {
+      "codigo": "P0118",
+      "titulo": "Circuito do sensor 1 de temperatura do motor (ECT): sinal alto",
+      "sistema": "ECT",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Sensor desconectado",
+        "Fio de sinal ou de massa interrompido",
+        "Sensor com defeito (circuito aberto)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios danificados pelo calor do motor."
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:ECT"
+        },
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão a frio",
+          "detalle": "Depois que a moto ficar desligada por várias horas, o ECT e o IAT devem estar próximos. Uma diferença maior que ≈5 °C (valor típico) indica defeito no sensor.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Um sinal alto em um sensor NTC é interpretado como motor extremamente frio (por exemplo, −40 °C): a ECU enriquece a mistura em excesso e a moto pode afogar."
+      ],
+      "relacionados": [
+        "P0115",
+        "P0116",
+        "P0117",
+        "P0119"
+      ]
+    },
+    {
+      "codigo": "P0119",
+      "titulo": "Circuito do sensor 1 de temperatura do motor (ECT): intermitente ou errático",
+      "sistema": "ECT",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Mau contato no conector",
+        "Fio desgastado ou danificado pelo calor que falha com a vibração ou com o calor",
+        "Sensor com defeito intermitente"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique se há corrosão, pinos soltos ou fios danificados pelo calor do motor."
+        },
+        {
+          "paso": "Movimente o chicote enquanto observa a leitura",
+          "detalle": "Com a ignição ligada, movimente a fiação do sensor: a leitura de temperatura deve permanecer estável."
+        },
+        {
+          "paso": "Acompanhe o aquecimento com o teste guiado",
+          "detalle": "O teste de partida a frio registra a temperatura desde a ignição ligada até o motor aquecer e sinaliza saltos maiores que 5 °C em menos de 1 s (limite típico).",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Meça o sensor com um multímetro",
+          "detalle": "Em um sensor de dois fios, o sinal depende da temperatura; compare com a tabela do manual de serviço do modelo.",
+          "accion": "MULTIMETRO:ECT"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos arrefecidas a ar, este sensor geralmente mede a temperatura do cabeçote ou do óleo, não a do líquido de arrefecimento."
+      ],
+      "relacionados": [
+        "P0115",
+        "P0116",
+        "P0117",
+        "P0118"
+      ]
+    },
+    {
+      "codigo": "P0120",
+      "titulo": "Circuito do sensor/interruptor de posição da borboleta/pedal 'A': falha no circuito",
+      "sistema": "TPS",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Conector do TPS solto ou corroído",
+        "Fio de sinal, de referência ou de massa interrompido",
+        "Sensor defeituoso ou não equivalente ao original",
+        "Falha na referência de 5 V compartilhada com outros sensores (MAP)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique corrosão e pinos tortos ou folgados; limpe com limpa-contatos elétricos."
+        },
+        {
+          "paso": "Meça o conector com um multímetro",
+          "detalle": "O esperado é referência ≈5 V, massa ≈0 V e sinal crescendo de forma contínua (valores típicos).",
+          "accion": "MULTIMETRO:TPS"
+        },
+        {
+          "paso": "Execute a varredura guiada do TPS",
+          "detalle": "Percorra as posições fechada, meia abertura, totalmente aberta e fechada, com o motor desligado e a ignição ligada.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Confirme que o TPS instalado é a peça original correta",
+          "detalle": "Compare o código da peça com o indicado para este modelo (Informações do modelo)."
+        },
+        {
+          "paso": "Apague o código e reaprenda a marcha lenta",
+          "detalle": "Siga o procedimento do manual de serviço do modelo.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com ECUs que expõem poucos PIDs (K-line, por exemplo Delphi MT05), a posição aparece como porcentagem da referência de 5 V: ≈10% fechada e ≈90% totalmente aberta são valores típicos de um TPS em bom estado.",
+        "Um TPS genérico pode encaixar no corpo de borboleta sem ser equivalente ao original."
+      ],
+      "relacionados": [
+        "P0121",
+        "P0122",
+        "P0123",
+        "P0124"
+      ]
+    },
+    {
+      "codigo": "P0121",
+      "titulo": "Circuito do sensor/interruptor de posição da borboleta/pedal 'A': faixa ou desempenho",
+      "sistema": "TPS",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Trilha do sensor desgastada (pontos mortos ou picos ao longo do curso)",
+        "Sensor não equivalente ao original (curva de resposta diferente)",
+        "Batente do acelerador ou marcha lenta mal regulados",
+        "Mau contato afetando o sinal"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute a varredura guiada do TPS",
+          "detalle": "Percorra as posições fechada, meia abertura, totalmente aberta e fechada, com o motor desligado e a ignição ligada.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Confirme que o TPS instalado é a peça original correta",
+          "detalle": "Compare o código da peça com o indicado para este modelo (Informações do modelo)."
+        },
+        {
+          "paso": "Meça o conector com um multímetro",
+          "detalle": "O esperado é referência ≈5 V, massa ≈0 V e sinal crescendo de forma contínua (valores típicos).",
+          "accion": "MULTIMETRO:TPS"
+        },
+        {
+          "paso": "Inspecione o batente e o cabo do acelerador",
+          "detalle": "A borboleta deve fechar totalmente e o cabo deve ter uma pequena folga."
+        },
+        {
+          "paso": "Apague o código e reaprenda a marcha lenta",
+          "detalle": "Siga o procedimento do manual de serviço do modelo.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com ECUs que expõem poucos PIDs (K-line, por exemplo Delphi MT05), a posição aparece como porcentagem da referência de 5 V: ≈10% fechada e ≈90% totalmente aberta são valores típicos de um TPS em bom estado.",
+        "A ECU compara a posição da borboleta com a rotação (RPM) e o MAP: um sinal incoerente com a carga do motor pode gerar este código."
+      ],
+      "relacionados": [
+        "P0120",
+        "P0122",
+        "P0123",
+        "P0124"
+      ]
+    },
+    {
+      "codigo": "P0122",
+      "titulo": "Circuito do sensor/interruptor de posição da borboleta/pedal 'A': sinal baixo",
+      "sistema": "TPS",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Sensor defeituoso ou não equivalente ao original (por exemplo, uma peça genérica com curva de resposta diferente)",
+        "Mau contato no conector ou nos terminais (corrosão ou pinos folgados)",
+        "Referência de 5 V baixa ou massa resistiva (compartilhada com outros sensores, como o MAP)",
+        "Fio de sinal em curto com a massa ou rompido",
+        "Pinagem incorreta em sensor não original"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Confirme que o TPS instalado é a peça original correta",
+          "detalle": "Compare o código da peça com o indicado para este modelo (Informações do modelo)."
+        },
+        {
+          "paso": "Execute a varredura guiada do TPS",
+          "detalle": "Percorra as posições fechada, meia abertura, totalmente aberta e fechada, com o motor desligado e a ignição ligada.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Meça o conector com um multímetro",
+          "detalle": "O esperado é referência ≈5 V, massa ≈0 V e sinal crescendo de forma contínua (valores típicos).",
+          "accion": "MULTIMETRO:TPS"
+        },
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique corrosão e pinos tortos ou folgados; limpe com limpa-contatos elétricos."
+        },
+        {
+          "paso": "Se não for original, verifique a pinagem com um ohmímetro",
+          "detalle": "O cursor (resistência variável) deve ligar ao fio de sinal."
+        },
+        {
+          "paso": "Meça novamente após corrigir a falha",
+          "detalle": "Repita a varredura: o sinal deve cobrir quase toda a faixa (tipicamente ≈10% a ≈90%).",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Apague o código e reaprenda a marcha lenta",
+          "detalle": "Siga o procedimento do manual de serviço do modelo.",
+          "accion": "DTC:BORRAR"
+        },
+        {
+          "paso": "Teste com o motor frio",
+          "detalle": "No dia seguinte, execute o teste guiado de partida a frio.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com ECUs que expõem poucos PIDs (K-line, por exemplo Delphi MT05), a posição aparece como porcentagem da referência de 5 V: ≈10% fechada e ≈90% totalmente aberta são valores típicos de um TPS em bom estado.",
+        "Um TPS genérico pode encaixar no corpo de borboleta sem ser equivalente ao original.",
+        "Se a referência e a massa estiverem corretas, mas o sinal permanecer baixo em todo o curso, mesmo subindo de forma contínua, suspeite do sensor ou do conector."
+      ],
+      "relacionados": [
+        "P0120",
+        "P0121",
+        "P0123",
+        "P0124"
+      ]
+    },
+    {
+      "codigo": "P0123",
+      "titulo": "Circuito do sensor/interruptor de posição da borboleta/pedal 'A': sinal alto",
+      "sistema": "TPS",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Massa do sensor aberta ou resistiva",
+        "Sinal em curto com a referência de 5 V",
+        "Sensor defeituoso ou não equivalente ao original",
+        "Pinagem incorreta em sensor não original"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute a varredura guiada do TPS",
+          "detalle": "Percorra as posições fechada, meia abertura, totalmente aberta e fechada, com o motor desligado e a ignição ligada.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Meça o conector com um multímetro",
+          "detalle": "O esperado é referência ≈5 V, massa ≈0 V e sinal crescendo de forma contínua (valores típicos).",
+          "accion": "MULTIMETRO:TPS"
+        },
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique corrosão e pinos tortos ou folgados; limpe com limpa-contatos elétricos."
+        },
+        {
+          "paso": "Se não for original, verifique a pinagem com um ohmímetro",
+          "detalle": "O cursor (resistência variável) deve ligar ao fio de sinal."
+        },
+        {
+          "paso": "Apague o código e reaprenda a marcha lenta",
+          "detalle": "Siga o procedimento do manual de serviço do modelo.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com ECUs que expõem poucos PIDs (K-line, por exemplo Delphi MT05), a posição aparece como porcentagem da referência de 5 V: ≈10% fechada e ≈90% totalmente aberta são valores típicos de um TPS em bom estado.",
+        "Um TPS genérico pode encaixar no corpo de borboleta sem ser equivalente ao original."
+      ],
+      "relacionados": [
+        "P0120",
+        "P0121",
+        "P0122",
+        "P0124"
+      ]
+    },
+    {
+      "codigo": "P0124",
+      "titulo": "Circuito do sensor/interruptor de posição da borboleta/pedal 'A': intermitente",
+      "sistema": "TPS",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Trilha do sensor desgastada em uma região",
+        "Mau contato no conector sob vibração",
+        "Fio esfolado perto da direção ou do motor"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute a varredura guiada do TPS",
+          "detalle": "Percorra as posições fechada, meia abertura, totalmente aberta e fechada, com o motor desligado e a ignição ligada.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Inspecione o conector",
+          "detalle": "Verifique corrosão e pinos tortos ou folgados; limpe com limpa-contatos elétricos."
+        },
+        {
+          "paso": "Mova o chicote enquanto observa o sinal",
+          "detalle": "Com o motor desligado e a ignição ligada, mova com cuidado a fiação do TPS: o sinal deve permanecer estável."
+        },
+        {
+          "paso": "Meça o conector com um multímetro",
+          "detalle": "O esperado é referência ≈5 V, massa ≈0 V e sinal crescendo de forma contínua (valores típicos).",
+          "accion": "MULTIMETRO:TPS"
+        },
+        {
+          "paso": "Apague o código e reaprenda a marcha lenta",
+          "detalle": "Siga o procedimento do manual de serviço do modelo.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com ECUs que expõem poucos PIDs (K-line, por exemplo Delphi MT05), a posição aparece como porcentagem da referência de 5 V: ≈10% fechada e ≈90% totalmente aberta são valores típicos de um TPS em bom estado."
+      ],
+      "relacionados": [
+        "P0120",
+        "P0121",
+        "P0122",
+        "P0123"
+      ]
+    },
+    {
+      "codigo": "P0130",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): falha no circuito",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Conector ou fiação da sonda lambda danificados",
+        "Sonda lambda desgastada ou contaminada",
+        "Vazamento no escapamento antes da sonda"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Verifique vazamentos no escapamento antes da sonda",
+          "detalle": "Um vazamento deixa entrar ar e pode fazer a sonda indicar mistura pobre quando ela não está pobre."
+        },
+        {
+          "paso": "Verifique o sinal com o motor quente",
+          "detalle": "Em malha fechada, uma sonda de zircônia em bom estado normalmente oscila entre ≈0,1 e ≈0,9 V; em Sensores, verifique se o PID do O2 varia."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Muitas motos pequenas não têm sonda lambda ou têm uma sem aquecimento: se a sua não tem, este código não se aplica e a leitura deve ser verificada."
+      ],
+      "relacionados": [
+        "P0131",
+        "P0132",
+        "P0133",
+        "P0134",
+        "P0135"
+      ]
+    },
+    {
+      "codigo": "P0131",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): tensão baixa",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Vazamento no escapamento antes da sonda",
+        "Mistura realmente pobre (entrada de ar, bico injetor sujo ou baixa pressão de combustível)",
+        "Fio de sinal em curto com a massa",
+        "Sonda lambda desgastada"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Verifique vazamentos no escapamento antes da sonda",
+          "detalle": "Um vazamento deixa entrar ar e pode fazer a sonda indicar mistura pobre quando ela não está pobre."
+        },
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Verifique o sinal com o motor quente",
+          "detalle": "Em malha fechada, uma sonda de zircônia em bom estado normalmente oscila entre ≈0,1 e ≈0,9 V; em Sensores, verifique se o PID do O2 varia."
+        },
+        {
+          "paso": "Verifique as correções de combustível (fuel trim)",
+          "detalle": "Se as correções de curto e longo prazo estiverem fortemente positivas, a mistura realmente está pobre: siga o guia do P0171."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0130",
+        "P0132",
+        "P0133",
+        "P0134",
+        "P0135",
+        "P0171"
+      ]
+    },
+    {
+      "codigo": "P0132",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): tensão alta",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Mistura realmente rica (bico injetor vazando ou sensor de temperatura defeituoso)",
+        "Fio de sinal em curto com o circuito do aquecedor ou com uma alimentação de tensão",
+        "Sonda contaminada por óleo, silicone ou combustível"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Verifique o sinal com o motor quente",
+          "detalle": "Em malha fechada, uma sonda de zircônia em bom estado normalmente oscila entre ≈0,1 e ≈0,9 V; em Sensores, verifique se o PID do O2 varia."
+        },
+        {
+          "paso": "Verifique as correções de combustível (fuel trim)",
+          "detalle": "Se as correções de combustível estiverem fortemente negativas, a mistura realmente está rica: siga o guia do P0172."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0130",
+        "P0131",
+        "P0133",
+        "P0134",
+        "P0135",
+        "P0172"
+      ]
+    },
+    {
+      "codigo": "P0133",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): resposta lenta",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Sonda lambda envelhecida",
+        "Sonda contaminada por óleo ou combustível",
+        "Vazamento no escapamento antes da sonda"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Verifique o sinal com o motor quente",
+          "detalle": "Em malha fechada, uma sonda de zircônia em bom estado normalmente oscila entre ≈0,1 e ≈0,9 V; em Sensores, verifique se o PID do O2 varia."
+        },
+        {
+          "paso": "Verifique vazamentos no escapamento antes da sonda",
+          "detalle": "Um vazamento deixa entrar ar e pode fazer a sonda indicar mistura pobre quando ela não está pobre."
+        },
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0130",
+        "P0131",
+        "P0132",
+        "P0134",
+        "P0135"
+      ]
+    },
+    {
+      "codigo": "P0134",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): nenhuma atividade detectada",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Sonda sem aquecer (aquecedor defeituoso)",
+        "Fio de sinal interrompido",
+        "Sonda lambda desgastada"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Verifique o sinal com o motor quente",
+          "detalle": "Em malha fechada, uma sonda de zircônia em bom estado normalmente oscila entre ≈0,1 e ≈0,9 V; em Sensores, verifique se o PID do O2 varia."
+        },
+        {
+          "paso": "Verifique se o P0135 também está presente",
+          "detalle": "Sem aquecedor, a sonda demora mais para ativar e a ECU pode não detectar atividade."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos que passam muito tempo em marcha lenta, o escapamento esfria e uma sonda sem aquecimento pode ficar inativa."
+      ],
+      "relacionados": [
+        "P0130",
+        "P0131",
+        "P0132",
+        "P0133",
+        "P0135"
+      ]
+    },
+    {
+      "codigo": "P0135",
+      "titulo": "Circuito do sensor de oxigênio (banco 1, sensor 1): falha no circuito do aquecedor",
+      "sistema": "O2",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Aquecedor da sonda em circuito aberto",
+        "Fusível do aquecedor queimado ou alimentação interrompida",
+        "Conector ou fiação danificados pelo calor do escapamento"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação da sonda",
+          "detalle": "O fio passa perto do escapamento: verifique isolamento derretido, pinos corroídos ou conector solto."
+        },
+        {
+          "paso": "Verifique o fusível do aquecedor",
+          "detalle": "Consulte o diagrama elétrico do modelo para identificar o fusível."
+        },
+        {
+          "paso": "Meça a resistência do aquecedor",
+          "detalle": "Com a sonda desconectada, meça entre os dois fios do aquecedor e compare com o valor do manual de serviço do modelo."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0130",
+        "P0131",
+        "P0132",
+        "P0133",
+        "P0134"
+      ]
+    },
+    {
+      "codigo": "P0171",
+      "titulo": "Sistema pobre demais (banco 1)",
+      "sistema": "Mistura",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Entrada de ar (coletor, junta do corpo de borboleta ou mangueira de vácuo)",
+        "Bico injetor sujo ou parcialmente entupido",
+        "Baixa pressão de combustível (filtro ou bomba)",
+        "Leitura incorreta do sensor MAP, IAT ou de temperatura do motor",
+        "Vazamento no escapamento antes da sonda lambda"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Verifique entradas de ar",
+          "detalle": "Com o motor em marcha lenta, verifique as abraçadeiras, a junta do corpo de borboleta e as mangueiras."
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado, o MAP deve indicar um valor próximo da pressão atmosférica.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Verifique a marcha lenta e as correções de combustível",
+          "detalle": "Correções que caem bruscamente ao acelerar indicam entrada de ar; correções que sobem sob carga indicam problema na alimentação de combustível.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Verifique o filtro e a pressão de combustível",
+          "detalle": "Siga o manual de serviço do modelo."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com poucos PIDs, a ECU pode não informar as correções de combustível: as leituras de MAP e de temperatura passam a ser as melhores pistas."
+      ],
+      "relacionados": [
+        "P0172",
+        "P0131",
+        "P0106",
+        "P0201"
+      ]
+    },
+    {
+      "codigo": "P0172",
+      "titulo": "Sistema rico demais (banco 1)",
+      "sistema": "Mistura",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Bico injetor vazando ou com má pulverização",
+        "Sensor de temperatura do motor indicando frio",
+        "Filtro de ar entupido",
+        "Pressão de combustível alta (regulador)",
+        "Sensor MAP indicando pressão alta"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o filtro de ar",
+          "detalle": "Um filtro sujo ou encharcado restringe a passagem de ar e enriquece a mistura."
+        },
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão com o motor frio",
+          "detalle": "Um sensor de temperatura que indica frio com o motor quente enriquece a mistura.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Compare o MAP com a pressão barométrica",
+          "detalle": "Com o motor desligado, o MAP deve indicar um valor próximo da pressão atmosférica.",
+          "accion": "PRUEBA:MAP_BARO"
+        },
+        {
+          "paso": "Inspecione o bico injetor",
+          "detalle": "Verifique gotejamento ou jato irregular; se necessário, faça limpeza por ultrassom."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0171",
+        "P0132",
+        "P0118",
+        "P0201"
+      ]
+    },
+    {
+      "codigo": "P0201",
+      "titulo": "Circuito do bico injetor do cilindro 1: circuito aberto ou falha",
+      "sistema": "Injetor",
+      "urgencia": "DETENERSE",
+      "causas": [
+        "Conector do bico injetor solto ou corroído",
+        "Bobina do bico injetor em circuito aberto",
+        "Fio de comando ou de alimentação rompido",
+        "Driver de acionamento da ECU defeituoso"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector do bico injetor",
+          "detalle": "Verifique corrosão, pinos folgados ou trava quebrada."
+        },
+        {
+          "paso": "Meça a resistência do bico injetor",
+          "detalle": "Com o bico desconectado, os de alta impedância normalmente medem 10–16 Ω; compare com o manual de serviço.",
+          "accion": "MULTIMETRO:INYECTOR"
+        },
+        {
+          "paso": "Verifique a alimentação com a ignição ligada",
+          "detalle": "Um dos pinos deve ter tensão da bateria com a ignição ligada.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motor monocilíndrico, este é o único bico injetor: se ele falhar, a moto não dá partida ou apaga."
+      ],
+      "relacionados": [
+        "P0300",
+        "P0301",
+        "P0171"
+      ]
+    },
+    {
+      "codigo": "P0230",
+      "titulo": "Falha no circuito primário da bomba de combustível",
+      "sistema": "Combustível",
+      "urgencia": "DETENERSE",
+      "causas": [
+        "Relé da bomba de combustível defeituoso",
+        "Fusível queimado",
+        "Conector da bomba de combustível solto ou corroído",
+        "Bomba de combustível defeituosa"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Ouça a bomba ao ligar a ignição",
+          "detalle": "Ela deve funcionar por alguns segundos; se não funcionar, verifique o fusível e o relé."
+        },
+        {
+          "paso": "Verifique o fusível e o relé",
+          "detalle": "Consulte o diagrama elétrico do modelo."
+        },
+        {
+          "paso": "Meça a tensão da bateria",
+          "detalle": "Tensão baixa pode afetar a bomba e o relé.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em muitas motos a bomba fica dentro do tanque, junto com o sensor de nível: verifique o conector do tanque."
+      ],
+      "relacionados": [
+        "P0171",
+        "P0562"
+      ]
+    },
+    {
+      "codigo": "P0300",
+      "titulo": "Falha de ignição aleatória ou em vários cilindros detectada",
+      "sistema": "Ignição",
+      "urgencia": "DETENERSE",
+      "causas": [
+        "Vela de ignição gasta, suja ou com folga (gap) incorreta",
+        "Cachimbo ou cabo da vela danificado",
+        "Mistura pobre (entrada de ar ou problema no bico injetor)",
+        "Bobina de ignição fraca",
+        "Combustível contaminado ou com água"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione a vela de ignição e o cachimbo",
+          "detalle": "Verifique a cor, o desgaste e a folga (gap) conforme o manual de serviço do modelo."
+        },
+        {
+          "paso": "Verifique a estabilidade da marcha lenta",
+          "detalle": "Uma marcha lenta instável ou que cai inesperadamente pode acompanhar falhas de ignição.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Verifique entradas de ar e problemas na alimentação de combustível",
+          "detalle": "Uma mistura pobre também pode causar falhas de ignição."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Se a luz de injeção (MIL) piscar, reduza a carga do motor e investigue logo: falhas de ignição podem danificar o catalisador.",
+        "Em motor monocilíndrico, P0300 e P0301 costumam indicar o mesmo problema."
+      ],
+      "relacionados": [
+        "P0301",
+        "P0351",
+        "P0171",
+        "P0201"
+      ]
+    },
+    {
+      "codigo": "P0301",
+      "titulo": "Falha de ignição no cilindro 1 detectada",
+      "sistema": "Ignição",
+      "urgencia": "DETENERSE",
+      "causas": [
+        "Vela de ignição gasta, suja ou com folga (gap) incorreta",
+        "Cachimbo ou cabo da vela danificado",
+        "Bobina de ignição fraca",
+        "Bico injetor do cilindro 1 sujo",
+        "Baixa compressão (válvulas ou anéis)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione a vela de ignição e o cachimbo",
+          "detalle": "Verifique a cor, o desgaste e a folga (gap) conforme o manual de serviço do modelo."
+        },
+        {
+          "paso": "Verifique a estabilidade da marcha lenta",
+          "detalle": "Uma marcha lenta instável ou que cai inesperadamente pode acompanhar falhas de ignição.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Meça a resistência do bico injetor",
+          "detalle": "Compare com o manual de serviço do modelo.",
+          "accion": "MULTIMETRO:INYECTOR"
+        },
+        {
+          "paso": "Meça a compressão",
+          "detalle": "Use um medidor de compressão e siga o manual de serviço do modelo."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Se a luz de injeção (MIL) piscar, reduza a carga do motor e investigue logo: falhas de ignição podem danificar o catalisador."
+      ],
+      "relacionados": [
+        "P0300",
+        "P0351",
+        "P0201"
+      ]
+    },
+    {
+      "codigo": "P0335",
+      "titulo": "Circuito do sensor de posição do virabrequim (CKP) 'A': falha no circuito",
+      "sistema": "CKP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Conector do sensor solto ou corroído",
+        "Fio interrompido ou em curto (passando perto do motor)",
+        "Sensor CKP defeituoso",
+        "Roda fônica danificada ou suja (dentes do volante)"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação do CKP",
+          "detalle": "Verifique corrosão, pinos folgados ou um fio esfolado contra a tampa do volante."
+        },
+        {
+          "paso": "Verifique se há leitura de RPM durante a partida",
+          "detalle": "Se a ECU não detectar RPM durante a partida, ela não injeta combustível nem gera faísca."
+        },
+        {
+          "paso": "Meça a resistência do sensor",
+          "detalle": "Com o sensor indutivo desconectado, compare a leitura com o manual de serviço do modelo."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Sem sinal do CKP, a moto não dá partida ou pode apagar durante o uso."
+      ],
+      "relacionados": [
+        "P0336",
+        "P0300"
+      ]
+    },
+    {
+      "codigo": "P0336",
+      "titulo": "Circuito do sensor de posição do virabrequim (CKP) 'A': faixa ou desempenho",
+      "sistema": "CKP",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Sensor sujo com limalha metálica ou com distância incorreta da roda fônica",
+        "Dentes da roda fônica danificados",
+        "Interferência da fiação da vela de ignição ou do regulador perto do cabo do CKP",
+        "Mau contato intermitente"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector e a fiação do CKP",
+          "detalle": "Verifique corrosão, pinos folgados ou fiação esfolada."
+        },
+        {
+          "paso": "Verifique o trajeto do cabo",
+          "detalle": "Ele não deve passar junto ao cabo da vela de ignição nem à fiação do regulador."
+        },
+        {
+          "paso": "Inspecione o sensor e a roda fônica",
+          "detalle": "Com a tampa removida, verifique se há limalha no ímã e confirme que os dentes estão intactos."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0335"
+      ]
+    },
+    {
+      "codigo": "P0351",
+      "titulo": "Circuito primário/secundário da bobina de ignição 'A': falha no circuito",
+      "sistema": "Ignição",
+      "urgencia": "DETENERSE",
+      "causas": [
+        "Conector da bobina de ignição solto ou corroído",
+        "Bobina defeituosa (primário aberto ou em curto)",
+        "Fio de comando da ECU rompido",
+        "Falha na alimentação da bobina de ignição"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione o conector da bobina de ignição",
+          "detalle": "Verifique corrosão, pinos folgados ou trava quebrada."
+        },
+        {
+          "paso": "Verifique a alimentação com a ignição ligada",
+          "detalle": "Um dos pinos da bobina deve ter tensão da bateria.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Meça a resistência do primário e do secundário",
+          "detalle": "Com a bobina desconectada, compare as leituras com o manual de serviço do modelo."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos, a bobina costuma ficar sob o tanque, exposta ao calor e à água: verifique o conector primeiro."
+      ],
+      "relacionados": [
+        "P0300",
+        "P0301"
+      ]
+    },
+    {
+      "codigo": "P0500",
+      "titulo": "Sensor de velocidade do veículo (VSS) 'A': falha no circuito",
+      "sistema": "Velocidade",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Conector do sensor de velocidade solto ou corroído",
+        "Fio interrompido ou em curto",
+        "Sensor de velocidade defeituoso",
+        "Ímã do sensor ou roda dentada danificados"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Compare a velocidade da ECU com a velocidade do GPS",
+          "detalle": "Em Drive, com a moto em movimento: se a ECU indicar 0 e o GPS não, o sensor não está enviando o sinal."
+        },
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique corrosão, pinos folgados ou um fio esfolado pela corrente."
+        },
+        {
+          "paso": "Inspecione o sensor e sua fixação",
+          "detalle": "Verifique se há limalha no ímã ou se o sensor está solto."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em muitas motos, o sensor de velocidade lê a saída da caixa de câmbio ou a roda traseira: verifique também a corrente na fixação."
+      ],
+      "relacionados": [
+        "P0501"
+      ]
+    },
+    {
+      "codigo": "P0501",
+      "titulo": "Sensor de velocidade do veículo (VSS) 'A': faixa ou desempenho",
+      "sistema": "Velocidade",
+      "urgencia": "PUEDE_ESPERAR",
+      "causas": [
+        "Sensor sujo ou com distância incorreta",
+        "Tamanho do pneu ou da coroa diferente da relação esperada",
+        "Mau contato intermitente"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Compare a velocidade da ECU com a velocidade do GPS",
+          "detalle": "Em Drive, uma diferença constante pode indicar pneu ou coroa de tamanho diferente."
+        },
+        {
+          "paso": "Inspecione o sensor e sua fixação",
+          "detalle": "Verifique se há limalha no ímã ou se o sensor está solto."
+        },
+        {
+          "paso": "Inspecione o conector e a fiação",
+          "detalle": "Verifique corrosão ou pinos folgados."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em muitas motos, o sensor de velocidade lê a saída da caixa de câmbio ou a roda traseira: verifique também a corrente na fixação."
+      ],
+      "relacionados": [
+        "P0500"
+      ]
+    },
+    {
+      "codigo": "P0505",
+      "titulo": "Falha no sistema de controle de ar da marcha lenta (IAC)",
+      "sistema": "Marcha lenta",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Válvula de controle de ar da marcha lenta suja ou emperrada",
+        "Conector da válvula solto ou corroído",
+        "Válvula defeituosa",
+        "Passagens de ar do corpo de borboleta obstruídas"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste de marcha lenta e retorno",
+          "detalle": "Verifique se a marcha lenta com o motor quente é estável e não cai ao soltar o acelerador.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Limpe o corpo de borboleta e as passagens de ar",
+          "detalle": "Use limpa-corpo de borboleta sem forçar a borboleta; depois reaprenda a marcha lenta conforme o manual."
+        },
+        {
+          "paso": "Inspecione o conector da válvula",
+          "detalle": "Verifique corrosão ou pinos folgados."
+        },
+        {
+          "paso": "Verifique se o TPS indica borboleta fechada",
+          "detalle": "Se o TPS não informar borboleta fechada, a ECU não entra no modo de marcha lenta.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com válvula de controle de ar da marcha lenta (IAC/ISC), essa válvula regula a marcha lenta; nas demais, a marcha lenta é ajustada por um parafuso no corpo de borboleta."
+      ],
+      "relacionados": [
+        "P0506",
+        "P0507"
+      ]
+    },
+    {
+      "codigo": "P0506",
+      "titulo": "Sistema de controle de ar da marcha lenta: RPM abaixo do esperado",
+      "sistema": "Marcha lenta",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Corpo de borboleta ou passagens de ar sujos",
+        "Válvula de controle de ar da marcha lenta emperrada ou lenta",
+        "TPS não informa borboleta fechada ou não é equivalente ao original",
+        "Carga elétrica alta com bateria fraca"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste de marcha lenta e retorno",
+          "detalle": "Verifique se a marcha lenta com o motor quente é estável e não cai ao soltar o acelerador.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Verifique se o TPS indica borboleta fechada",
+          "detalle": "Se o TPS não informar borboleta fechada, a ECU não entra no modo de marcha lenta.",
+          "accion": "PRUEBA:TPS_BARRIDO"
+        },
+        {
+          "paso": "Limpe o corpo de borboleta e as passagens de ar",
+          "detalle": "Use limpa-corpo de borboleta sem forçar a borboleta; depois reaprenda a marcha lenta conforme o manual."
+        },
+        {
+          "paso": "Verifique a bateria e o sistema de carga",
+          "detalle": "Tensão baixa pode fazer a rotação da marcha lenta cair ao ligar as luzes.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com válvula de controle de ar da marcha lenta (IAC/ISC), essa válvula regula a marcha lenta; nas demais, a marcha lenta é ajustada por um parafuso no corpo de borboleta.",
+        "Se a marcha lenta cair apenas com o motor frio, execute também o teste de partida a frio."
+      ],
+      "relacionados": [
+        "P0505",
+        "P0507",
+        "P0122"
+      ]
+    },
+    {
+      "codigo": "P0507",
+      "titulo": "Sistema de controle de ar da marcha lenta: RPM acima do esperado",
+      "sistema": "Marcha lenta",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Entrada de ar depois da borboleta",
+        "Cabo do acelerador sem folga (a borboleta não fecha)",
+        "Válvula de controle de ar da marcha lenta presa aberta",
+        "Sensor de temperatura indicando frio"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste de marcha lenta e retorno",
+          "detalle": "Verifique se a marcha lenta com o motor quente é estável e não cai ao soltar o acelerador.",
+          "accion": "PRUEBA:MINIMO_RETORNO"
+        },
+        {
+          "paso": "Verifique a folga do cabo do acelerador",
+          "detalle": "A borboleta deve fechar totalmente ao ser solta."
+        },
+        {
+          "paso": "Verifique entradas de ar",
+          "detalle": "Inspecione as abraçadeiras e a junta do corpo de borboleta."
+        },
+        {
+          "paso": "Compare as temperaturas do motor e do ar de admissão com o motor frio",
+          "detalle": "Um sensor de temperatura que indica frio pode elevar a rotação da marcha lenta.",
+          "accion": "PRUEBA:ARRANQUE_FRIO"
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos com válvula de controle de ar da marcha lenta (IAC/ISC), essa válvula regula a marcha lenta; nas demais, a marcha lenta é ajustada por um parafuso no corpo de borboleta."
+      ],
+      "relacionados": [
+        "P0505",
+        "P0506"
+      ]
+    },
+    {
+      "codigo": "P0560",
+      "titulo": "Falha na tensão do sistema",
+      "sistema": "Elétrico",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Bateria fraca ou defeituosa",
+        "Terminais ou massas soltos ou corroídos",
+        "Regulador retificador defeituoso",
+        "Estator (alternador) defeituoso"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste guiado de bateria e carga",
+          "detalle": "Verifique a tensão com a ignição ligada, a queda durante a partida e a carga com o motor em funcionamento.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Meça a bateria com um multímetro",
+          "detalle": "Valores típicos: ≥ ≈12,4 V em repouso e ≈13,5–14,5 V durante a carga.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Inspecione os terminais e as conexões de massa",
+          "detalle": "Verifique terminais corroídos ou soltos e a massa entre o chassi e o motor."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Em motos, o farol costuma ficar aceso junto com a ignição: a bateria pode descarregar rápido se a ignição ficar ligada com o motor desligado."
+      ],
+      "relacionados": [
+        "P0561",
+        "P0562",
+        "P0563"
+      ]
+    },
+    {
+      "codigo": "P0561",
+      "titulo": "Tensão do sistema instável",
+      "sistema": "Elétrico",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Terminais ou massas soltos",
+        "Regulador retificador começando a falhar",
+        "Conector do estator queimado ou solto"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Inspecione os terminais e as conexões de massa",
+          "detalle": "Verifique terminais corroídos ou soltos e a massa entre o chassi e o motor."
+        },
+        {
+          "paso": "Execute o teste guiado de bateria e carga",
+          "detalle": "Verifique a tensão com a ignição ligada, a queda durante a partida e a carga com o motor em funcionamento.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Inspecione o conector entre o estator e o regulador",
+          "detalle": "Ele pode superaquecer: verifique pinos queimados ou plástico derretido."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [],
+      "relacionados": [
+        "P0560",
+        "P0562",
+        "P0563"
+      ]
+    },
+    {
+      "codigo": "P0562",
+      "titulo": "Tensão do sistema baixa",
+      "sistema": "Elétrico",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Bateria descarregada ou defeituosa",
+        "Estator ou regulador não está carregando",
+        "Consumo parasita (acessórios ou alarme)",
+        "Terminais ou massas soltos"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste guiado de bateria e carga",
+          "detalle": "Verifique a tensão com a ignição ligada, a queda durante a partida e a carga com o motor em funcionamento.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Meça a bateria com um multímetro",
+          "detalle": "Valores típicos: ≥ ≈12,4 V em repouso e ≈13,5–14,5 V durante a carga.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Inspecione os terminais e as conexões de massa",
+          "detalle": "Verifique terminais corroídos ou soltos e a massa entre o chassi e o motor."
+        },
+        {
+          "paso": "Verifique os acessórios instalados",
+          "detalle": "Alarmes, carregadores USB ou luzes extras podem consumir energia com a moto desligada."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Tensão baixa pode afetar os sensores e a bomba de combustível e gerar outros códigos: resolva esta falha primeiro."
+      ],
+      "relacionados": [
+        "P0560",
+        "P0561",
+        "P0563"
+      ]
+    },
+    {
+      "codigo": "P0563",
+      "titulo": "Tensão do sistema alta",
+      "sistema": "Elétrico",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Regulador retificador defeituoso (sobrecarga)",
+        "Massa do regulador solta",
+        "Bateria com uma célula danificada"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Execute o teste guiado de bateria e carga",
+          "detalle": "Verifique a tensão com a ignição ligada, a queda durante a partida e a carga com o motor em funcionamento.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Meça a bateria com um multímetro",
+          "detalle": "Valores típicos: ≥ ≈12,4 V em repouso e ≈13,5–14,5 V durante a carga.",
+          "accion": "MULTIMETRO:BATERIA"
+        },
+        {
+          "paso": "Inspecione a massa e o conector do regulador",
+          "detalle": "Uma massa solta pode impedir que o regulador limite a tensão."
+        },
+        {
+          "paso": "Apague o código e confirme",
+          "detalle": "Depois de corrigir a causa, apague o código com a moto parada e leia-o novamente após rodar. Se a falha persistir, o código voltará.",
+          "accion": "DTC:BORRAR"
+        }
+      ],
+      "notasMoto": [
+        "Acima de ≈15 V (valor típico), as lâmpadas podem queimar e a bateria ou a ECU podem ser danificadas: não continue rodando por muito tempo nessa condição."
+      ],
+      "relacionados": [
+        "P0560",
+        "P0561",
+        "P0562"
+      ]
+    },
+    {
+      "codigo": "P0601",
+      "titulo": "Módulo de controle: erro de checksum da memória interna",
+      "sistema": "ECU",
+      "urgencia": "REVISAR_PRONTO",
+      "causas": [
+        "Falha interna da ECU",
+        "Programação da ECU interrompida ou alterada",
+        "Tensão instável corrompendo a memória"
+      ],
+      "verificaciones": [
+        {
+          "paso": "Descarte tensão baixa ou instável",
+          "detalle": "Uma bateria fraca ou uma carga deficiente pode causar erros de memória.",
+          "accion": "PRUEBA:BATERIA_CARGA"
+        },
+        {
+          "paso": "Inspecione os terminais e as conexões de massa",
+          "detalle": "Verifique terminais corroídos ou soltos e a massa entre o chassi e o motor."
+        },
+        {
+          "paso": "Apague e leia novamente",
+          "detalle": "Se o código voltar imediatamente, a ECU precisa ser inspecionada em uma oficina especializada.",
+          "accion": "DTC:BORRAR"
+        },
+        {
+          "paso": "Consulte sobre reprogramação ou substituição",
+          "detalle": "Use apenas o procedimento e a ECU especificados pelo fabricante do veículo."
+        }
+      ],
+      "notasMoto": [
+        "Se a ECU tiver sido remapeada, essa pode ser a causa: informe isso na oficina."
+      ],
+      "relacionados": [
+        "P0560",
+        "P0562"
+      ]
+    }
+  ]
+}

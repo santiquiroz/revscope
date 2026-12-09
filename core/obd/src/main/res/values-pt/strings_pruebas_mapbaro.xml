@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MAP vs. barometric: steps and check -->
+    <string name="obd_mapbaro_titulo_paso_contacto">Ignição ligada</string>
+    <string name="obd_mapbaro_comprobacion_diferencia">Diferença entre MAP e pressão barométrica (mais ±%1$s da fonte)</string>
+
+    <!-- MAP vs. barometric: title -->
+    <string name="obd_mapbaro_titulo_sin_datos">Sem leituras de MAP</string>
+    <string name="obd_mapbaro_titulo_sin_referencia">MAP em %1$s, sem pressão barométrica para comparar</string>
+    <string name="obd_mapbaro_titulo_map_bajo">MAP lê %1$s abaixo da pressão barométrica</string>
+    <string name="obd_mapbaro_titulo_map_alto">MAP lê %1$s acima da pressão barométrica</string>
+    <string name="obd_mapbaro_titulo_no_concluyente">MAP próximo da pressão barométrica, inconclusivo</string>
+    <string name="obd_mapbaro_titulo_normal">MAP coincide com a pressão barométrica</string>
+
+    <!-- MAP vs. barometric: interpretation -->
+    <string name="obd_mapbaro_interp_sin_datos">Nenhuma leitura de MAP (PID 0B) chegou com a ignição ligada, então não há o que comparar.</string>
+    <string name="obd_mapbaro_interp_map">Com o motor desligado, o MAP leu %1$s (%2$s).</string>
+    <string name="obd_mapbaro_sin_referencia">Sem pressão barométrica de referência: a ECU não informou o PID 33, o celular não tem barômetro e não havia altitude do GPS.</string>
+    <string name="obd_mapbaro_banda_tipica">≤ %1$s, %2$s</string>
+    <string name="obd_mapbaro_frase_referencia">A referência foi %1$s: %2$s. A diferença é %3$s; sem vácuo, espera-se %4$s, mais ±%5$s da fonte.</string>
+    <string name="obd_mapbaro_frase_equivalencia">%1$s equivale à pressão atmosférica a uma altitude de cerca de %2$s.</string>
+    <string name="obd_mapbaro_veredicto_bajo">Lê baixo: compatível com sensor MAP descalibrado (P0106) ou referência de 5&#160;V baixa. O MAP divide essa referência com o TPS: se o TPS também lê baixo, verifique a referência compartilhada.</string>
+    <string name="obd_mapbaro_veredicto_alto">Lê alto: compatível com sensor MAP descalibrado (P0106), sinal alto (P0108) ou massa do sensor aberta.</string>
+    <string name="obd_mapbaro_veredicto_normal">Coincide dentro da faixa: o MAP lê a pressão corretamente com o motor desligado.</string>
+    <string name="obd_mapbaro_nota_ecu">Muitas ECUs calculam a pressão barométrica a partir do próprio sensor MAP ao ligar a ignição: uma coincidência não descarta um MAP descalibrado.</string>
+    <string name="obd_mapbaro_no_concluyente_contraste">Coincide com %1$s, mas não com %2$s: com referências divergentes, não é possível concluir.</string>
+    <string name="obd_mapbaro_no_concluyente_incertidumbre">A diferença excede a faixa típica, mas cabe na incerteza da fonte: esta referência não permite decidir.</string>
+
+    <!-- MAP vs. barometric: findings -->
+    <string name="obd_mapbaro_hallazgo_diferencia">MAP lê %1$s %2$s a pressão barométrica (tolerância ±%3$s)</string>
+    <string name="obd_mapbaro_hallazgo_variacion">MAP variou %1$s com o motor desligado: sinal instável, compatível com mau contato</string>
+    <string name="obd_mapbaro_hallazgo_contraste">Em relação a %1$s (%2$s), o MAP lê %3$s %4$s: fora de ±%5$s</string>
+
+    <!-- MAP vs. barometric: next step -->
+    <string name="obd_mapbaro_siguiente_sin_datos">Verifique se o adaptador continua conectado e se a ECU informa o MAP (PID 0B)</string>
+    <string name="obd_mapbaro_siguiente_sin_referencia">Ative a localização do celular (para a altitude do GPS) ou use um celular com barômetro e repita o teste</string>
+    <string name="obd_mapbaro_siguiente_medir_map">Meça a referência de 5&#160;V, a massa e o sinal do MAP com o multímetro (modelo MAP)</string>
+    <string name="obd_mapbaro_siguiente_repetir_barometro">Repita com o barômetro do celular ou a pressão barométrica da ECU (PID 33): ambos são referências mais precisas que a altitude</string>
+    <string name="obd_mapbaro_siguiente_contrastar">Para descartar um MAP descalibrado, repita o teste com um celular que tenha barômetro</string>
+
+    <!-- MAP vs. barometric: measurements -->
+    <string name="obd_mapbaro_medida_map">MAP com o motor desligado: %1$s (%2$s)</string>
+    <string name="obd_mapbaro_medida_baro">Barométrica: %1$s · %2$s</string>
+    <string name="obd_mapbaro_medida_baro_sin_fuente">Barométrica: sem fonte</string>
+    <string name="obd_mapbaro_medida_diferencia">Diferença: %1$s (tolerância ±%2$s com a fonte)</string>
+    <string name="obd_mapbaro_medida_altitud">MAP equivale a uma altitude de cerca de %1$s</string>
+    <string name="obd_mapbaro_medida_contraste">Contraprova: %1$s %2$s (diferença %3$s)</string>
+
+    <!-- MAP vs. barometric: formatting -->
+    <plurals name="obd_mapbaro_rango_estable">
+        <item quantity="one">estável em %1$d leitura</item>
+        <item quantity="other">estável em %1$d leituras</item>
+    </plurals>
+    <plurals name="obd_mapbaro_rango">
+        <item quantity="one">%1$s a %2$s, %3$d leitura</item>
+        <item quantity="other">%1$s a %2$s, %3$d leituras</item>
+    </plurals>
+    <string name="obd_mapbaro_miles">%1$d.%2$03d</string>
+</resources>

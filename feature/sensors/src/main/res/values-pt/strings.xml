@@ -1,0 +1,78 @@
+<resources>
+    <string name="sensors_fast_capture_description">Lê apenas os PIDs selecionados o mais rápido que o adaptador permitir; os demais indicadores ficam pausados. Para testar o pedal: ignição ligada, motor desligado ou em marcha lenta, e pise devagar no pedal até o fim.</string>
+    <string name="sensors_pid_unavailable">Indisponível nesta ECU</string>
+    <string name="sensors_pid_not_reported">Esta ECU não informa %1$s (PID %2$s).</string>
+    <string name="sensors_ecu_pids_unknown">Os PIDs informados pela ECU ainda não são conhecidos.</string>
+    <plurals name="sensors_pid_count">
+        <item quantity="one">PID (%1$d/%2$d)</item>
+        <item quantity="other">PIDs (%1$d/%2$d)</item>
+    </plurals>
+    <string name="sensors_pedal_throttle_preset">Pedal e acelerador (49, 4A, 11)</string>
+    <string name="sensors_pid_item">%1$s %2$s</string>
+    <string name="sensors_pid_item_unavailable">%1$s %2$s · indisponível</string>
+    <string name="sensors_pid_request_explanation">Cada requisição leva até 3 PIDs de um byte (ou menos, se algum usar 2 bytes, como RPM): mais PIDs = menos Hz por PID.</string>
+    <string name="sensors_stop_capture">Parar captura</string>
+    <string name="sensors_start_fast_capture">Iniciar captura rápida</string>
+    <string name="sensors_connect_adapter_to_capture">Conecte o adaptador para capturar.</string>
+    <string name="sensors_capture_limit">Limitado a %1$s Hz para proteger a bateria do celular e evitar superaquecimento</string>
+    <string name="sensors_measured_rate">Taxa medida</string>
+    <string name="sensors_measuring">Medindo…</string>
+    <string name="sensors_pid_rate">%1$s %2$s: %3$s Hz</string>
+    <string name="sensors_request_latency">%1$s requisições/s · latência p50 %2$s · p95 %3$s</string>
+    <string name="sensors_limited_by">Limitado por: %1$s</string>
+    <string name="sensors_missing_value">—</string>
+    <string name="sensors_capture_summary">%1$s s · %2$s · latência p50 %3$s</string>
+    <string name="sensors_last_capture">Última captura</string>
+    <plurals name="sensors_pid_sample_summary">
+        <item quantity="one">%1$s %2$s: %3$d amostra · %4$s Hz · %5$s–%6$s</item>
+        <item quantity="other">%1$s %2$s: %3$d amostras · %4$s Hz · %5$s–%6$s</item>
+    </plurals>
+    <string name="sensors_export_csv_samples">CSV (uma linha por amostra)</string>
+    <string name="sensors_export_csv_batches">CSV largo (uma linha por lote)</string>
+    <string name="sensors_capture_reason_user">interrompida pelo usuário</string>
+    <string name="sensors_capture_reason_link_lost">conexão perdida</string>
+    <string name="sensors_capture_reason_duration">duração máxima atingida</string>
+    <string name="sensors_capture_reason_no_response">conexão perdida: o adaptador parou de responder ao AT RV</string>
+    <string name="sensors_graph_live">Gráfico em tempo real</string>
+    <string name="sensors_graph_position">Posição</string>
+    <string name="sensors_graph_percent" formatted="false">Em %</string>
+    <string name="sensors_graph_volts">Em volts</string>
+    <string name="sensors_graph_window">Janela</string>
+    <string name="sensors_graph_last_seconds">Últimos %1$d s</string>
+    <string name="sensors_graph_resume">Retomar gráfico</string>
+    <string name="sensors_graph_pause">Pausar gráfico</string>
+    <string name="sensors_graph_reference" formatted="false">Referência para converter % em V</string>
+    <string name="sensors_change">Alterar</string>
+    <string name="sensors_graph_paused_recording">Gráfico pausado: a captura continua gravando</string>
+    <string name="sensors_graph_waiting_samples">Aguardando amostras…</string>
+    <string name="sensors_graph_waiting_sensor_data">Aguardando dados do sensor…</string>
+    <string name="sensors_graph_position_volts">Posição, em volts</string>
+    <string name="sensors_graph_position_percent" formatted="false">Posição, em %</string>
+    <string name="sensors_graph_panel_unit">em %1$s</string>
+    <string name="sensors_graph_legend_series">%1$s %2$s: %3$s</string>
+    <string name="sensors_graph_band">Faixa %1$s</string>
+    <string name="sensors_graph_bands">Faixas: %1$s</string>
+    <string name="sensors_graph_paused_summary">Gráfico pausado, captura em andamento.</string>
+    <string name="sensors_graph_window_summary">Últimos %1$d s. %2$s.</string>
+    <string name="sensors_graph_pid_summary">%1$s %2$s: %3$s, %4$s</string>
+    <string name="sensors_graph_trend_stable">estável</string>
+    <string name="sensors_graph_trend_rising">subindo</string>
+    <string name="sensors_graph_trend_falling">descendo</string>
+    <string name="sensors_graph_line_solid">linha contínua</string>
+    <string name="sensors_graph_line_dashed">linha tracejada</string>
+    <string name="sensors_graph_line_dotted">linha pontilhada</string>
+    <string name="sensors_value_content_description">%1$s %2$s: %3$s%4$s%5$s</string>
+    <string name="sensors_value_secondary"> (%1$s)</string>
+    <string name="sensors_value_rate">, %1$s</string>
+    <string name="sensors_time_axis">Tempo (mm:ss)</string>
+    <string name="sensors_capture_pid_unsupported">Não suportado por este veículo: %1$s</string>
+    <string name="sensors_this_parameter">este parâmetro</string>
+    <string name="sensors_pedal_throttle_not_reported">Esta ECU não informa a posição do pedal nem da borboleta.</string>
+    <string name="sensors_title_fast_capture">Captura rápida</string>
+    <string name="sensors_title">Sensores</string>
+    <string name="sensors_content_description_back_to_graph">Voltar ao gráfico</string>
+    <string name="sensors_content_description_fast_capture">Captura rápida</string>
+    <string name="sensors_content_description_export_csv">Exportar CSV</string>
+    <string name="sensors_measured_expected_rate">Medido: %1$s Hz por PID · %2$s</string>
+    <string name="sensors_no_sensor_reading">--</string>
+</resources>

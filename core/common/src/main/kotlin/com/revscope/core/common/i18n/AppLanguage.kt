@@ -9,7 +9,7 @@ import android.os.LocaleList
 import java.util.Locale
 
 object AppLanguage {
-    val SUPPORTED = listOf("en", "en-GB", "es")
+    val SUPPORTED = listOf("en", "en-GB", "es", "pt")
 
     internal const val PREFS = "revscope_language"
     private const val KEY_TAG = "tag"

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ValidadorCatalogo / CatalogoPropietario: reasons returned to the MCP client when saving to the catalog -->
+    <string name="obd_catalogo_val_id_vacio">o id não pode ficar vazio</string>
+    <string name="obd_catalogo_val_marca_vacia">a marca não pode ficar vazia</string>
+    <string name="obd_catalogo_val_descripcion_vacia">a descrição não pode ficar vazia</string>
+    <string name="obd_catalogo_val_tipo_invalido">tipo inválido: deve ser lectura, escritura ou rutina</string>
+    <string name="obd_catalogo_val_riesgo_invalido">risco inválido: deve ser bajo, medio ou alto</string>
+    <string name="obd_catalogo_val_header_invalido">header inválido: use três dígitos hexadecimais maiúsculos</string>
+    <string name="obd_catalogo_val_cantidad_pasos">deve haver entre 1 e 10 passos</string>
+    <string name="obd_catalogo_val_formula_invalida">a fórmula não é válida ou não produz um número finito</string>
+    <string name="obd_catalogo_val_paso_invalido">passo %1$d inválido: %2$s</string>
+    <string name="obd_catalogo_val_comando_no_valido">comando inválido</string>
+    <string name="obd_catalogo_val_paso_bloqueado">passo %1$d bloqueado</string>
+    <string name="obd_catalogo_val_paso_no_lectura">o passo %1$d não é uma leitura</string>
+    <string name="obd_catalogo_val_no_se_pudo_guardar">não foi possível salvar o catálogo: %1$s</string>
+    <string name="obd_catalogo_val_error_escritura">erro de gravação</string>
+    <string name="obd_catalogo_val_acceso_denegado">acesso negado</string>
+</resources>

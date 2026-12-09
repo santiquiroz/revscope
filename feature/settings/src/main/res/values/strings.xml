@@ -6,4 +6,5 @@
     <string name="settings_language_english" translatable="false">English (US)</string>
     <string name="settings_language_english_uk" translatable="false">English (UK)</string>
     <string name="settings_language_spanish" translatable="false">Español</string>
+    <string name="settings_language_portuguese" translatable="false">Português (Brasil)</string>
 </resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Precondiciones de las pruebas guiadas -->
+    <string name="obd_precondicion_adaptador_conectado">Adaptador conectado</string>
+    <string name="obd_precondicion_sin_adaptador">Nenhum adaptador conectado</string>
+    <string name="obd_precondicion_sin_adaptador_que_hacer">Conecte o adaptador e ligue a ignição</string>
+    <string name="obd_precondicion_motor_apagado_sin_rpm">Motor desligado (sem leitura de RPM)</string>
+    <string name="obd_precondicion_motor_apagado_rpm_cero">Motor desligado (RPM&#160;=&#160;0)</string>
+    <string name="obd_precondicion_motor_encendido">Motor ligado (%1$s rpm)</string>
+    <string name="obd_precondicion_sin_rpm">Sem leitura de RPM</string>
+    <string name="obd_precondicion_motor_apagandose">Motor desligado ou prestes a morrer (%1$s rpm)</string>
+    <string name="obd_precondicion_encender">Ligue o motor e deixe-o em marcha lenta sem tocar no acelerador</string>
+    <string name="obd_precondicion_neutro">Transmissão em neutro: confirme você mesmo (a ECU não informa isso)</string>
+    <string name="obd_precondicion_neutro_que_hacer">Você vai acelerar até cerca de 3.000 rpm: engate o neutro antes de começar</string>
+    <string name="obd_precondicion_temperaturas">motor %1$s, ar %2$s</string>
+    <string name="obd_precondicion_motor_frio">Motor frio (%1$s)</string>
+    <string name="obd_precondicion_motor_tibio">Motor morno (%1$s): o teste continuará como \"partida a quente\"</string>
+    <string name="obd_precondicion_motor_tibio_que_hacer">Para uma partida a frio de verdade, repita depois de o motor ficar parado durante a noite (≥&#160;6&#160;h, valor típico)</string>
+    <string name="obd_precondicion_sin_temperaturas">Sem leitura da temperatura do motor nem do ar de admissão</string>
+    <string name="obd_precondicion_sin_temperaturas_que_hacer">A etapa de ignição ligada vai decidir; se a ECU não as informar, o resultado não dirá se o motor estava frio</string>
+    <string name="obd_precondicion_luces">Farol e luzes: em muitas motos o farol fica aceso com a ignição (AHO)</string>
+    <string name="obd_precondicion_luces_que_hacer">Isso reduz a tensão em repouso e a faixa já considera isso; em um carro, apague as luzes antes de começar</string>
+    <string name="obd_precondicion_baro_disponible">Pressão barométrica da ECU disponível (PID %1$s)</string>
+    <string name="obd_precondicion_baro_no_disponible">A ECU não informa a pressão barométrica (PID %1$s)</string>
+    <string name="obd_precondicion_baro_que_hacer">Será usado o barômetro do celular ou, se ele não tiver, a altitude do GPS (estimada, ±3&#160;kPa): ative a localização</string>
+    <string name="obd_precondicion_moto_detenida_sin_velocidad">Moto parada (sem dado de velocidade: confirme você mesmo)</string>
+    <string name="obd_precondicion_moto_detenida">Moto parada (0 km/h)</string>
+    <string name="obd_precondicion_moto_en_movimiento">Moto em movimento (%1$s km/h)</string>
+    <string name="obd_precondicion_moto_en_movimiento_que_hacer">Pare a moto: o teste é feito com ela parada</string>
+    <string name="obd_precondicion_pid_disponible">%1$s disponível nesta ECU (PID %2$s)</string>
+    <string name="obd_precondicion_pid_no_disponible">%1$s indisponível nesta ECU (PID %2$s)</string>
+
+    <!-- Fuente de la presión barométrica de referencia -->
+    <string name="obd_baro_ecu_nombre">PID 33 da ECU</string>
+    <string name="obd_baro_ecu_nota">resolução do PID</string>
+    <string name="obd_baro_ecu_en_frase">o PID 33 da ECU</string>
+    <string name="obd_baro_telefono_nombre">Barômetro do celular</string>
+    <string name="obd_baro_telefono_nota">típico</string>
+    <string name="obd_baro_telefono_en_frase">o barômetro do celular</string>
+    <string name="obd_baro_altitud_nombre">Pressão estimada pela altitude do GPS</string>
+    <string name="obd_baro_altitud_nota">a partir do clima e da altitude do GPS</string>
+    <string name="obd_baro_altitud_en_frase">a pressão estimada pela altitude do GPS</string>
+    <string name="obd_baro_con_margen">%1$s (±%2$s&#160;kPa, %3$s)</string>
+</resources>

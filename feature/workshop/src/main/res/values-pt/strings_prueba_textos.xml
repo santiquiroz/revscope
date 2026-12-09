@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TextosPrueba -->
+    <string name="workshop_prueba_accion_listo">Pronto, estou segurando</string>
+    <string name="workshop_prueba_accion_terminar">Concluir</string>
+    <string name="workshop_prueba_cancelar">Cancelar teste</string>
+    <string name="workshop_prueba_descripcion_tps_barrido">Com o motor desligado e a ignição ligada, mova o acelerador por cinco posições enquanto o app lê o TPS na taxa máxima. Cada posição é comparada com sua faixa de referência, e a varredura lenta procura falhas de sinal, picos e pontos mortos.</string>
+    <string name="workshop_prueba_descripcion_minimo_retorno">Com o motor ligado em neutro, grave 45 s de marcha lenta sem tocar no acelerador; depois acelere até cerca de 3.000 rpm três vezes e solte de repente: mede se a marcha lenta se mantém, quanto ela cai ao soltar e se o motor morre.</string>
+    <string name="workshop_prueba_descripcion_arranque_frio">Após uma noite parado: compara a temperatura do motor com a do ar com a ignição ligada, conta as tentativas de partida e acompanha o aquecimento até 60 °C ou até você tocar em Concluir.</string>
+    <string name="workshop_prueba_descripcion_bateria_carga">Lê a tensão do adaptador (AT RV) na velocidade em que ele responde: a bateria em repouso com a ignição ligada, a queda durante a partida e a carga em marcha lenta e em rotações mais altas. Se o adaptador reiniciar durante a partida, isso é registrado como um achado.</string>
+    <string name="workshop_prueba_descripcion_map_baro">Com o motor desligado não há vácuo, então o MAP deve indicar a pressão barométrica. Ela é comparada com a leitura da ECU (PID 33), com o barômetro do celular ou com uma estimativa pela altitude do GPS, cada uma com sua própria margem.</string>
+    <string name="workshop_prueba_modo_sostener">segure por %1$s&#160;s</string>
+    <string name="workshop_prueba_modo_grabar">grava automaticamente por %1$s&#160;s</string>
+    <string name="workshop_prueba_modo_grabar_hasta_meta">grava até atingir a meta ou você tocar em Concluir (máx. %1$s)</string>
+    <string name="workshop_prueba_modo_grabar_hasta">grava até você tocar em Concluir (máx. %1$s)</string>
+    <string name="workshop_prueba_modo_accion">grava até o evento ser detectado ou você tocar em Concluir (máx. %1$s)</string>
+    <string name="workshop_prueba_subtexto_posicionando">Quando estiver na posição, toque em Pronto.</string>
+    <string name="workshop_prueba_subtexto_sosteniendo">Mantenha parado até a contagem regressiva chegar a&#160;0.</string>
+    <string name="workshop_prueba_subtexto_accion">Termina sozinho ao detectar; caso contrário, toque em Concluir.</string>
+    <string name="workshop_prueba_subtexto_toque">Toque em Concluir quando terminar.</string>
+    <string name="workshop_prueba_subtexto_automatico">Grava sozinho: a contagem regressiva mostra o tempo restante.</string>
+    <string name="workshop_prueba_fase_posicionando">Posicione o acelerador e toque em Pronto</string>
+    <string name="workshop_prueba_fase_sosteniendo">Segurando</string>
+    <string name="workshop_prueba_fase_grabando">Gravando</string>
+    <string name="workshop_prueba_hz">%1$s Hz</string>
+    <string name="workshop_prueba_duracion_min">%1$s&#160;min</string>
+    <string name="workshop_prueba_duracion_s">%1$s&#160;s</string>
+
+    <!-- MapeoMagnitud -->
+    <string name="workshop_prueba_magnitud_temp_motor">Temperatura do motor</string>
+    <string name="workshop_prueba_magnitud_aire_admision">Ar de admissão</string>
+    <string name="workshop_prueba_magnitud_temp_ambiente">Temperatura ambiente</string>
+    <string name="workshop_prueba_magnitud_presion_baro">Pressão barométrica</string>
+    <string name="workshop_prueba_magnitud_voltaje_bateria">Tensão da bateria</string>
+    <string name="workshop_prueba_magnitud_fuente_at_rv">AT RV no conector</string>
+    <string name="workshop_prueba_pid">PID %1$s</string>
+    <string name="workshop_prueba_banda_minimo">Marcha lenta</string>
+    <string name="workshop_prueba_banda_minimo_tipico">Marcha lenta típica</string>
+    <string name="workshop_prueba_banda_valle">Queda na partida</string>
+    <string name="workshop_prueba_banda_valle_tipico">Queda típica</string>
+    <string name="workshop_prueba_banda_carga">Carga</string>
+    <string name="workshop_prueba_banda_carga_tipica">Carga típica</string>
+    <string name="workshop_prueba_grafica_objetivo">. Faixa: %1$s</string>
+    <string name="workshop_prueba_magnitud_descripcion_vacia">%1$s (%2$s), últimos 10 s: aguardando amostras%3$s</string>
+    <string name="workshop_prueba_magnitud_descripcion">%1$s (%2$s), últimos 10 s: de %3$s a %4$s, %5$s%6$s</string>
+
+    <!-- MapeoPaso -->
+    <string name="workshop_prueba_titulo_grafica_voltios">Últimos 10 s, em volts</string>
+    <string name="workshop_prueba_titulo_grafica_unidad">Últimos 10 s, em %1$s</string>
+    <string name="workshop_prueba_unidades_pid">Unidades do PID</string>
+    <string name="workshop_prueba_vivo_tps">TPS · PID %1$s · referência %2$s</string>
+    <string name="workshop_prueba_tps_descripcion_vacia">PID %1$s, últimos 10 s: aguardando amostras%2$s</string>
+    <string name="workshop_prueba_tps_descripcion">PID %1$s, últimos 10 s: de %2$s a %3$s, %4$s%5$s</string>
+
+    <!-- PasoPrueba -->
+    <string name="workshop_prueba_repetir_paso">Repetir etapa</string>
+    <string name="workshop_prueba_esperando_muestras">Aguardando amostras do adaptador…</string>
+    <string name="workshop_prueba_leyenda_banda">Faixa %1$s</string>
+</resources>

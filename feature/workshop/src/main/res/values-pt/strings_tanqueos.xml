@@ -1,0 +1,33 @@
+<resources>
+    <string name="workshop_fuel_log_title">Registro de abastecimentos</string>
+    <string name="workshop_fuel_log_choose_vehicle_message">Selecione um veículo para gerenciar o registro de abastecimentos.</string>
+    <string name="workshop_fuel_log_choose_vehicle">Escolher veículo</string>
+    <string name="workshop_fuel_log_calibration">Calibração do consumo de combustível</string>
+    <string name="workshop_fuel_log_current_factor">Fator atual: %1$s</string>
+    <string name="workshop_fuel_log_suggestion">Sua estimativa difere em %1$s ao longo de %2$d intervalos.</string>
+    <string name="workshop_fuel_log_apply_factor">Aplicar %1$s</string>
+    <string name="workshop_fuel_log_matches">A estimativa coincide com seus abastecimentos (desvio de %1$s).</string>
+    <string name="workshop_fuel_log_help">Sempre encha o tanque completamente e registre todas as viagens com o RevScope.</string>
+    <plurals name="workshop_fuel_log_more_intervals">
+        <item quantity="one">Registre mais %1$d abastecimento até o tanque cheio para calibrar</item>
+        <item quantity="other">Registre mais %1$d abastecimentos até o tanque cheio para calibrar</item>
+    </plurals>
+    <string name="workshop_fuel_log_intervals">Intervalos</string>
+    <string name="workshop_fuel_log_entries">Abastecimentos</string>
+    <string name="workshop_fuel_log_comparison">Real: %1$s · estimado: %2$s · desvio: %3$s</string>
+    <string name="workshop_fuel_log_used">Usado</string>
+    <string name="workshop_fuel_log_ignored_before_factor">Anterior ao fator atual</string>
+    <string name="workshop_fuel_log_ignored_no_data">Dados de combustível insuficientes</string>
+    <string name="workshop_fuel_log_ignored_incomplete">Uma viagem não tem estimativa de combustível</string>
+    <string name="workshop_fuel_log_ignored_deviation">O desvio excede 25%</string>
+    <string name="workshop_fuel_log_full">Completo</string>
+    <string name="workshop_fuel_log_partial">Parcial</string>
+    <string name="workshop_fuel_log_delete">Excluir abastecimento</string>
+    <string name="workshop_fuel_log_add">Registrar abastecimento</string>
+    <string name="workshop_fuel_log_volume">Volume (%1$s)</string>
+    <string name="workshop_fuel_log_full_tank">Tanque cheio</string>
+    <string name="workshop_fuel_log_invalid_volume">Digite um volume válido maior que zero.</string>
+    <string name="workshop_fuel_log_save">Salvar</string>
+    <string name="workshop_fuel_log_gallons">gal</string>
+    <string name="workshop_fuel_log_liters">L</string>
+</resources>

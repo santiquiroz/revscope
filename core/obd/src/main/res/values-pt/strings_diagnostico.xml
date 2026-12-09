@@ -1,0 +1,28 @@
+<resources>
+    <string name="obd_diagnostico_monitor_misfire">Ignição (falha de ignição)</string>
+    <string name="obd_diagnostico_monitor_fuel_system">Sistema de combustível</string>
+    <string name="obd_diagnostico_monitor_components">Componentes</string>
+    <string name="obd_diagnostico_monitor_catalyst">Catalisador</string>
+    <string name="obd_diagnostico_monitor_heated_catalyst">Catalisador aquecido</string>
+    <string name="obd_diagnostico_monitor_evap">Sistema EVAP</string>
+    <string name="obd_diagnostico_monitor_secondary_air">Ar secundário</string>
+    <string name="obd_diagnostico_monitor_ac_refrigerant">Fluido refrigerante do A/C</string>
+    <string name="obd_diagnostico_monitor_o2_sensor">Sonda lambda (sensor de O2)</string>
+    <string name="obd_diagnostico_monitor_o2_heater">Aquecedor da sonda lambda</string>
+    <string name="obd_diagnostico_monitor_egr_vvt">EGR/VVT</string>
+    <string name="obd_diagnostico_monitor_nmhc_catalyst">Catalisador NMHC</string>
+    <string name="obd_diagnostico_monitor_nox_catalyst">Catalisador de NOx</string>
+    <string name="obd_diagnostico_monitor_boost_pressure">Pressão de turbo</string>
+    <string name="obd_diagnostico_monitor_exhaust_sensor">Sensor de gases de escape</string>
+    <string name="obd_diagnostico_monitor_pm_filter">Filtro de particulado</string>
+    <string name="obd_diagnostico_activos_sin_respuesta">A ECU não respondeu à solicitação de códigos ativos (03), então isso não confirma que não há falhas. Leia os códigos novamente.</string>
+    <string name="obd_diagnostico_enlace_perdido_al_final">A conexão foi perdida no final da leitura; o quadro congelado pode estar incompleto.</string>
+    <string name="obd_diagnostico_sin_codigos">Nenhum código de falha informado para %1$s</string>
+    <string name="obd_diagnostico_servicios_sin_respuesta">A ECU não respondeu a estas solicitações de códigos: %1$s. Algumas ECUs não oferecem suporte a elas; os códigos ativos foram lidos.</string>
+    <string name="obd_diagnostico_servicio_activos">ativos</string>
+    <string name="obd_diagnostico_servicio_pendientes">pendentes</string>
+    <string name="obd_diagnostico_servicio_permanentes">permanentes</string>
+    <string name="obd_diagnostico_conector_y">e</string>
+    <string name="obd_diagnostico_conector_ni">ou</string>
+    <string name="obd_diagnostico_ecu_sin_respuesta">ECU sem resposta após AT SP 0: %1$s</string>
+</resources>

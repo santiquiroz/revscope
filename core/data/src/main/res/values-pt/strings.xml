@@ -1,0 +1,8 @@
+<resources>
+    <string name="data_invalid_database_file">O arquivo não contém um banco de dados válido</string>
+    <string name="data_invalid_zip_entry">Entrada ZIP inválida: %1$s</string>
+    <string name="data_incompatible_database_version">Versão do banco de dados incompatível (%1$d). Atualize o RevScope antes de importar</string>
+    <string name="data_backup_too_old">Backup antigo demais (versão %1$d): não pode ser restaurado nesta versão do RevScope</string>
+    <string name="data_backup_busy">O banco de dados está ocupado; tente o backup novamente em alguns segundos.</string>
+    <string name="data_unsupported_entry_type">Tipo de entrada não compatível: %1$s</string>
+</resources>

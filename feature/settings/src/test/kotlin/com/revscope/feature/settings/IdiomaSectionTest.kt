@@ -62,4 +62,17 @@ class IdiomaSectionTest {
 
         assertEquals("en-GB", selected)
     }
+
+    @Test
+    fun `clicking Portugues selects pt`() {
+        var selected: String? = null
+
+        compose.setContent {
+            IdiomaSection(tagActual = "") { selected = it }
+        }
+
+        compose.onNodeWithText("Português (Brasil)").performClick()
+
+        assertEquals("pt", selected)
+    }
 }

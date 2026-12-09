@@ -1,0 +1,7 @@
+<resources>
+    <string name="maps_download_blocked">Download bloqueado: conecte-se ao Wi-Fi ou permita dados móveis em Configurações</string>
+    <string name="maps_insufficient_space">Espaço insuficiente para baixar o mapa offline</string>
+    <string name="maps_download_network_error">Erro de rede ao baixar o mapa offline</string>
+    <string name="maps_download_finalize_failed">Não foi possível concluir o download do mapa offline</string>
+    <string name="maps_osm_attribution">© colaboradores do OpenStreetMap</string>
+</resources>
