@@ -54,6 +54,12 @@ object ElmCommandBuilder {
     /** Query which PIDs 0x61–0x80 the ECU supports (torque, gear ratio). */
     fun supportedPids60() = "01 60\r"
 
+    /** Query which PIDs 0x81–0xA0 the ECU supports. */
+    fun supportedPids80() = "01 80\r"
+
+    /** Query which PIDs 0xA1–0xC0 the ECU supports. */
+    fun supportedPidsA0() = "01 A0\r" // i18n-ignore
+
     // ── Mode 01 — real-time sensor data ─────────────────────────────────────
 
     /** Builds a Mode 01 PID request. [pid] is a 2-char hex string (e.g. "0C" for RPM). */

@@ -302,6 +302,20 @@ class ResponseParserTest {
     }
 
     @Test
+    fun `parseSupportedPids decodes A6 bit from 01 A0 bitmap`() {
+        val supported = ResponseParser.parseSupportedPids("41A004000000>")
+        assertTrue(supported.contains("A6"))
+        assertFalse(supported.contains("A5"))
+        assertFalse(supported.contains("A7"))
+    }
+
+    @Test
+    fun `parseSupportedPids decodes A0 bit from 01 80 bitmap`() {
+        val supported = ResponseParser.parseSupportedPids("418000000001>")
+        assertTrue(supported.contains("A0"))
+    }
+
+    @Test
     fun `parseSupportedPids ignores NO DATA, garbage and foreign lines`() {
         val raw = "4100BE1FA813\rNO DATA\rGARBAGE\r410012\r410C0FA0\r4120FFFFFFFF\r>"
         assertEquals(ResponseParser.parseSupportedPids("4100BE1FA813>"), ResponseParser.parseSupportedPids(raw))
