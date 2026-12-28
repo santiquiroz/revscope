@@ -83,6 +83,8 @@ class ProtocolNegotiator(private val transport: Transport, private val resolver:
         supportedPids += queryPidRange(ElmCommandBuilder.supportedPids20())
         supportedPids += queryPidRange(ElmCommandBuilder.supportedPids40())
         supportedPids += queryPidRange(ElmCommandBuilder.supportedPids60())
+        supportedPids += queryPidRange(ElmCommandBuilder.supportedPids80())
+        supportedPids += queryPidRange(ElmCommandBuilder.supportedPidsA0())
 
         Timber.i("ECU supported PIDs: $supportedPids")
 
