@@ -49,6 +49,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -80,6 +81,7 @@ fun VehicleProfileScreen(
     connectionVm: ConnectionViewModel = hiltViewModel(),
     vm: VehicleViewModel = hiltViewModel(),
 ) {
+    val locale = LocalConfiguration.current.locales[0]
     val profiles by vm.profiles.collectAsState()
     val formName by vm.formName.collectAsState()
     val formType by vm.formType.collectAsState()
@@ -310,7 +312,7 @@ fun VehicleProfileScreen(
                             .padding(horizontal = 10.dp, vertical = 5.dp),
                     ) {
                         Text(
-                            text = def.nameEs,
+                            text = def.displayName(locale),
                             fontSize = 12.sp,
                             color = if (enabled) RevScopeColors.Background else RevScopeColors.TextSecondary,
                             fontWeight = if (enabled) FontWeight.SemiBold else FontWeight.Normal,

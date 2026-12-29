@@ -51,7 +51,7 @@ object EventoCaptura {
         ).trim()
         return resolver.get(
             R.string.obd_session_capture_pid_rate,
-            def?.nameEs ?: p.pid,
+            def?.displayName(resolver.locale) ?: p.pid,
             rango,
             LocaleNumbers.decimal(p.hz, 1, resolver.locale),
         )

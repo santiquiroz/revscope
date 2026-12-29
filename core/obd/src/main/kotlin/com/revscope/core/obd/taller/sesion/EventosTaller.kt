@@ -8,6 +8,7 @@ import com.revscope.core.obd.taller.FormatoTaller
 import com.revscope.core.obd.protocol.DtcServicio
 import com.revscope.core.obd.mcp.DtcScanJson
 import com.revscope.core.obd.model.ObdReading
+import com.revscope.core.obd.pid.PidDefinition
 import com.revscope.core.common.i18n.LocaleNumbers
 import com.revscope.core.obd.workshop.DiagnosticRules
 import com.revscope.core.obd.workshop.HealthReportFormato
@@ -92,13 +93,14 @@ object EventosTaller {
         lecturas: Map<String, ObdReading>,
         ahora: Long,
         nombrePid: (String) -> String?,
+        definicion: (String) -> PidDefinition?,
         resolver: StringResolver,
     ): NuevoEvento {
         val ordenadas = lecturas.values.sortedBy { it.pid }
         return NuevoEvento(
             tipo = TipoEvento.INSTANTANEA_SENSORES,
             titulo = resolver.get(R.string.obd_session_event_sensor_snapshot),
-            resumen = ordenadas.joinToString(" · ") { "${nombrePid(it.pid) ?: it.pid} ${textoValor(it, resolver)}" }
+            resumen = ordenadas.joinToString(" · ") { "${definicion(it.pid)?.displayName(resolver.locale) ?: it.pid} ${textoValor(it, resolver)}" }
                 .ifEmpty { resolver.get(R.string.obd_session_snapshot_no_readings) },
             payload = JSONObject().put("lecturas", JSONArray(ordenadas.map { lecturaJson(it, ahora, nombrePid) })),
         )

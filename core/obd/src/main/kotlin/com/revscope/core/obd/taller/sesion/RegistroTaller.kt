@@ -116,7 +116,7 @@ class RegistroTaller(
     }
 
     suspend fun anotarInstantanea(lecturas: Map<String, ObdReading>): Long? =
-        anotar(EventosTaller.instantanea(lecturas, reloj(), ::nombrePid, resolver))
+        anotar(EventosTaller.instantanea(lecturas, reloj(), ::nombrePid, registry::getDefinition, resolver))
 
     suspend fun marcarPaso(clave: String, marcado: Boolean): SesionTaller? = seguro {
         val sesion = sesionAbierta() ?: return@seguro null
