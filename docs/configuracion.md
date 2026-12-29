@@ -263,12 +263,12 @@ Toda escritura del MCP (`borrar_dtc` y las de «Permitir escrituras de taller de
 
 `get_catalogo` reúne operaciones específicas de marca que no están en el estándar OBD:
 
-- **Incluido en la app** (`catalogo_propietario.json`): 461 lecturas de fuentes públicas, todas `verificado: false`. 263 son del PCM y la caja del Mazda CX-30 (vida de aceite, dilución, elongación de cadena, fallos de encendido por cilindro…, capturadas en buena parte en el Mazda3), y 198 son genéricas de Renault y Nissan, sin confirmación para el Kardian ni el March. **No hay nada público de la TVS Apache** (solo se sabe que la inyección es Bosch) ni escrituras o rutinas públicas de ninguna de estas marcas. El detalle está en [catalogo-propietario-fuentes.md](catalogo-propietario-fuentes.md).
+- **Incluido en la app** (`catalogo_propietario.json`): 467 lecturas (461 de fuentes públicas, todas `verificado: false`, más 6 medidas en una Apache RTR 160 4V 2024). 263 son del PCM y la caja del Mazda CX-30 (vida de aceite, dilución, elongación de cadena, fallos de encendido por cilindro…, capturadas en buena parte en el Mazda3), 198 son genéricas de Renault y Nissan, sin confirmación para el Kardian ni el March, y 6 fueron medidas en una Apache RTR 160 4V 2024 (odómetro por DID 0x0178 y contadores; ver catálogo). No hay escrituras o rutinas públicas de ninguna de estas marcas. El detalle está en [catalogo-propietario-fuentes.md](catalogo-propietario-fuentes.md).
 - **Tu catálogo**: lo que guardes con `guardar_en_catalogo` (o la IA, con el permiso de control). Si un `id` coincide con uno incluido, gana el tuyo.
 
 Para descubrir datos propietarios en tu vehículo: `descubrir_modulos` → `leer_did` sobre rangos de DIDs → `guardar_en_catalogo` lo que responda con sentido. Las lecturas no piden confirmación; las escrituras y rutinas (`ejecutar_catalogo`, `comando_escritura`) sí.
 
-Las entradas incluidas derivan de [OBDb](https://github.com/OBDb) y se distribuyen bajo **CC-BY-SA-4.0** (el archivo de datos; el código de RevScope sigue en Apache-2.0).
+De las entradas incluidas, 461 derivan de [OBDb](https://github.com/OBDb) y 6 de TVS Apache fueron medidas con RevScope el 2026-12-28. Todas se distribuyen bajo **CC-BY-SA-4.0** (el archivo de datos; el código de RevScope sigue en Apache-2.0).
 
 **Seguridad**: el servidor solo se enlaza a tu IP de **WiFi** (nunca datos móviles) y un vigilante interno revisa cada 60 segundos que esa IP siga siendo la misma — si cambias de red o pierdes el WiFi, se apaga solo. Actívalo únicamente en redes de confianza (tu casa, tu taller).
 

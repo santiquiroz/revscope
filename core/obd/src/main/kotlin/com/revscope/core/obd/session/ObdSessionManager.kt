@@ -167,7 +167,7 @@ class ObdSessionManager @Inject constructor(
     val isGpsSessionActive: StateFlow<Boolean> = _gpsSessionActive.asStateFlow()
 
     /**
-     * Whether the connected ECU supports PID 01 A6 (odometer) — null while unknown
+     * Whether the connected ECU supports odometer readings (PID A6 or DID 0178) — null while unknown
      * (not connected yet, or negotiation hasn't finished the one-shot check). See
      * [checkOdometerOnce].
      */
@@ -261,7 +261,9 @@ class ObdSessionManager @Inject constructor(
     private val sessionAggregator =
         SessionAggregator(sessionDao, telemetryDao, imuDao, settings, gpsDao) { Region.detect(appContext) }
     private val odometerHistoryStore = OdometerHistoryStore(settings)
-    private val odometerChecker = OdometerChecker(registry, odometerHistoryStore, sessionDao, resolver)
+    private val odometerChecker = OdometerChecker(registry, odometerHistoryStore, sessionDao, resolver) {
+        _activeProfile.value?.id == it
+    }
     val odometerCheck: StateFlow<OdometerChecker.Result?> = odometerChecker.lastResult
     private var activeScheduler: PidScheduler? = null
     @Volatile private var linkPipeline: LinkPipeline? = null
@@ -369,7 +371,7 @@ class ObdSessionManager @Inject constructor(
     /** Manual profile activation from the profiles screen. Persisted across restarts. */
     fun setActiveProfile(profile: VehicleProfileEntity?) {
         val resolvedProfile = withCurrentAdapterLinked(profile)
-        _activeProfile.value = resolvedProfile
+        updateActiveProfile(resolvedProfile)
         alertsEngine.setRedlineOverride(resolvedProfile?.redlineRpm, resolvedProfile?.vehicleType ?: VehicleType.CAR)
         scope.launch {
             persistAdapterLinkIfChanged(profile, resolvedProfile)
@@ -380,6 +382,12 @@ class ObdSessionManager @Inject constructor(
                 }
             }
         }
+    }
+
+    private fun updateActiveProfile(profile: VehicleProfileEntity?) {
+        val changed = _activeProfile.value?.id != profile?.id
+        _activeProfile.value = profile
+        if (changed) odometerChecker.clear()
     }
 
     /** Refreshes the in-memory active profile after an external DB update. */
@@ -418,7 +426,7 @@ class ObdSessionManager @Inject constructor(
         runCatching {
             val id = settings.data.first()[PreferencesKeys.ACTIVE_PROFILE_ID] ?: return
             profileDao.getById(id)?.let {
-                _activeProfile.value = it
+                updateActiveProfile(it)
                 alertsEngine.setRedlineOverride(it.redlineRpm, it.vehicleType)
             }
         }.onFailure { Timber.w(it, "ObdSessionManager: failed to load active profile") }
@@ -444,16 +452,23 @@ class ObdSessionManager @Inject constructor(
     }
 
     /**
-     * One-shot odometer read+compare (PID 01 A6) right after negotiation — see
-     * [OdometerChecker]. A no-op (near-instant) when the ECU doesn't support the PID;
-     * a real ~200ms-5s roundtrip only on vehicles that do.
+     * One-shot odometer read+compare (PID A6 with DID 0178 fallback) after negotiation.
      */
     private suspend fun checkOdometerOnce(bt: Transport) {
-        _odometerSupported.value = odometerChecker.isSupported()
-        val profileId = _activeProfile.value?.id ?: return
-        runCatching { odometerChecker.check(bt, profileId) }
-            .onSuccess { result -> result?.let { syncOdometerBaseFromEcu(it) } }
-            .onFailure { Timber.w(it, "ObdSessionManager: odometer check failed") }
+        val profileId = _activeProfile.value?.id
+        val result = if (profileId != null) {
+            runCatching { odometerChecker.check(bt, profileId) }
+                .onFailure {
+                    if (it is CancellationException) throw it
+                    Timber.w(it, "ObdSessionManager: odometer check failed")
+                }
+                .getOrNull()
+        } else {
+            null
+        }
+        if (_activeProfile.value?.id != profileId) return
+        result?.let { syncOdometerBaseFromEcu(it) }
+        _odometerSupported.value = (result != null) || odometerChecker.isSupported()
     }
 
     /**
@@ -761,7 +776,10 @@ class ObdSessionManager @Inject constructor(
     suspend fun checkOdometerNow(): OdometerChecker.Result? {
         val bt = transport ?: return null
         val profileId = _activeProfile.value?.id ?: return null
-        return odometerChecker.check(bt, profileId)
+        val result = odometerChecker.check(bt, profileId)
+        if (_activeProfile.value?.id != profileId) return null
+        if (result != null) _odometerSupported.value = true
+        return result
     }
 
     /** Stored odometer reading history for the given profile — feeds the history list/CSV export. */
