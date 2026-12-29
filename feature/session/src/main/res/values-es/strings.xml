@@ -29,6 +29,7 @@
     <string name="trips_export_imu">IMU</string>
     <string name="trips_export_gps">GPS</string>
     <string name="trips_export_all">Todo</string>
+    <string name="trips_export_gpx">Ruta GPX</string>
     <string name="trips_vehicle_source">Fuente:</string>
     <string name="trips_duration">Duración</string>
     <string name="trips_distance">Distancia</string>
