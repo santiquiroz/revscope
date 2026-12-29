@@ -129,12 +129,12 @@ class FastCaptureViewModel @Inject constructor(
         registry.allDefinitions().filter { it.mode == "01" }.sortedBy { it.pid }
 
     fun disponibilidad(pid: String): DisponibilidadPid {
-        val nombre = registry.getDefinition(pid)?.nameEs?.lowercase()
+        val nombre = registry.getDefinition(pid)?.displayName(resolver.locale)?.lowercase()
             ?: resolver.get(R.string.sensors_this_parameter)
         return DisponibilidadPid.resolver(pid, nombre, registry, resolver)
     }
 
-    fun nombreDe(pid: String): String = registry.getDefinition(pid)?.nameEs ?: pid
+    fun nombreDe(pid: String): String = registry.getDefinition(pid)?.displayName(resolver.locale) ?: pid
 
     fun alternar(pid: String) {
         val disponibilidad = disponibilidad(pid)

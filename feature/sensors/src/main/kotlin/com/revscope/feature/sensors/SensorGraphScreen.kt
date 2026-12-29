@@ -144,7 +144,7 @@ fun SensorGraphScreen(
                 }
                 if (!modoCaptura) {
                     IconButton(
-                        onClick = { scope.launch { exportSensorHistory(context, currentDef, history, resolver) } },
+                        onClick = { scope.launch { exportSensorHistory(context, currentDef, history, resolver, locale) } },
                         enabled = currentDef != null && history.isNotEmpty(),
                     ) {
                         Icon(
@@ -198,7 +198,7 @@ fun SensorGraphScreen(
             ) {
                 vm.availablePids.forEach { def ->
                     ChipSeleccion(
-                        texto = def.nameEs,
+                        texto = def.displayName(locale),
                         seleccionado = def.pid == selectedPid,
                         onClick = { vm.selectPid(def.pid) },
                     )
@@ -271,6 +271,7 @@ private suspend fun exportSensorHistory(
     def: PidDefinition?,
     history: List<ObdReading>,
     resolver: StringResolver,
+    locale: java.util.Locale,
 ) {
     if (def == null || history.isEmpty()) return
     CsvShare.shareCsv(
@@ -282,7 +283,7 @@ private suspend fun exportSensorHistory(
                 CsvShare.isoTimestamp(reading.timestamp),
                 reading.timestamp,
                 def.pid,
-                def.nameEs,
+                def.displayName(locale),
                 reading.value,
                 def.unit,
             )

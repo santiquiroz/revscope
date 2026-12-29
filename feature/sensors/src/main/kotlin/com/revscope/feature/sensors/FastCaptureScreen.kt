@@ -136,6 +136,7 @@ internal fun SelectorPids(
     onElegirPedalYMariposa: () -> Unit,
     onAlternar: (String) -> Unit,
 ) {
+    val locale = LocalConfiguration.current.locales[0]
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(
             pluralStringResource(
@@ -160,7 +161,7 @@ internal fun SelectorPids(
                     texto = stringResource(
                         if (noDisponible) R.string.sensors_pid_item_unavailable else R.string.sensors_pid_item,
                         def.pid,
-                        def.nameEs,
+                        def.displayName(locale),
                     ),
                     seleccionado = def.pid in seleccion,
                     onClick = { onAlternar(def.pid) },

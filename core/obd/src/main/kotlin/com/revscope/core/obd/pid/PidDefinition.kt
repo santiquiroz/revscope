@@ -1,5 +1,7 @@
 package com.revscope.core.obd.pid
 
+import java.util.Locale
+
 /**
  * Describes one OBD-II PID — its mode, identifier, formula, and display metadata.
  * Instances are loaded from pids_mode01.json via [PidRegistry].
@@ -29,4 +31,7 @@ data class PidDefinition(
 ) {
     /** Fully qualified identifier used in request strings (e.g. "010C"). */
     val fullId: String get() = "${mode.uppercase()}${pid.uppercase()}"
+
+    fun displayName(locale: Locale): String =
+        if (locale.language.equals("es", ignoreCase = true)) nameEs else name
 }
