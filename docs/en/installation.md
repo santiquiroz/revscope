@@ -67,12 +67,13 @@ RevScope can stream heart rate from a Galaxy Watch (Wear OS) to your phone, wher
 
 ## Android Auto (optional)
 
-Because RevScope is not on Google Play, displaying it on your car screen requires sideloading:
+Android Auto only runs Car App Library (template) apps installed from Google Play. The GitHub Releases APK (sideload) won't appear in the car's launcher even with developer mode and "Unknown sources" enabled; that setting only applies to media, messaging, and parked apps.
 
-1. In the **Android Auto** app on your phone, enable **developer mode** (tap the version several times, just like in Android Settings) and enable **"Unknown sources"**.
-2. With your phone connected to the car (cable or wireless), RevScope will be available on the vehicle screen.
+To use it in a real car, upload the release APK to Google Play Console -> Internal app sharing (no review, accepts the debug-signed APK) or an internal test track, and install it from the link on the phone through the Play Store. Once connected to the car, RevScope appears in the launcher.
 
-On the car display you will see a simple dashboard with **speed, RPM, engine temperature, and battery voltage**, updated once per second (the Android Auto library does not allow arbitrary custom gauges outside navigation apps). If connection to the adapter is lost, a **Reconnect** button appears directly on the car screen.
+On the car display you will see a simple dashboard with speed, RPM, engine temperature, and battery voltage, updated once per second (the Android Auto library does not allow arbitrary custom gauges outside navigation apps). If connection to the adapter is lost, a Reconnect button appears directly on the car screen.
+
+To test without Play: use the Android Auto Desktop Head Unit (DHU) with the phone over adb.
 
 ---
 

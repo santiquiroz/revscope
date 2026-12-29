@@ -27,8 +27,9 @@ private val CAR_TOAST_ALERT_TYPES = setOf(
 )
 
 /**
- * Android Auto entry point. Sideload-only (gauge apps aren't a Play-approved Auto
- * category) — enable "Unknown sources" in Android Auto developer settings.
+ * Android Auto entry point. Android Auto only lists Car App Library (template) apps
+ * installed from Google Play (Internal app sharing / internal test track); the
+ * sideloaded GitHub Releases APK does not appear even with Unknown sources enabled.
  *
  * Reads the same [ObdSessionManager] the phone UI uses: if the phone is connected
  * to the adapter, the car screen shows live data with zero extra setup. The manager
@@ -47,7 +48,7 @@ class RevScopeCarAppService : CarAppService() {
     lateinit var units: UnitFormatter
 
     override fun createHostValidator(): HostValidator =
-        // Personal/sideload build — accept any host (Android Auto, DHU)
+        // Build de sideload / internal app sharing - acepta cualquier host (Android Auto, DHU)
         HostValidator.ALLOW_ALL_HOSTS_VALIDATOR
 
     override fun onCreateSession(): Session = RevScopeCarSession(sessionManager, alertsEngine, units)
