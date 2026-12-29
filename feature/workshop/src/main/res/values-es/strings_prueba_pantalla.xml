@@ -37,6 +37,6 @@
     <!-- PruebaGuiadaViewModel -->
     <string name="workshop_prueba_pantalla_guardado_sesion_nueva">Resultado guardado en una sesión nueva</string>
     <string name="workshop_prueba_pantalla_no_guardado">No se pudo guardar el resultado</string>
-    <string name="workshop_prueba_pantalla_error_generico">Algo salió mal</string>
+    <string name="workshop_prueba_pantalla_error_generico">No se pudo completar el paso. Revisa la conexión con el adaptador e intenta de nuevo.</string>
     <string name="workshop_prueba_pantalla_no_calibra">Sin lectura del adaptador o con más de 1 V de diferencia: no se calibró</string>
 </resources>

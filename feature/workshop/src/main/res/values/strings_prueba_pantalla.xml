@@ -37,6 +37,6 @@
     <!-- PruebaGuiadaViewModel -->
     <string name="workshop_prueba_pantalla_guardado_sesion_nueva">Result saved to a new session</string>
     <string name="workshop_prueba_pantalla_no_guardado">Couldn\'t save the result</string>
-    <string name="workshop_prueba_pantalla_error_generico">Something went wrong</string>
+    <string name="workshop_prueba_pantalla_error_generico">Couldn\'t complete the step. Check the adapter connection and try again.</string>
     <string name="workshop_prueba_pantalla_no_calibra">No adapter reading or more than 1 V of difference: not calibrated</string>
 </resources>
