@@ -424,6 +424,26 @@ class SessionDetailViewModel @Inject constructor(
         }
     }
 
+    /**
+     * Writes the session GPS route as GPX 1.1 to app cache and returns a
+     * shareable content:// Uri. Runs on IO. Null when there's no GPS to share.
+     */
+    suspend fun exportGpx(): Uri? = withContext(Dispatchers.IO) {
+        try {
+            val points = gpsDao.pointsForSession(sessionId)
+            if (points.isEmpty()) return@withContext null
+            val exportDir = File(appContext.cacheDir, "exports").apply { mkdirs() }
+            val file = File(exportDir, "revscope_trip_$sessionId.gpx")
+            val trackName = "RevScope trip $sessionId" // i18n-ignore
+            val gpxPoints = points.map { GpxPoint(it.timestamp, it.latitude, it.longitude, it.speedKmh) }
+            file.bufferedWriter().use { out -> out.write(GpxFormat.build(trackName, gpxPoints)) }
+            FileProvider.getUriForFile(appContext, "${appContext.packageName}.fileprovider", file)
+        } catch (e: Exception) {
+            Timber.e(e, "SessionDetail: GPX export failed")
+            null
+        }
+    }
+
     private fun tripCsvPages() = TripCsvPages(
         obd = { after, size -> telemetryDao.pageForSession(sessionId, after.timestamp, after.id, size) },
         gps = { after, size -> gpsDao.pageForSession(sessionId, after.timestamp, after.id, size) },

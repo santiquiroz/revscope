@@ -157,6 +157,18 @@ fun SessionDetailScreen(
                                 }
                             }
                         },
+                        onExportGpx = {
+                            scope.launch {
+                                vm.exportGpx()?.let { uri ->
+                                    val intent = Intent(Intent.ACTION_SEND).apply {
+                                        type = "application/gpx+xml"
+                                        putExtra(Intent.EXTRA_STREAM, uri)
+                                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                                    }
+                                    context.startActivity(Intent.createChooser(intent, context.getString(R.string.trips_trip_share_chooser)))
+                                }
+                            }
+                        },
                     )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = RevScopeColors.Surface),
@@ -200,6 +212,7 @@ private fun ExportMenuButton(
     report: SessionDetailViewModel.TripReport?,
     onExportMetric: (SessionDetailViewModel.ExportMetric) -> Unit,
     onExportAll: () -> Unit,
+    onExportGpx: () -> Unit,
 ) {
     val options = exportMenuOptions(report)
     Box {
@@ -223,6 +236,14 @@ private fun ExportMenuButton(
                 onClick = {
                     onExpandedChange(false)
                     onExportAll()
+                },
+            )
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.trips_export_gpx)) },
+                enabled = report?.gpsTrack?.isNotEmpty() == true,
+                onClick = {
+                    onExpandedChange(false)
+                    onExportGpx()
                 },
             )
         }
