@@ -76,7 +76,7 @@ It serves as an assistive safety feature, not a certified emergency response sys
 
 ### Does RevScope work with Android Auto?
 
-Yes — via sideloading, since the app is not hosted on Google Play. It displays speed, RPM, engine temperature, and battery voltage on the dashboard screen. See step-by-step setup in [Installation](installation.md#android-auto-optional).
+The Android Auto dashboard (speed, RPM, engine temperature, and battery voltage) exists and works, but Android Auto only runs Car App Library apps installed from Google Play: the sideloaded GitHub Releases APK won't appear in the car. To use it, install it through Play Console Internal app sharing or an internal test track. See step-by-step setup in [Installation](installation.md#android-auto-optional).
 
 ### What about smartwatches?
 

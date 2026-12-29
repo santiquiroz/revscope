@@ -76,7 +76,7 @@ Es una función de apoyo, no un sistema de emergencias certificado: usa umbrales
 
 ### ¿RevScope funciona con Android Auto?
 
-Sí — mediante sideload, ya que la app no está en Google Play. Muestra velocidad, RPM, temperatura del motor y voltaje de batería en la pantalla del carro. Ver el paso a paso en [Instalación](instalacion.md#android-auto-opcional).
+El panel de Android Auto (velocidad, RPM, temperatura del motor y voltaje de batería) existe y funciona, pero Android Auto solo ejecuta apps de Car App Library instaladas desde Google Play: el APK de GitHub Releases por sideload no aparece en el carro. Para usarlo hay que instalarlo vía Internal app sharing o un internal test track de Play Console. Ver el paso a paso en [Instalación](instalacion.md#android-auto-opcional).
 
 ### ¿Y con un reloj inteligente?
 

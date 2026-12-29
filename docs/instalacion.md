@@ -67,12 +67,13 @@ RevScope puede transmitir el ritmo cardíaco desde un Galaxy Watch (Wear OS) al 
 
 ## Android Auto (opcional)
 
-Como RevScope no está en Google Play, mostrarlo en la pantalla del carro requiere sideload:
+Android Auto solo ejecuta apps de Car App Library (template) instaladas desde Google Play. El APK de GitHub Releases (sideload) no aparece en el lanzador del carro aunque actives el modo desarrollador y "Agregar apps de fuentes desconocidas"; ese ajuste solo aplica a apps de media, mensajería y modo estacionado.
 
-1. En la app **Android Auto** del teléfono, activa el **modo desarrollador** (toca varias veces la versión, igual que en Ajustes de Android) y habilita **"Agregar apps de fuentes desconocidas"**.
-2. Con el teléfono conectado al carro (cable o inalámbrico), RevScope aparecerá disponible en la pantalla del vehículo.
+Para usarlo en un carro real, sube el APK release a Google Play Console -> Internal app sharing (no pasa por revisión y acepta el APK firmado con la clave debug) o a un internal test track, e instálalo desde el link en el teléfono con Play Store. Al conectarlo al carro, RevScope aparece en el lanzador.
 
-En el carro verás un panel simple con **velocidad, RPM, temperatura del motor y voltaje de batería**, actualizado una vez por segundo (la librería de Android Auto no permite gauges libres fuera de apps de navegación). Si no hay conexión con el adaptador, aparece un botón **Reconectar** directamente en la pantalla del carro.
+En la pantalla del carro verás un panel simple con velocidad, RPM, temperatura del motor y voltaje de batería, actualizado una vez por segundo (la librería de Android Auto no permite gauges libres fuera de apps de navegación). Si no hay conexión con el adaptador, aparece un botón Reconectar en la pantalla del carro.
+
+Para probar sin Play: usa el Desktop Head Unit (DHU) de Android Auto con el teléfono por adb.
 
 ---
 
