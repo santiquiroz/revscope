@@ -1,8 +1,10 @@
 # Catálogo propietario: fuentes y hallazgos (2026-10-02)
 
-Archivo generado: `core/obd/src/main/assets/catalogo_propietario.json` (461 entradas, todas de tipo `lectura`, todas `verificado=false`).
+Archivo generado: `core/obd/src/main/assets/catalogo_propietario.json` (467 entradas, todas de tipo `lectura`; 461 con `verificado=false` de OBDb y 6 TVS Apache con `verificado=true`).
 
-Regla aplicada: ninguna entrada sin URL pública donde aparezca el identificador exacto. Todas las entradas salen de OBDb (JSON por marca/modelo) y se convirtieron por script: `bix/len/mul/div/add/sign` de OBDb pasan a fórmula exp4j sobre los bytes A, B, C... (A = primer byte tras el eco del DID). Los bits sueltos se expresan con `floor(X/2^k)%2`; los valores con signo con `raw-2^n*floor(raw/2^(n-1))`.
+Nota: las 6 entradas TVS Apache (`tvs.apache.ecu.*`) fueron medidas con RevScope el 2026-12-28 en una Apache RTR 160 4V 2024 y no provienen de OBDb.
+
+Para las 461 entradas de OBDb se aplicó la regla de incluir solo identificadores exactos con URL pública. Se convirtieron por script desde JSON por marca/modelo: `bix/len/mul/div/add/sign` de OBDb pasan a fórmula exp4j sobre los bytes A, B, C... (A = primer byte tras el eco del DID). Los bits sueltos se expresan con `floor(X/2^k)%2`; los valores con signo con `raw-2^n*floor(raw/2^(n-1))`.
 
 ## Conteo
 
@@ -10,7 +12,7 @@ Regla aplicada: ninguna entrada sin URL pública donde aparezca el identificador
 |---|---|---|---|---|
 | Mazda CX-30 | PCM (7E0) | 251 | 0 | 0 |
 | Mazda CX-30 | TCM (7E1) | 12 | 0 | 0 |
-| TVS Apache RTR 160 4V | n/a | 0 | 0 | 0 |
+| TVS Apache RTR 160 4V | ECM (7E0) | 6 | 0 | 0 |
 | Renault (genérico de marca, no confirmado en Kardian) | ECM (7E0) | 92 | 0 | 0 |
 | Nissan (genérico de marca, no confirmado en March K13) | ECM (7E0) | 53 | 0 | 0 |
 | Nissan (genérico de marca) | TCM (7E1, CVT) | 53 | 0 | 0 |

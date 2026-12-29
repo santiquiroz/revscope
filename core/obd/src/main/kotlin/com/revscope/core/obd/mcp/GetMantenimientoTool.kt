@@ -28,8 +28,12 @@ class GetMantenimientoTool @Inject constructor(
         val sumaSesiones = sessionDao.observeSumDistanceKmForProfile(profile.id).first()
         val odometro = MaintenanceCalculator.odometroActual(profile.odometerBaseKm, sumaSesiones)
         val estados = MaintenanceCalculator.calculate(odometro, items)
+        val checkEcu = sessionManager.odometerCheck.value
+            ?.takeIf { it.profileId == null || it.profileId == profile.id }
         return JSONObject()
             .put("odometroActualKm", odometro)
+            .put("odometroEcuKm", checkEcu?.reading?.km ?: JSONObject.NULL)
+            .put("odometroEcuFuente", checkEcu?.fuente?.name ?: JSONObject.NULL)
             .put(
                 "items",
                 JSONArray(

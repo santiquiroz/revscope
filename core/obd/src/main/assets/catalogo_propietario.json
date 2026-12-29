@@ -10606,6 +10606,144 @@
    "licencia": "CC-BY-SA-4.0",
    "verificado": false,
    "notas": "Señal del repositorio genérico Nissan de OBDb (fallback de marca); no hay confirmación de que aplique al March K13 HR12DE/HR15DE. OBDb marca este PID como de depuración (dbg): la decodificación no está confirmada."
+  },
+  {
+   "id": "tvs.apache.ecu.odometro_exacto",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0178"
+   ],
+   "formula": "(A*16777216+B*65536+C*256+D)/100",
+   "unidad": "km",
+   "descripcion": "Odometro total del ECU con resolucion de 0.01 km (DID UDS 0x0178).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Confirmado en un viaje GPS de 3.39 km: 11312.29 -> 11315.79 km."
+  },
+  {
+   "id": "tvs.apache.ecu.odometro_km",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0100"
+   ],
+   "formula": "A*16777216+B*65536+C*256+D",
+   "unidad": "km",
+   "descripcion": "Odometro total del ECU en kilometros enteros (DID 0x0100).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Confirmado: 11323 -> 11327 km tras un viaje de 3.39 km; coincide con 0x0197 y con la suma aproximada de 0x0198 + 0x0199."
+  },
+  {
+   "id": "tvs.apache.ecu.odometro_km_alt",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0197"
+   ],
+   "formula": "A*16777216+B*65536+C*256+D",
+   "unidad": "km",
+   "descripcion": "Odometro total del ECU en kilometros enteros, copia de 0x0100 (DID 0x0197).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Mismo valor que 0x0100 en todas las lecturas."
+  },
+  {
+   "id": "tvs.apache.ecu.contador_parcial",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0198"
+   ],
+   "formula": "A*16777216+B*65536+C*256+D",
+   "unidad": "km",
+   "descripcion": "Contador parcial del ECU (DID 0x0198; rol inferido).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Avanzo +3 km en un viaje de 3.39 km; sumado a 0x0199 (4334) da 11326, cercano al odometro entero (11327). Rol exacto sin confirmar."
+  },
+  {
+   "id": "tvs.apache.ecu.contador_parcial_alt",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0199"
+   ],
+   "formula": "A*16777216+B*65536+C*256+D",
+   "unidad": "km",
+   "descripcion": "Contador parcial del ECU (DID 0x0199; rol inferido).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Sin cambios durante el viaje de prueba; 0198 + 0199 da 11326, cercano al odometro entero (11327). Rol exacto sin confirmar."
+  },
+  {
+   "id": "tvs.apache.ecu.arranques",
+   "marca": "TVS",
+   "modelos": [
+    "Apache RTR 160 4V"
+   ],
+   "anios": "2024",
+   "modulo": "ECM",
+   "header": "7E0",
+   "tipo": "lectura",
+   "pasos": [
+    "22 0194"
+   ],
+   "formula": "A*256+B",
+   "unidad": "",
+   "descripcion": "Contador de arranques o viajes del ECU (DID 0x0194; rol inferido).",
+   "requiereSecurityAccess": false,
+   "riesgo": "bajo",
+   "fuente": "RevScope sobre TVS Apache RTR 160 4V 2024 (medido 2026-12-28)",
+   "licencia": "CC-BY-SA-4.0",
+   "verificado": true,
+   "notas": "Paso de 1852 a 1853 (+1) tras un viaje."
   }
  ]
 }

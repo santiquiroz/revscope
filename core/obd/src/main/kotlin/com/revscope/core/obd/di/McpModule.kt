@@ -18,6 +18,7 @@ import com.revscope.core.obd.mcp.GetEstadoTool
 import com.revscope.core.obd.mcp.GetGuiaDtcTool
 import com.revscope.core.obd.mcp.GetInformeTallerTool
 import com.revscope.core.obd.mcp.GetMantenimientoTool
+import com.revscope.core.obd.mcp.GetOdometroTool
 import com.revscope.core.obd.mcp.GetPruebaGuiadaTool
 import com.revscope.core.obd.mcp.GetSesionTallerTool
 import com.revscope.core.obd.mcp.GetViajeDetalleTool
@@ -77,6 +78,7 @@ object McpModule {
         getChequeoSalud: GetChequeoSaludTool,
         getDtc: GetDtcTool,
         getMantenimiento: GetMantenimientoTool,
+        getOdometro: GetOdometroTool,
         getDocumentos: GetDocumentosTool,
         finalizarViaje: FinalizarViajeTool,
         iniciarViaje: IniciarViajeTool,
@@ -117,7 +119,7 @@ object McpModule {
         mapaBitsCan: MapaBitsCanTool,
         leerGpsCapturaCan: LeerGpsCapturaCanTool,
     ): List<McpTool> = listOf(
-        getEstado, getViajes, getViajeDetalle, getChequeoSalud, getDtc, getGuiaDtc, getMantenimiento, getDocumentos,
+        getEstado, getViajes, getViajeDetalle, getChequeoSalud, getDtc, getGuiaDtc, getMantenimiento, getOdometro, getDocumentos,
         finalizarViaje, iniciarViaje, borrarDtc,
         getMuestreo, setMuestreo, iniciarCaptura, getCaptura, detenerCaptura,
         getSesionTaller, getInformeTaller, iniciarSesionTaller, agregarNotaTaller, registrarMedicion,

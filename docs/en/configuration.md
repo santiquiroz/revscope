@@ -263,12 +263,12 @@ Every write operation executed via MCP (`borrar_dtc` and tools under «Allow wor
 
 `get_catalogo` compiles brand-specific diagnostic operations not defined in standard OBD:
 
-- **Built into the app** (`catalogo_propietario.json`): 461 readings curated from public sources, all marked `verificado: false`. 263 cover Mazda CX-30 PCM and transmission parameters (oil life, fuel dilution, timing chain stretch, per-cylinder misfires…, largely validated on Mazda3), and 198 cover generic Renault and Nissan commands, unconfirmed on Kardian or March. **No public definitions exist for the TVS Apache** (beyond identifying Bosch fuel injection) and no public write routines exist for any of these vehicles. Source documentation is detailed in [catalogo-propietario-fuentes.md](../catalogo-propietario-fuentes.md).
+- **Built into the app** (`catalogo_propietario.json`): 467 readings (461 curated from public sources, all marked `verificado: false`, plus 6 measured on a 2024 Apache RTR 160 4V). 263 cover Mazda CX-30 PCM and transmission parameters (oil life, fuel dilution, timing chain stretch, per-cylinder misfires…, largely validated on Mazda3), 198 cover generic Renault and Nissan commands, unconfirmed on Kardian or March, and 6 were measured on a 2024 Apache RTR 160 4V (odometer via DID 0x0178 and counters; see catalog). No public write routines exist for any of these vehicles. Source documentation is detailed in [catalogo-propietario-fuentes.md](../catalogo-propietario-fuentes.md).
 - **User catalog**: custom definitions saved via `guardar_en_catalogo` (or by AI clients with control permissions). If an `id` collides with a built-in entry, user definitions take precedence.
 
 To discover proprietary channels on your vehicle: `descubrir_modulos` → `leer_did` across DID ranges → `guardar_en_catalogo` for meaningful responses. Read commands execute without interactive confirmation; writes and routines (`ejecutar_catalogo`, `comando_escritura`) require explicit approval.
 
-Built-in entries derive from [OBDb](https://github.com/OBDb) and are distributed under **CC-BY-SA-4.0** (data definitions; RevScope application code remains licensed under Apache-2.0).
+Of the built-in entries, 461 derive from [OBDb](https://github.com/OBDb) and 6 TVS Apache readings were measured with RevScope on 2026-12-28. All are distributed under **CC-BY-SA-4.0** (data definitions; RevScope application code remains licensed under Apache-2.0).
 
 **Security**: the server binds exclusively to your **Wi-Fi** IP address (never mobile data), and an internal monitor verifies IP consistency every 60 seconds — disconnecting from Wi-Fi or changing networks immediately shuts down the server. Enable only on trusted networks (home, personal workshop).
 
