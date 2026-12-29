@@ -111,7 +111,7 @@ To contribute a new language or improve existing strings, open an issue using th
 
 ## 🛠 For developers
 
-Kotlin · Jetpack Compose · Hilt · Room (additive migrations) · custom ELM327 pipeline (CAN batching, circuit breaker, polling priority scheduler) · Vico · MapLibre + PMTiles · Ferrostar · NanoHTTPD (MCP server). Multi-module architecture with 1,700+ JVM unit tests. Build and extension instructions are in [docs/en/development.md](docs/en/development.md).
+Kotlin · Jetpack Compose · Hilt · Room (additive migrations) · custom ELM327 pipeline (CAN batching, circuit breaker, polling priority scheduler) · Vico · MapLibre + PMTiles · Ferrostar · NanoHTTPD (MCP server). Multi-module architecture with 2,200+ JVM unit tests. Build and extension instructions are in [docs/en/development.md](docs/en/development.md).
 
 ## License
 
