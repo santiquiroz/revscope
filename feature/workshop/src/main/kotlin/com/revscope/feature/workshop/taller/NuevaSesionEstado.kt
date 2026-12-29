@@ -94,6 +94,7 @@ internal object FechasSesion {
 
     fun dia(instante: Long, zona: ZoneId, locale: Locale): String {
         if (locale.language == "es") return FechasTaller.dia(instante, zona)
+        if (locale.language == "pt") return patron("d 'de' MMM", instante, zona, locale) // i18n-ignore
         val formatter = DateTimeFormatterBuilder()
             .appendText(ChronoField.MONTH_OF_YEAR, TextStyle.SHORT)
             .appendLiteral(' ')
@@ -104,6 +105,7 @@ internal object FechasSesion {
 
     fun fecha(instante: Long, zona: ZoneId, locale: Locale): String {
         if (locale.language == "es") return FechasTaller.fecha(instante, zona)
+        if (locale.language == "pt") return patron("d 'de' MMM 'de' yyyy", instante, zona, locale) // i18n-ignore
         val formatter = DateTimeFormatterBuilder()
             .appendText(ChronoField.MONTH_OF_YEAR, TextStyle.SHORT)
             .appendLiteral(' ')
@@ -113,6 +115,9 @@ internal object FechasSesion {
             .toFormatter(locale)
         return formatter.format(Instant.ofEpochMilli(instante).atZone(zona))
     }
+
+    private fun patron(patron: String, instante: Long, zona: ZoneId, locale: Locale): String =
+        DateTimeFormatter.ofPattern(patron, locale).format(Instant.ofEpochMilli(instante).atZone(zona))
 
     fun fechaHora(instante: Long, zona: ZoneId, locale: Locale): String {
         if (locale.language == "es") return FechasTaller.fechaHora(instante, zona)

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vehicle status: DocumentStatusCalculator -->
+    <string name="obd_doc_title_soat">Seguro obrigatório (SOAT)</string>
+    <string name="obd_doc_title_rtm">Inspeção veicular (RTM)</string>
+    <string name="obd_doc_title_insurance">Seguro</string>
+    <string name="obd_doc_title_mot">MOT</string>
+    <string name="obd_doc_title_safety_inspection">Inspeção de segurança</string>
+    <string name="obd_doc_title_inspection">Inspeção veicular</string>
+    <string name="obd_doc_title_comprehensive">Seguro contra todos os riscos</string>
+    <string name="obd_doc_title_license">Carteira de habilitação (CNH)</string>
+    <string name="obd_doc_title_pico_placa">Pico y placa</string>
+    <string name="obd_doc_not_configured">Não configurado</string>
+    <string name="obd_doc_expires_today">Vence hoje</string>
+    <plurals name="obd_doc_expires_in_days">
+        <item quantity="one">Vence em %1$d dia</item>
+        <item quantity="other">Vence em %1$d dias</item>
+    </plurals>
+    <plurals name="obd_doc_expired_days_ago">
+        <item quantity="one">Venceu há 1 dia</item>
+        <item quantity="other">Venceu há %1$d dias</item>
+    </plurals>
+    <string name="obd_doc_banner_expired">%1$s vencido</string>
+    <string name="obd_doc_banner_pico_placa_until">Pico y placa até %1$d:00</string>
+    <string name="obd_doc_banner_pico_placa_today">Restrição de pico y placa hoje</string>
+    <string name="obd_doc_pico_placa_wait_until">Não dirija até %1$s:00</string>
+    <string name="obd_doc_pico_placa_restricted_until">Você tem restrição hoje até %1$s:00</string>
+    <string name="obd_doc_pico_placa_update_rules">Atualizar as regras deste período</string>
+    <string name="obd_doc_pico_placa_motorcycles_exempt">Motos isentas em %1$s</string>
+    <string name="obd_doc_pico_placa_free">Você está liberado para dirigir</string>
+    <string name="obd_doc_pico_placa_rules_pending">Configure o rodízio atual de %1$s em Configurações (JSON)</string>
+
+    <!-- Pico y placa rules summary: CityRulesFormatter -->
+    <string name="obd_city_rules_weekday_mon">Seg</string>
+    <string name="obd_city_rules_weekday_tue">Ter</string>
+    <string name="obd_city_rules_weekday_wed">Qua</string>
+    <string name="obd_city_rules_weekday_thu">Qui</string>
+    <string name="obd_city_rules_weekday_fri">Sex</string>
+    <string name="obd_city_rules_parity">Ímpar:%1$s Par:%2$s</string>
+    <string name="obd_city_rules_motorcycles_exempt">" · motos isentas"</string>
+
+    <!-- Daily notice: DailyStatusNotifier -->
+    <string name="obd_daily_status_title">Situação do veículo</string>
+    <string name="obd_daily_status_channel">Documentos do veículo</string>
+
+    <!-- Health check: DiagnosticRules -->
+    <string name="obd_diag_area_mixture">Mistura de combustível</string>
+    <string name="obd_diag_area_o2">Sonda lambda</string>
+    <string name="obd_diag_area_electrical">Parte elétrica</string>
+    <string name="obd_diag_area_cooling">Arrefecimento</string>
+    <string name="obd_diag_area_readiness">Monitores de prontidão</string>
+    <string name="obd_diag_ltft_ok">Correção de combustível de longo prazo %1$s%%</string>
+    <string name="obd_diag_ltft_ok_cause">A ECU está compensando dentro da faixa normal</string>
+    <string name="obd_diag_ltft_fail">Correção de combustível de longo prazo %1$s%% fora de controle</string>
+    <string name="obd_diag_ltft_fail_cause">A ECU não consegue corrigir a mistura — verifique todo o sistema de combustível</string>
+    <string name="obd_diag_ltft_lean">Mistura pobre (LTFT +%1$s%%)</string>
+    <string name="obd_diag_ltft_lean_cause">Mistura pobre: vazamentos de vácuo, bicos injetores sujos ou sensor MAF sujo</string>
+    <string name="obd_diag_ltft_rich">Mistura rica (LTFT %1$s%%)</string>
+    <string name="obd_diag_ltft_rich_cause">Mistura rica: bico injetor vazando, pressão de combustível alta ou MAF descalibrado</string>
+    <string name="obd_diag_total_trim_high">Correção total %1$s%% alta demais</string>
+    <string name="obd_diag_total_trim_high_cause">A correção de curto prazo somada à de longo prazo passa de ±%1$s%% — condição de mistura ativa</string>
+    <string name="obd_diag_total_trim_ok">Correção total %1$s%%</string>
+    <string name="obd_diag_total_trim_ok_cause">Correções combinadas dentro da faixa</string>
+    <string name="obd_diag_o2_few_samples">Amostras insuficientes</string>
+    <string name="obd_diag_o2_few_samples_cause">São necessárias mais leituras para diagnosticar o sensor</string>
+    <string name="obd_diag_o2_stuck_low">Sonda lambda travada em baixa (&lt;%1$sV)</string>
+    <string name="obd_diag_o2_stuck_low_cause">Sensor lento ou desgastado, ou mistura extremamente pobre</string>
+    <string name="obd_diag_o2_stuck_high">Sonda lambda travada em alta (&gt;%1$sV)</string>
+    <string name="obd_diag_o2_stuck_high_cause">Sensor contaminado ou mistura extremamente rica</string>
+    <string name="obd_diag_o2_switching">Sonda lambda oscilando</string>
+    <string name="obd_diag_o2_switching_cause">O sensor está oscilando — comportamento saudável</string>
+    <string name="obd_diag_voltage_low_running">Tensão %1$sV baixa com o motor ligado</string>
+    <string name="obd_diag_voltage_low_running_cause">O alternador/estator não está carregando direito</string>
+    <string name="obd_diag_battery_low">Bateria baixa (%1$sV)</string>
+    <string name="obd_diag_battery_low_cause">Bateria descarregada ou perto do fim da vida útil</string>
+    <string name="obd_diag_voltage_ok">Tensão %1$sV</string>
+    <string name="obd_diag_voltage_ok_cause">Sistema de carga dentro da faixa</string>
+    <string name="obd_diag_overheating">Superaquecimento (%1$s°C)</string>
+    <string name="obd_diag_overheating_cause">Desligue o motor — verifique o líquido de arrefecimento, a bomba d\'água, a ventoinha e a válvula termostática</string>
+    <string name="obd_diag_overheating_cause_air_oil">Desligue o motor — verifique o nível e o estado do óleo, o fluxo de ar sobre o motor e se há mistura pobre</string>
+    <string name="obd_diag_temp_high_engine_off">Temperatura alta com o motor desligado (%1$s°C)</string>
+    <string name="obd_diag_temp_high_engine_off_cause">Calor residual após desligar — repita a verificação com o motor ligado</string>
+    <string name="obd_diag_temperature_ok">Temperatura %1$s°C</string>
+    <string name="obd_diag_temperature_ok_cause">Dentro da faixa de operação</string>
+    <plurals name="obd_diag_mil_on">
+        <item quantity="one">Luz de injeção (MIL) acesa — %1$d código</item>
+        <item quantity="other">Luz de injeção (MIL) acesa — %1$d códigos</item>
+    </plurals>
+    <string name="obd_diag_mil_on_cause">Há falhas ativas — verifique os códigos de falha (DTC) antes da inspeção veicular</string>
+    <string name="obd_diag_mil_off">Luz de injeção apagada</string>
+    <string name="obd_diag_mil_off_cause">Nenhuma falha ativa reportada</string>
+    <string name="obd_diag_monitor_ready">%1$s: pronto</string>
+    <string name="obd_diag_monitor_ready_cause">Monitor concluído</string>
+    <string name="obd_diag_monitor_not_ready">%1$s: NÃO pronto</string>
+    <string name="obd_diag_monitor_not_ready_cause">Monitor incompleto — rode de 20 a 30 min em condições variadas antes da inspeção veicular</string>
+
+    <!-- Battery trend: BatteryTrendAnalyzer -->
+    <plurals name="obd_battery_trend_no_data">
+        <item quantity="one">É necessária pelo menos %1$d viagem com dados de tensão</item>
+        <item quantity="other">São necessárias pelo menos %1$d viagens com dados de tensão</item>
+    </plurals>
+    <string name="obd_battery_trend_declining">A tensão de carga caiu %1$s V em relação às viagens anteriores — verifique a bateria/alternador antes de ficar na mão</string>
+    <string name="obd_battery_trend_weak">Carga média %1$s V (esperado &gt;13,2 V com o motor ligado)</string>
+    <string name="obd_battery_trend_stable">Carga estável em %1$s V</string>
+
+    <!-- Mode 06: Mode06MidNames -->
+    <string name="obd_mode06_catalyst_b1">Catalisador B1</string>
+    <string name="obd_mode06_catalyst_b2">Catalisador B2</string>
+    <string name="obd_mode06_misfire_general">Falha de ignição geral</string>
+    <string name="obd_mode06_misfire_cylinder">Falha de ignição no cilindro %1$d</string>
+    <string name="obd_mode06_mid">MID %1$s</string>
+
+    <!-- Odometer: OdometerVerifier -->
+    <string name="obd_odometer_area">Odômetro</string>
+    <string name="obd_odometer_baseline">Referência registrada (%1$s km)</string>
+    <string name="obd_odometer_baseline_cause">Primeira leitura do odômetro da ECU — as próximas leituras serão comparadas com esta</string>
+    <string name="obd_odometer_rolled_back">O odômetro andou para trás (%1$s km → %2$s km)</string>
+    <string name="obd_odometer_rolled_back_cause">Possível adulteração do odômetro — a quilometragem não pode diminuir</string>
+    <string name="obd_odometer_behind_app">O odômetro avançou %1$s km, mas o app registrou %2$s km rodados</string>
+    <string name="obd_odometer_behind_app_cause">O odômetro avança menos que a distância registrada pelo app — possível adulteração ou leitura não confiável</string>
+    <string name="obd_odometer_reading">Odômetro %1$s km</string>
+    <string name="obd_odometer_window_too_short">janela curta demais para comparar</string>
+    <string name="obd_odometer_consistent">Leitura consistente com a distância registrada pelo app</string>
+</resources>

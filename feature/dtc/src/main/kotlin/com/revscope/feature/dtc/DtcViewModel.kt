@@ -209,7 +209,7 @@ class DtcViewModel @Inject constructor(
     private fun freezeFrameItem(reading: ObdReading): FreezeFrameItem {
         val definition = registry.getDefinition(reading.pid)
         val label = definition?.let {
-            if (resolver.locale.language == "en") it.name else it.nameEs
+            if (resolver.locale.language == "es") it.nameEs else it.name
         } ?: reading.pid
         return FreezeFrameItem(label = label, value = valorFreezeFrame(reading.value, reading.unit, units, resolver.locale))
     }

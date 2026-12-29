@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obd_prueba_tps_barrido">Varredura do TPS</string>
+    <string name="obd_prueba_minimo_retorno">Marcha lenta e retorno</string>
+    <string name="obd_prueba_arranque_frio">Partida a frio</string>
+    <string name="obd_prueba_bateria_carga">Bateria e carga</string>
+    <string name="obd_prueba_map_baro">MAP versus pressão barométrica</string>
+
+    <string name="obd_prueba_baja_confianza">%1$s (baixa confiança pela taxa de amostragem)</string>
+    <string name="obd_prueba_sin_terminar">%1$s não concluído</string>
+    <plurals name="obd_prueba_pasos_completos">
+        <item quantity="one">%1$s · %2$d de %3$d etapa concluída</item>
+        <item quantity="other">%1$s · %2$d de %3$d etapas concluídas</item>
+    </plurals>
+
+    <string name="obd_origen_multimetro">Calibrado com o multímetro</string>
+    <string name="obd_origen_editado">Editado por você</string>
+    <string name="obd_origen_sin_calibrar">Não calibrado</string>
+    <string name="obd_origen_tipico_editable">Típico (editável)</string>
+    <string name="obd_calibracion_sin_calibrar">Não calibrado: o AT RV mede com precisão de ±0,1-0,2&#160;V (típico)</string>
+
+    <string name="obd_banda_por_debajo">abaixo</string>
+    <string name="obd_banda_por_encima">acima</string>
+
+    <string name="obd_bateria_titulo_paso_contacto">Ignição ligada</string>
+    <string name="obd_bateria_titulo_paso_arranque">Partida</string>
+    <string name="obd_bateria_titulo_paso_minimo">Marcha lenta</string>
+    <string name="obd_bateria_titulo_paso_rpm_altas">Rotação alta</string>
+
+    <string name="obd_bateria_comprobacion_contacto_farola">Bateria, ignição ligada (farol aceso)</string>
+    <string name="obd_bateria_comprobacion_contacto_sin_cargas">Bateria, ignição ligada (sem cargas elétricas)</string>
+    <string name="obd_bateria_comprobacion_valle_arranque">Ponto mais baixo durante a partida</string>
+    <string name="obd_bateria_comprobacion_adaptador_aguanto">O adaptador continuou respondendo durante a partida</string>
+    <string name="obd_bateria_comprobacion_carga_minimo">Carga em marcha lenta (acima da tensão em repouso)</string>
+    <string name="obd_bateria_comprobacion_carga_altas">Carga em rotação alta</string>
+    <string name="obd_bateria_comprobacion_maximo">Máximo com o motor em funcionamento</string>
+
+    <string name="obd_bateria_titulo_sin_datos">Sem leituras de tensão do adaptador</string>
+    <string name="obd_bateria_titulo_sobrecarga">Sobrecarga: %1$s com o motor em funcionamento</string>
+    <string name="obd_bateria_titulo_arranque_bajo">A tensão cai para %1$s durante a partida</string>
+    <string name="obd_bateria_titulo_adaptador_reiniciado">O adaptador reiniciou durante a partida</string>
+    <string name="obd_bateria_titulo_no_carga">Não está carregando: %1$s em rotação alta</string>
+    <string name="obd_bateria_titulo_carga_alta">Tensão de carga alta: %1$s em rotação alta</string>
+    <string name="obd_bateria_titulo_sin_carga_en_minimo">Carrega em rotação alta, mas não em marcha lenta</string>
+    <string name="obd_bateria_titulo_bateria_baja">A carga parece normal, mas a bateria está baixa em repouso</string>
+    <string name="obd_bateria_titulo_normal">Bateria e carga dentro das faixas</string>
+
+    <string name="obd_bateria_aviso_farola">Em muitas motos o farol fica aceso com a ignição (AHO), e isso reduz a tensão.</string>
+    <string name="obd_bateria_nota_at_rv">O AT RV mede no conector OBD com precisão de ±0,1-0,2&#160;V (típico): para um ajuste fino, calibre o offset do veículo com o multímetro nos terminais da bateria.</string>
+    <string name="obd_bateria_interp_sin_datos">O adaptador não retornou leituras de tensão (AT RV): não há o que medir.</string>
+    <string name="obd_bateria_condicion_farola">com o farol aceso</string>
+    <string name="obd_bateria_condicion_sin_cargas">sem cargas elétricas</string>
+    <string name="obd_bateria_frase_contacto">Com a ignição ligada e o motor desligado, a leitura foi %1$s; o esperado, %3$s, é %2$s.</string>
+    <string name="obd_bateria_arranque_no_visto">Não foi observada queda de tensão na partida.</string>
+    <string name="obd_bateria_frase_arranque">Na partida, caiu para %1$s (%2$s abaixo do repouso); o esperado é %3$s.</string>
+    <string name="obd_bateria_reinicio_ultimo">A menor leitura que conseguiu registrar foi %1$s.</string>
+    <string name="obd_bateria_reinicio_enlace_perdido">a conexão com o adaptador foi perdida</string>
+    <string name="obd_bateria_reinicio_sin_respuesta">o adaptador não respondeu por %1$s&#160;s</string>
+    <string name="obd_bateria_frase_reinicio">Na partida, %1$s: ele reiniciou, o que costuma acontecer quando a tensão cai muito (normalmente abaixo de ~%2$s, conforme o adaptador).</string>
+    <string name="obd_bateria_carga_minimo">a leitura foi %1$s em marcha lenta</string>
+    <string name="obd_bateria_carga_altas">%1$s em rotação alta</string>
+    <string name="obd_bateria_partes_y">%1$s e %2$s</string>
+    <string name="obd_bateria_frase_carga">Com o motor em funcionamento, %1$s; a carga esperada é de %2$s.</string>
+    <string name="obd_bateria_veredicto_sobrecarga">Acima do máximo (%1$s): compatível com um regulador/retificador que não está limitando a carga; pode danificar a bateria e as lâmpadas.</string>
+    <string name="obd_bateria_veredicto_arranque_bajo">Compatível com bateria fraca ou sulfatada, terminais ou massas soltos ou corroídos, ou motor de partida consumindo corrente em excesso.</string>
+    <string name="obd_bateria_veredicto_no_carga">Compatível com regulador/retificador defeituoso, estator ou conector do estator com falha, ou fusível do circuito de carga aberto.</string>
+    <string name="obd_bateria_veredicto_carga_alta">Um pouco acima da faixa, sem chegar à sobrecarga: compatível com um regulador que está começando a falhar.</string>
+    <string name="obd_bateria_veredicto_sin_carga_en_minimo">Em marcha lenta não sobe acima do repouso: em motos pequenas isso pode ser normal, mas com as luzes acesas a bateria descarrega.</string>
+    <string name="obd_bateria_veredicto_bateria_baja">Compatível com bateria descarregada ou com um consumo que a esgota com a ignição desligada.</string>
+    <string name="obd_bateria_desfase_corregido">Tensões corrigidas com o offset do veículo (%1$s, %2$s).</string>
+
+    <string name="obd_bateria_hallazgo_reinicio">O adaptador reiniciou durante a partida: queda de tensão severa (normalmente abaixo de ~8&#160;V)</string>
+    <string name="obd_bateria_hallazgo_no_visto">Não foi observada queda de tensão na partida: talvez o motor não tenha sido ligado nesta etapa</string>
+    <string name="obd_bateria_hallazgo_baja_confianza">Com %1$s leituras por segundo, o ponto mais baixo real pode ser mais profundo que o medido</string>
+    <string name="obd_bateria_hallazgo_arranque_bajo">A tensão caiu para %1$s durante a partida</string>
+    <string name="obd_bateria_hallazgo_no_carga">Em rotação alta a leitura foi %1$s: não está carregando</string>
+    <string name="obd_bateria_siguiente_sin_datos">Verifique se o adaptador responde ao AT RV e repita o teste</string>
+    <string name="obd_bateria_siguiente_arranque">Meça a bateria nos terminais durante a partida com o multímetro (modelo de bateria) e verifique os terminais e as massas</string>
+    <string name="obd_bateria_siguiente_carga">Meça a tensão de carga nos terminais da bateria com o multímetro (modelo de bateria) e verifique o regulador/retificador, o estator e seu conector</string>
+    <string name="obd_bateria_siguiente_bateria_baja">Carregue a bateria e repita; se cair de novo em repouso, procure consumos com a ignição desligada</string>
+
+    <string name="obd_bateria_medida_contacto">Ignição ligada: %1$s</string>
+    <string name="obd_bateria_medida_minimo">Marcha lenta: %1$s</string>
+    <string name="obd_bateria_medida_rpm_altas">Rotação alta: %1$s</string>
+    <string name="obd_bateria_medida_desfase">Offset: %1$s</string>
+    <string name="obd_bateria_desfase_sin_calibrar">não calibrado (AT RV ±0,1-0,2&#160;V, típico)</string>
+    <string name="obd_bateria_medida_arranque_reinicio">Partida: o adaptador reiniciou</string>
+    <string name="obd_bateria_medida_arranque_ultimo">(última leitura, %1$s)</string>
+    <string name="obd_bateria_medida_arranque_no_visto">Partida: sem queda visível (%1$s leituras/s)</string>
+    <string name="obd_bateria_medida_arranque">Partida: ponto mais baixo %1$s, queda de %2$s (%3$s leituras/s)</string>
+    <string name="obd_bateria_tramo">%1$s (de %2$s a %3$s)</string>
+    <string name="obd_bateria_banda_tipica">a faixa típica</string>
+
+    <string name="obd_minimo_titulo_paso_minimo">Marcha lenta</string>
+    <string name="obd_minimo_titulo_paso_retorno_1">Retorno 1</string>
+    <string name="obd_minimo_titulo_paso_retorno_2">Retorno 2</string>
+    <string name="obd_minimo_titulo_paso_retorno_3">Retorno 3</string>
+
+    <string name="obd_minimo_comprobacion_media">Marcha lenta (média)</string>
+    <string name="obd_minimo_comprobacion_deriva">Deriva da marcha lenta (sem sinal)</string>
+    <string name="obd_minimo_comprobacion_desviacion">Desvio da marcha lenta</string>
+    <string name="obd_minimo_comprobacion_sin_oscilacion">Sem oscilação maior que %1$d rpm</string>
+    <string name="obd_minimo_comprobacion_sin_apagones">Não apagou</string>
+    <string name="obd_minimo_comprobacion_valle">Menor queda ao soltar</string>
+    <string name="obd_minimo_comprobacion_tps">TPS em marcha lenta</string>
+    <string name="obd_minimo_unidad_del_minimo">da marcha lenta</string>
+
+    <string name="obd_minimo_titulo_inestable">Marcha lenta instável</string>
+    <string name="obd_minimo_titulo_retorno_bajo">Ao soltar, a rotação cai demais</string>
+    <string name="obd_minimo_titulo_fuera_de_banda">Marcha lenta estável, mas fora da faixa</string>
+    <string name="obd_minimo_titulo_tps_ralenti_fuera">Marcha lenta estável, com o TPS em marcha lenta fora da faixa de borboleta fechada</string>
+    <string name="obd_minimo_titulo_sin_retornos">Marcha lenta estável; as aceleradas não foram detectadas</string>
+    <string name="obd_minimo_titulo_sin_datos">Dados de rotação insuficientes</string>
+    <string name="obd_minimo_titulo_normal">Marcha lenta estável e bom retorno</string>
+    <plurals name="obd_minimo_apagones_al_soltar">
+        <item quantity="one">%1$d de %2$d vez ao soltar o acelerador</item>
+        <item quantity="other">%1$d de %2$d vezes ao soltar o acelerador</item>
+    </plurals>
+    <string name="obd_minimo_titulo_se_apago_al_soltar">Apagou em %1$s</string>
+    <string name="obd_minimo_titulo_se_apago_en_minimo">Apagou em marcha lenta sem tocar no acelerador</string>
+    <string name="obd_minimo_titulo_se_apago_ambos">Apagou em marcha lenta e em %1$s</string>
+
+    <string name="obd_minimo_interp_sin_datos">Nenhuma leitura de rotação chegou durante a marcha lenta: sem elas não há o que medir.</string>
+    <string name="obd_minimo_ect">Motor a %1$s&#160;°C durante a marcha lenta.</string>
+    <string name="obd_minimo_deriva_cayo">A marcha lenta caiu de %1$s para %2$s&#160;rpm em %3$s&#160;s (%4$s&#160;%5$s)</string>
+    <string name="obd_minimo_deriva_subio">A marcha lenta subiu de %1$s para %2$s&#160;rpm em %3$s&#160;s (%4$s&#160;%5$s)</string>
+    <string name="obd_minimo_media">A marcha lenta teve média de %1$s&#160;rpm, com desvio de %2$s&#160;rpm</string>
+    <string name="obd_minimo_con_oscilacion">%1$s, e oscila ±%2$s&#160;rpm%3$s</string>
+    <string name="obd_minimo_cada">a cada %1$s&#160;s</string>
+    <string name="obd_minimo_inestable_sufijo">%1$s: instável%2$s.</string>
+    <string name="obd_minimo_frase_banda">A média, %1$s&#160;rpm, está %2$s da faixa (%3$s).</string>
+    <plurals name="obd_minimo_apagones_retorno">
+        <item quantity="one">Ao soltar o acelerador, apagou %1$d de %2$d vez.</item>
+        <item quantity="other">Ao soltar o acelerador, apagou %1$d de %2$d vezes.</item>
+    </plurals>
+    <string name="obd_minimo_vuelta">e voltou à marcha lenta em no máximo %1$s&#160;s</string>
+    <string name="obd_minimo_frase_valle">Ao soltar, a menor queda foi de %1$s&#160;rpm (%2$s da marcha lenta)%3$s.</string>
+    <string name="obd_minimo_compatibilidad">Compatível com marcha lenta mal controlada: válvula de ar da marcha lenta ou motor de passo, corpo de borboleta sujo, vazamento de vácuo, ou um sinal do TPS que a ECU não reconhece como marcha lenta.</string>
+
+    <plurals name="obd_minimo_hallazgo_apagones">
+        <item quantity="one">Apagou %1$d vez em marcha lenta sem tocar no acelerador</item>
+        <item quantity="other">Apagou %1$d vezes em marcha lenta sem tocar no acelerador</item>
+    </plurals>
+    <string name="obd_minimo_hallazgo_se_apago_al_soltar">Apagou ao soltar em %1$s</string>
+    <string name="obd_minimo_nombre_articulo">%1$s</string>
+    <string name="obd_minimo_nombres_varios">%1$s e %2$s</string>
+    <string name="obd_minimo_hallazgo_inestable">Marcha lenta instável: deriva de %1$s&#160;%2$s e desvio de %3$s&#160;rpm%4$s</string>
+    <string name="obd_minimo_hallazgo_oscila">, oscila ±%1$s&#160;rpm</string>
+    <string name="obd_minimo_hallazgo_sin_acelerada">%1$s: a acelerada não foi detectada (chegou a %2$s&#160;rpm); não conta</string>
+    <string name="obd_minimo_hallazgo_no_volvio">%1$s: não voltou a ±%2$d&#160;%% da marcha lenta antes de a etapa terminar</string>
+    <string name="obd_minimo_hallazgo_valle">Queda ao soltar de %1$s&#160;%% da marcha lenta, abaixo da faixa%2$s</string>
+    <string name="obd_minimo_hallazgo_banda">Marcha lenta de %1$s&#160;rpm, %2$s da faixa%3$s</string>
+    <string name="obd_minimo_hallazgo_tps">TPS em marcha lenta %1$s-%2$s&#160;V, %3$s da faixa de borboleta fechada%4$s: %5$s</string>
+    <string name="obd_minimo_tps_bajo">a ECU pode não reconhecer a posição de marcha lenta</string>
+    <string name="obd_minimo_tps_alto">a borboleta pode não estar fechando por completo ou o batente pode estar desregulado</string>
+
+    <string name="obd_minimo_siguiente_tps">Faça a varredura do TPS com o motor desligado e meça o sinal com o multímetro (modelo de TPS)</string>
+    <string name="obd_minimo_siguiente_inestable">Verifique o corpo de borboleta e o controle da marcha lenta, procure vazamentos de vácuo e repita o teste a frio e a quente para comparar</string>
+    <string name="obd_minimo_siguiente_fuera_de_banda">Confirme a marcha lenta que o fabricante especifica para este modelo; se for diferente da faixa típica, edite-a</string>
+    <string name="obd_minimo_siguiente_sin_retornos">Repita o teste acelerando até cerca de 3.000 rpm em cada retorno</string>
+    <string name="obd_minimo_siguiente_sin_datos">Verifique se o adaptador continua conectado e repita o teste</string>
+
+    <plurals name="obd_minimo_muestras">
+        <item quantity="one">%1$d amostra em %2$s&#160;s</item>
+        <item quantity="other">%1$d amostras em %2$s&#160;s</item>
+    </plurals>
+    <string name="obd_minimo_medida_minimo">Marcha lenta: média %1$s&#160;rpm, desvio %2$s&#160;rpm, de %3$s a %4$s&#160;rpm (%5$s)</string>
+    <string name="obd_minimo_medida_deriva">Deriva: %1$s&#160;%2$s (de %3$s a %4$s&#160;rpm)</string>
+    <string name="obd_minimo_medida_oscilacion">Oscilação: %1$s</string>
+    <string name="obd_minimo_oscilacion_valor">±%1$s&#160;rpm</string>
+    <string name="obd_minimo_oscilacion_no">nenhuma</string>
+    <string name="obd_minimo_medida_tps">TPS em marcha lenta: %1$s-%2$s&#160;V (média %3$s&#160;V)</string>
+    <string name="obd_minimo_medida_ect">Motor a %1$s&#160;°C durante a marcha lenta</string>
+    <string name="obd_minimo_retorno_sin_acelerada">%1$s: sem acelerada (pico %2$s&#160;rpm)</string>
+    <string name="obd_minimo_retorno_se_apago">%1$s: pico %2$s&#160;rpm e apagou ao soltar</string>
+    <string name="obd_minimo_retorno">%1$s: pico %2$s&#160;rpm, queda %3$s&#160;rpm (%4$s da marcha lenta), %5$s</string>
+    <string name="obd_minimo_retorno_volvio">voltou em %1$s&#160;s</string>
+    <string name="obd_minimo_retorno_no_volvio">não voltou a ±%1$d&#160;%% da marcha lenta</string>
+</resources>

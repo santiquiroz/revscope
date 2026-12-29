@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Final line of every prompt sent to the AI: fixes the answer language. -->
+    <string name="ai_response_language">Escreva toda a sua resposta em português do Brasil.</string>
+
+    <!-- DTC explanation fallbacks -->
+    <string name="ai_dtc_no_provider">Para obter explicações com IA, configure um provedor em Configurações → Inteligência artificial.</string>
+    <string name="ai_dtc_offline">Código %1$s — offline. Conecte-se à internet para obter a explicação da IA.</string>
+    <string name="ai_dtc_fallback">Código %1$s — a explicação da IA não está disponível no momento.</string>
+
+    <!-- Trip debrief -->
+    <string name="ai_debrief_no_provider">Configure um provedor de IA em Configurações</string>
+
+    <!-- Anomaly alerts (spoken and shown) -->
+    <string name="ai_anomaly_high_temperature">Temperatura anormal no PID %1$s: %2$s</string>
+    <string name="ai_anomaly_fuel_trim">Correção de combustível anormal no PID %1$s: %2$s%%</string>
+    <string name="ai_anomaly_abnormal_reading">Leitura anormal no PID %1$s: %2$s</string>
+
+    <!-- Drive style -->
+    <string name="ai_drive_style_eco">Econômico</string>
+    <string name="ai_drive_style_normal">Normal</string>
+    <string name="ai_drive_style_sport">Esportivo</string>
+    <string name="ai_drive_style_aggressive">Agressivo</string>
+
+    <!-- AI providers -->
+    <string name="ai_provider_openai_compatible">Compatível com OpenAI</string>
+</resources>

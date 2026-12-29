@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workshop_can_capture_title">Captura CAN na pista</string>
+    <string name="workshop_can_capture_before_you_go">Antes de sair</string>
+    <string name="workshop_can_capture_connect_adapter">Conecte o adaptador para capturar o barramento</string>
+    <string name="workshop_can_capture_label">Rótulo</string>
+    <string name="workshop_can_capture_label_hint">Entra no nome da captura, por ex. «ruta_autopista»</string>
+    <string name="workshop_can_capture_in_progress">CAPTURANDO · %1$s</string>
+    <string name="workshop_can_capture_elapsed">%1$s de %2$s</string>
+    <string name="workshop_can_capture_frames">Frames</string>
+    <string name="workshop_can_capture_overruns">Estouros do buffer do adaptador</string>
+    <string name="workshop_can_capture_gps_speed">Velocidade do GPS</string>
+    <string name="workshop_can_capture_saved">CAPTURA SALVA</string>
+    <string name="workshop_can_capture_read_from_pc">Leia-a no computador com leer_captura_can e leer_gps_captura_can.</string>
+    <string name="workshop_can_capture_failed">NÃO FOI POSSÍVEL CAPTURAR</string>
+    <string name="workshop_can_capture_notice_no_trip">Nenhuma viagem é gravada durante a captura: o adaptador escuta o barramento e não consulta PIDs.</string>
+    <string name="workshop_can_capture_notice_auto_stop">Para automaticamente após %1$s min. Continua com a tela apagada enquanto o app permanecer conectado.</string>
+    <string name="workshop_can_capture_notice_gps_privacy">Só são salvos velocidade, precisão e direção do GPS, uma vez por segundo; nunca a sua posição.</string>
+    <string name="workshop_can_capture_notice_no_location">Sem permissão de localização: a captura não incluirá a velocidade do GPS.</string>
+    <string name="workshop_can_capture_stop_and_save">Parar e salvar</string>
+    <string name="workshop_can_capture_start">Iniciar captura</string>
+    <string name="workshop_can_capture_speed_kmh">%1$d km/h</string>
+    <string name="workshop_can_capture_no_signal">sem sinal</string>
+    <string name="workshop_can_capture_no_gps_samples">sem amostras de GPS</string>
+    <plurals name="workshop_can_capture_gps_samples">
+        <item quantity="one">%1$d amostra de GPS</item>
+        <item quantity="other">%1$d amostras de GPS</item>
+    </plurals>
+    <plurals name="workshop_can_capture_summary">
+        <item quantity="one">%1$d frame · %2$s · %3$s</item>
+        <item quantity="other">%1$d frames · %2$s · %3$s</item>
+    </plurals>
+
+    <string name="workshop_report_title">Relatório da oficina</string>
+    <string name="workshop_report_share">Compartilhar</string>
+    <string name="workshop_report_print">Imprimir ou PDF</string>
+    <string name="workshop_report_edit_interpretation">Editar interpretação</string>
+    <string name="workshop_report_technician_interpretation">Interpretação do técnico</string>
+    <string name="workshop_report_interpretation_note">Esta nota aparece separada dos achados calculados pelo RevScope.</string>
+    <string name="workshop_report_interpretation">Interpretação</string>
+    <string name="workshop_report_save">Salvar</string>
+    <string name="workshop_report_cancel">Cancelar</string>
+    <string name="workshop_report_error_session_gone">Esta sessão não existe mais.</string>
+    <string name="workshop_report_error_save_interpretation">Não foi possível salvar a interpretação.</string>
+    <string name="workshop_report_error_prepare_share">Não foi possível preparar o relatório para compartilhar.</string>
+    <string name="workshop_report_error_generate">Não foi possível gerar o relatório.</string>
+    <string name="workshop_report_error_session_not_found">Não foi possível encontrar a sessão para gerar o relatório.</string>
+</resources>

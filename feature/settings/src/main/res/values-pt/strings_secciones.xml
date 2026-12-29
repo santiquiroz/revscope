@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_common_cancel">Cancelar</string>
+    <string name="settings_mcp_allow_control">Permitir controle remoto via MCP (viagens, amostragem, captura)</string>
+    <string name="settings_mcp_control_description">O PC pode encerrar e iniciar viagens, alterar a amostragem e fazer capturas rápidas (finalizar_viaje, iniciar_viaje, set_muestreo, iniciar_captura, detener_captura). Use somente em redes confiáveis: o token é enviado sem criptografia pelo Wi-Fi.</string>
+    <string name="settings_mcp_allow_clear_codes">Permitir apagar códigos via MCP</string>
+    <string name="settings_mcp_clear_codes_description">borrar_dtc exige o veículo parado e o seu toque na notificação, e reinicia os monitores de prontidão: uma inspeção veicular pode reprovar o veículo até você completar os ciclos de condução.</string>
+    <string name="settings_mcp_allow_workshop_writes">Permitir gravações da oficina via MCP</string>
+    <string name="settings_mcp_workshop_writes_description">Apagar códigos por módulo (UDS 14), reiniciar a ECU (UDS 11), executar testes embarcados (Modo 08), usar operações do catálogo do fabricante e enviar sequências brutas. Cada gravação exige o seu toque em uma notificação; as gravações nunca são executadas com o veículo em movimento, e a gravação de firmware (flash) é bloqueada.</string>
+    <string name="settings_mcp_permissions_not_backed_up">Estas permissões não são incluídas nos backups: restaurar um backup nunca as ativa.</string>
+    <string name="settings_mcp_bypass_label">Pular confirmações (bypass)</string>
+    <string name="settings_mcp_bypass_description">As gravações via MCP são executadas sem pedir sua confirmação. O bypass é desativado automaticamente quando o servidor MCP é encerrado.</string>
+    <string name="settings_mcp_bypass_confirm_title">Permitir gravações sem confirmação?</string>
+    <string name="settings_mcp_bypass_warning">Qualquer cliente com o token MCP poderia apagar códigos, reiniciar módulos e enviar comandos do fabricante à ECU sem a sua aprovação. Um comando errado pode deixar um módulo inutilizável até ser reparado em uma concessionária. As proteções de veículo parado e o bloqueio de flash continuam ativos.</string>
+    <string name="settings_mcp_enable_bypass">Ativar bypass</string>
+
+    <string name="settings_ai_section_title">Inteligência artificial</string>
+    <string name="settings_ai_provider_description">Provedor usado para explicar DTCs e informações locais. Sem uma chave de API, esses recursos aparecem sem explicações de IA.</string>
+    <string name="settings_ai_api_key_label">Chave de API de %1$s</string>
+    <string name="settings_ai_model_label">Modelo (vazio = %1$s)</string>
+    <string name="settings_ai_model_hint_nodo">o modelo carregado no Nodo</string>
+    <string name="settings_ai_model_hint_server">depende do seu servidor</string>
+    <string name="settings_ai_base_url_nodo">URL base (vazio = %1$s)</string>
+    <string name="settings_ai_base_url_custom">URL base (LM Studio, DeepSeek, Groq, OpenRouter…)</string>
+    <string name="settings_ai_provider_label">Provedor de IA</string>
+    <string name="settings_ai_save">Salvar configurações de IA</string>
+    <string name="settings_ai_testing">Testando…</string>
+    <string name="settings_ai_test_connection">Testar conexão</string>
+    <string name="settings_ai_show_benefits">Veja o que uma chave de API pode fazer</string>
+    <string name="settings_ai_provider_anthropic">Claude (Anthropic)</string>
+    <string name="settings_ai_provider_openai">OpenAI</string>
+    <string name="settings_ai_provider_gemini">Gemini (Google)</string>
+    <string name="settings_ai_provider_nodo">Nodo (este celular)</string>
+    <string name="settings_ai_provider_custom">Compatível com OpenAI (LM Studio, DeepSeek, Groq, OpenRouter…)</string>
+
+    <string name="settings_vehicle_section_title">Veículo</string>
+    <string name="settings_vehicle_active">Veículo ativo: %1$s</string>
+    <string name="settings_vehicle_none">Nenhum</string>
+    <string name="settings_vehicle_ask_on_start">Perguntar o veículo ao iniciar</string>
+    <string name="settings_tools_section_title">Ferramentas</string>
+    <string name="settings_vehicle_profiles">Perfis de veículo</string>
+    <string name="settings_keep_screen_on">Manter a tela ligada</string>
+    <string name="settings_keep_screen_on_description">Ao dirigir com o painel aberto. Desativar isso economiza bateria ao usar suporte veicular.</string>
+    <string name="settings_auto_trip_on_move">Iniciar viagem automaticamente ao se mover</string>
+    <string name="settings_auto_trip_on_move_description">Com o adaptador conectado e sem viagem ativa (após “Encerrar viagem (manter conexão)”), uma viagem é iniciada quando você mantém 10 km/h por 5 segundos.</string>
+    <string name="settings_fuel_section_title">Combustível</string>
+    <string name="settings_fuel_save_prices">Salvar preços</string>
+
+    <string name="settings_social_server_title">Servidor colaborativo</string>
+    <string name="settings_social_server_description">Opcional. Conecte o app a um servidor RevScope para compartilhar espaços, fazer passeios em grupo e criar passeios fantasma. O app funciona do mesmo jeito sem ele. Use o servidor público, um para o seu grupo ou hospede o seu (github.com/santiquiroz/revscope-server). Deixe em branco para não usar nenhum.</string>
+    <string name="settings_social_server_url">URL do servidor (ex.: https://meu-servidor:8080)</string>
+    <string name="settings_social_rider_name">Seu apelido (passeios em grupo e fantasmas)</string>
+    <string name="settings_social_server_token">Token (somente se o servidor pedir — caso contrário, deixe em branco)</string>
+    <string name="settings_social_save_server">Salvar servidor</string>
+    <string name="settings_social_companion_title">Companheiro de viagem</string>
+    <string name="settings_social_companion_description">Quando você chega a um lugar novo, em seu país ou no exterior, ele mostra um resumo para dirigir: preços de combustível, pedágios, restrições e o que é preciso para dirigir ali se você estiver fora do seu país. Ele consulta primeiro o servidor colaborativo (grátis). Se ninguém registrou aquela região e você tem uma IA com busca na web, ele gera um resumo e o compartilha para o próximo viajante. Desativado por padrão (o recurso de IA tem custo).</string>
+    <string name="settings_social_companion_enabled">Ativar companheiro de viagem</string>
+    <string name="settings_social_voice_brief">Anunciar na chegada</string>
+    <string name="settings_social_voice_brief_description">Avisa quando o resumo estiver pronto; os detalhes aparecem na notificação.</string>
+
+    <string name="settings_map_section_title">Mapa</string>
+    <string name="settings_offline_map_size">~913 MB</string>
+    <string name="settings_offline_map_gigabytes">%1$s GB</string>
+    <string name="settings_offline_map_title">Mapa offline da Colômbia (%1$s)</string>
+    <string name="settings_offline_map_ready">Mapa offline pronto</string>
+    <string name="settings_offline_map_downloaded">Baixado · %1$s · %2$s</string>
+    <string name="settings_offline_map_unknown_date">data desconhecida</string>
+    <string name="settings_offline_map_delete">Excluir</string>
+    <string name="settings_offline_map_not_downloaded">Não baixado</string>
+    <string name="settings_offline_map_download">Baixar</string>
+    <string name="settings_offline_map_downloading">Baixando… %1$d%%</string>
+    <string name="settings_offline_map_cancel">Cancelar</string>
+    <string name="settings_offline_map_retry">Tentar novamente</string>
+    <string name="settings_offline_map_download_title">Baixar mapa offline</string>
+    <string name="settings_offline_map_no_wifi">Sem Wi-Fi</string>
+    <string name="settings_offline_map_download_wifi_message">O mapa offline da Colômbia (%1$s) será baixado.</string>
+    <string name="settings_offline_map_download_mobile_message">Sem Wi-Fi — usar dados móveis? (%1$s)</string>
+    <string name="settings_offline_map_use_mobile_data">Usar dados móveis</string>
+    <string name="settings_offline_map_delete_title">Excluir mapa offline</string>
+    <string name="settings_offline_map_delete_message">O mapa baixado será excluído. Você pode baixá-lo novamente quando quiser.</string>
+
+    <string name="settings_sampling_section_title">Amostragem OBD</string>
+    <string name="settings_sampling_description">Com que frequência os sensores são lidos no uso normal. Para ler um ou poucos sensores o mais rápido possível (pedal, acelerador), use Oficina → Sensores → Captura rápida.</string>
+    <string name="settings_sampling_capture_duration">Captura rápida: duração máxima</string>
+    <string name="settings_sampling_minutes">%1$d min</string>
+    <string name="settings_sampling_no_capture">Última taxa medida: ainda não há capturas nesta sessão.</string>
+    <string name="settings_sampling_rate_item">%1$s %2$s Hz</string>
+    <string name="settings_sampling_latency"> · latência p50 %1$s ms</string>
+    <string name="settings_sampling_last_rate">Última taxa medida: %1$s%2$s</string>
+    <string name="settings_sampling_note_standard">Padrão: RPM e velocidade a cada 100 ms, temperaturas e correções de combustível a cada 2 s</string>
+    <string name="settings_sampling_note_battery">Usa menos bateria e gera menos calor</string>
+    <string name="settings_sampling_note_maximum">O adaptador define a taxa real; usa mais bateria e gera mais calor</string>
+
+    <string name="settings_background_section_title">Notificações em segundo plano</string>
+    <string name="settings_background_description">A notificação das 5h30 (Pico y placa, documentos perto do vencimento) exige que o sistema permita ao app ser ativado. Se ela chegar atrasada ou só quando você abrir o app, verifique estas duas permissões.</string>
+    <string name="settings_background_exact_allowed">✓ Alarmes exatos permitidos</string>
+    <string name="settings_background_exact_blocked">✗ Alarmes exatos bloqueados — a notificação pode atrasar</string>
+    <string name="settings_background_battery_unrestricted">✓ Sem restrições de bateria</string>
+    <string name="settings_background_battery_optimized">✗ A otimização de bateria está ativada — a Samsung pode colocar o app em repouso</string>
+    <string name="settings_background_allow_exact_alarms">Permitir alarmes exatos</string>
+    <string name="settings_background_battery_optimization">Otimização de bateria</string>
+    <string name="settings_background_test_toast">Notificação de teste em 15 segundos</string>
+    <string name="settings_background_test_button">Notificação de teste (15 s)</string>
+</resources>

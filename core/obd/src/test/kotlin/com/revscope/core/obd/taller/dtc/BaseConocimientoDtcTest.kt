@@ -22,6 +22,14 @@ class BaseConocimientoDtcTest {
     }
 
     @Test
+    fun `elige la guía en portugués cuando existe y cae al inglés si no`() {
+        val conPortugues = setOf("taller/dtc_guide_en.json", "taller/dtc_guide_pt.json")
+
+        assertEquals("taller/dtc_guide_pt.json", dtcGuideAsset("pt", conPortugues::contains))
+        assertEquals("taller/dtc_guide_en.json", dtcGuideAsset("pt", setOf("taller/dtc_guide_en.json")::contains))
+    }
+
+    @Test
     fun `el json real carga sin problemas con la cabecera y la etiqueta de orientación general`() {
         assertEquals(emptyList<String>(), base.problemas)
         assertEquals(1, base.catalogo.version)

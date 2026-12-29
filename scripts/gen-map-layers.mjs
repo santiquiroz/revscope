@@ -23,7 +23,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const PACKAGE_NAME = "@protomaps/basemaps";
 const PACKAGE_VERSION = "5.7.2";
-const LANGUAGES = ["en", "es"];
+const LANGUAGES = ["en", "es", "pt"];
 const TILES_SOURCE_NAME = "protomaps";
 const THEMES = ["light", "dark"];
 
@@ -82,7 +82,7 @@ async function main() {
   for (const themeName of THEMES) {
     const flavor = flavorFor(themeName, basemaps);
     const layerSpecs = basemaps.layers(TILES_SOURCE_NAME, flavor, { lang: language });
-    const suffix = language === "en" ? "-en" : "";
+    const suffix = language === "es" ? "" : `-${language}`;
     const target = writeLayersAsset(`map-layers-${themeName}${suffix}.json`, layerSpecs);
     console.log(`${themeName}: ${layerSpecs.length} capas -> ${target}`);
   }

@@ -24,6 +24,7 @@ fun IdiomaSection(tagActual: String, onElegir: (String) -> Unit) {
         "en" to stringResource(R.string.settings_language_english),
         "en-GB" to stringResource(R.string.settings_language_english_uk),
         "es" to stringResource(R.string.settings_language_spanish),
+        "pt" to stringResource(R.string.settings_language_portuguese),
     )
 
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {

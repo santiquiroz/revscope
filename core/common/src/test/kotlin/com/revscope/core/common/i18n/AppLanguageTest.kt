@@ -54,4 +54,19 @@ class AppLanguageTest {
     fun `preferencia es resuelve es`() {
         assertEquals("es", AppLanguage.resolve("es", Locale.forLanguageTag("en-GB")).toLanguageTag())
     }
+
+    @Test
+    fun `sin preferencia y sistema en portugués de Brasil conserva pt-BR`() {
+        assertEquals("pt-BR", AppLanguage.resolve("", Locale.forLanguageTag("pt-BR")).toLanguageTag())
+    }
+
+    @Test
+    fun `preferencia pt gana al sistema`() {
+        assertEquals("pt", AppLanguage.resolve("pt", Locale.forLanguageTag("es-CO")).toLanguageTag())
+    }
+
+    @Test
+    fun `preferencia pt-BR guardada por el selector del sistema resuelve pt`() {
+        assertEquals("pt", AppLanguage.resolve("pt-BR", Locale.forLanguageTag("en-GB")).toLanguageTag())
+    }
 }

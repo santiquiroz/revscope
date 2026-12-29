@@ -1,0 +1,26 @@
+<resources>
+    <string name="ds_close_notice">Fechar aviso</string>
+    <string name="ds_ecu_capabilities">Recursos da ECU</string>
+    <string name="ds_protocol">Protocolo</string>
+    <string name="ds_announced_pids">PIDs anunciados</string>
+    <string name="ds_expected_rate">Taxa esperada</string>
+    <string name="ds_ecu_no_pid_map">A ECU ainda não anunciou seu mapa de PIDs.</string>
+    <string name="ds_back">Voltar</string>
+    <string name="ds_voltage_reference_title">Tensão de referência</string>
+    <string name="ds_save">Salvar</string>
+    <string name="ds_cancel">Cancelar</string>
+    <string name="ds_voltage_reference_explanation">A ECU informa a posição como uma porcentagem da tensão de referência (%1$s V típico). Se você a mediu com um multímetro, digite-a aqui para salvá-la neste veículo.</string>
+    <string name="ds_voltage_reference_session">Medida com multímetro nesta sessão: %1$s</string>
+    <string name="ds_volts">Volts</string>
+    <string name="ds_voltage_reference_range">Entre %1$s e %2$s V</string>
+    <string name="ds_state_ok">OK</string>
+    <string name="ds_state_attention">Atenção</string>
+    <string name="ds_state_failure">Falha</string>
+    <string name="ds_state_no_data">Sem dados</string>
+    <string name="ds_vehicle_fallback">Nenhum veículo</string>
+    <string name="ds_vehicle_description_fallback">nenhum veículo</string>
+    <string name="ds_vehicle_selector_description">Veículo: %1$s. Adaptador: %2$s. Toque para trocar de veículo</string>
+    <string name="ds_retry">Tentar novamente</string>
+    <string name="ds_step_of_total">Etapa %1$d de %2$d</string>
+    <string name="ds_step_with_title">%1$s: %2$s</string>
+</resources>

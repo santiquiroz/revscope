@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arranque en frío: pasos -->
+    <string name="obd_arranque_titulo_paso_contacto">Ignição ligada</string>
+    <string name="obd_arranque_titulo_paso_arranque">Partida</string>
+    <string name="obd_arranque_titulo_paso_calentamiento">Aquecimento</string>
+
+    <!-- Arranque en frío: comprobaciones -->
+    <string name="obd_arranque_comprobacion_arranco">Pegou</string>
+    <string name="obd_arranque_comprobacion_primer_intento">Na primeira tentativa</string>
+    <string name="obd_arranque_comprobacion_sin_apagones">Sem morrer após a partida</string>
+    <string name="obd_arranque_comprobacion_ect_sin_saltos">Sem picos na temperatura do motor</string>
+    <string name="obd_arranque_comprobacion_perfil">A marcha lenta acelerada cai ao aquecer</string>
+    <string name="obd_arranque_comprobacion_sensores">Temperaturas coerentes com o motor parado</string>
+
+    <!-- Arranque en frío: título -->
+    <string name="obd_arranque_titulo_frio">Partida a frio: %1$s</string>
+    <string name="obd_arranque_titulo_tibio">Partida a quente: %1$s</string>
+    <string name="obd_arranque_cuerpo_sin_datos">dados de RPM insuficientes</string>
+    <string name="obd_arranque_cuerpo_no_arranco">não pegou</string>
+    <string name="obd_arranque_cuerpo_se_apaga">morreu %1$s após a partida</string>
+    <string name="obd_arranque_cuerpo_saltos_ect">picos na temperatura do motor</string>
+    <string name="obd_arranque_cuerpo_varios_intentos">pegou após %1$d tentativas%2$s</string>
+    <string name="obd_arranque_cuerpo_irregular">pegou, com observações</string>
+    <string name="obd_arranque_cuerpo_normal">pegou na primeira tentativa%1$s</string>
+    <string name="obd_arranque_en_tiempo">em %1$s</string>
+
+    <!-- Arranque en frío: interpretación -->
+    <string name="obd_arranque_sin_lectura_motor">Sem leitura da temperatura do motor com a ignição ligada: não foi possível confirmar que o motor estava frio.</string>
+    <string name="obd_arranque_sin_lectura_aire">Sem leitura da temperatura do ar de admissão com a ignição ligada: não foi possível confirmar que o motor estava frio.</string>
+    <string name="obd_arranque_frase_condicion">Com a ignição ligada, o motor marcava %1$s e o ar %2$s (%3$s de diferença; frio é abaixo de %4$s, %5$s).</string>
+    <string name="obd_arranque_frase_tibio">%1$s Esta é uma partida a quente: não é igual a uma partida após uma noite parado.</string>
+    <string name="obd_arranque_no_giro">O motor não girou durante a etapa de Partida.</string>
+    <string name="obd_arranque_no_quedo_encendido">Não continuou funcionando após %1$s.</string>
+    <string name="obd_arranque_al_primer_intento">na primeira tentativa</string>
+    <string name="obd_arranque_al_intento">após %1$d tentativas</string>
+    <string name="obd_arranque_despues_se_apago">Depois morreu %1$s.</string>
+    <string name="obd_arranque_frase_arranque">Pegou %1$s, %2$s após o acionamento do motor de partida.</string>
+    <string name="obd_arranque_llego_a">Chegou a %1$s em %2$s.</string>
+    <string name="obd_arranque_llego_hasta">Atingiu no máximo %1$s sem chegar a %2$s.</string>
+    <string name="obd_arranque_verbo_bajo">caiu</string>
+    <string name="obd_arranque_verbo_subio">subiu</string>
+    <string name="obd_arranque_cierre_esperado">como esperado</string>
+    <string name="obd_arranque_cierre_deberia_bajar">e deveria cair ao aquecer</string>
+    <string name="obd_arranque_frase_perfil">A marcha lenta acelerada %1$s de %2$s para %3$s&#160;rpm enquanto o motor ia de %4$s a %5$s, %6$s.</string>
+    <string name="obd_arranque_frase_saltos">A temperatura do motor saltou %1$s em %2$s: compatível com P0119 (sinal intermitente do sensor de temperatura do motor) ou mau contato no conector.</string>
+    <string name="obd_arranque_nota_aire">Em motos arrefecidas a ar, o sensor do “motor” costuma ler o cabeçote ou o óleo: a temperatura sobe de forma diferente do líquido de arrefecimento.</string>
+
+    <!-- Arranque en frío: hallazgos -->
+    <string name="obd_arranque_hallazgo_motor_bajo_aire">O motor marca %1$s a menos que o ar após ficar parado: verifique os sensores ECT e IAT</string>
+    <string name="obd_arranque_hallazgo_aire_ambiente">O ar de admissão (%1$s) difere do ambiente (%2$s) com o motor frio: verifique o IAT</string>
+    <string name="obd_arranque_hallazgo_intento">Pegou após %1$d tentativas</string>
+    <string name="obd_arranque_hallazgo_se_apago">Morreu %1$s após a partida</string>
+    <string name="obd_arranque_hallazgo_salto">A temperatura do motor saltou %1$s em %2$s</string>
+    <string name="obd_arranque_hallazgo_ect_bajo">A temperatura do motor caiu %1$s durante o aquecimento</string>
+    <string name="obd_arranque_hallazgo_minimo_subio">A marcha lenta acelerada subiu de %1$s para %2$s&#160;rpm durante o aquecimento</string>
+
+    <!-- Arranque en frío: siguiente paso -->
+    <string name="obd_arranque_siguiente_sin_datos">Verifique se o adaptador continua conectado e repita o teste</string>
+    <string name="obd_arranque_siguiente_no_arranco">Meça a bateria com o multímetro durante a partida (modelo de bateria) e verifique combustível e faísca</string>
+    <string name="obd_arranque_siguiente_se_apaga">Execute o teste de marcha lenta e retorno com o motor frio e verifique o controle da marcha lenta</string>
+    <string name="obd_arranque_siguiente_saltos_ect">Verifique o conector e a fiação do sensor de temperatura do motor e meça-o com o multímetro (modelo ECT)</string>
+    <string name="obd_arranque_siguiente_varios_intentos">Repita o teste após uma noite parado; se ainda tiver dificuldade, meça a bateria durante a partida (modelo de bateria)</string>
+    <string name="obd_arranque_siguiente_sensores">Meça os sensores de temperatura com o multímetro (modelos ECT e IAT)</string>
+    <string name="obd_arranque_siguiente_ect">Meça o sensor de temperatura do motor com o multímetro (modelo ECT)</string>
+    <string name="obd_arranque_siguiente_minimo">Verifique o controle da marcha lenta: a marcha lenta acelerada deve cair conforme o motor aquece</string>
+    <string name="obd_arranque_siguiente_repetir_frio">Para confirmar a frio, repita o teste após uma noite parado (≥ 6 h, típico)</string>
+
+    <!-- Arranque en frío: medidas -->
+    <string name="obd_arranque_medida_contacto">Ignição ligada: %1$s · %2$s</string>
+    <string name="obd_arranque_parte_motor">motor %1$s</string>
+    <string name="obd_arranque_parte_aire">ar %1$s</string>
+    <string name="obd_arranque_parte_ambiente">ambiente %1$s</string>
+    <string name="obd_arranque_sin_temperaturas">sem temperaturas</string>
+    <string name="obd_arranque_condicion_frio">frio</string>
+    <string name="obd_arranque_condicion_tibio">quente</string>
+    <string name="obd_arranque_condicion_sin_dato">sem dados</string>
+    <string name="obd_arranque_medida_arranque">Partida: %1$s, %2$s para pegar</string>
+    <string name="obd_arranque_medida_no_prendio">Partida: não pegou (%1$s)</string>
+    <string name="obd_arranque_medida_apagones">Vezes que morreu após a partida: %1$d</string>
+    <string name="obd_arranque_medida_perfil">Marcha lenta acelerada: %1$s&#160;rpm a %2$s → %3$s&#160;rpm a %4$s</string>
+    <string name="obd_arranque_medida_hasta">Tempo até %1$s: %2$s</string>
+    <string name="obd_arranque_medida_no_llego">Tempo até %1$s: não atingido (máx. %2$s)</string>
+    <string name="obd_arranque_medida_saltos">Picos na temperatura do motor: %1$s</string>
+    <string name="obd_arranque_ninguno">nenhum</string>
+    <plurals name="obd_arranque_veces">
+        <item quantity="one">uma vez</item>
+        <item quantity="other">%1$d vezes</item>
+    </plurals>
+    <plurals name="obd_arranque_intentos">
+        <item quantity="one">%1$d tentativa</item>
+        <item quantity="other">%1$d tentativas</item>
+    </plurals>
+</resources>

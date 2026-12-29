@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Audio and vibration alerts -->
+    <string name="settings_alertas_title">Alertas sonoros e de vibração</string>
+    <string name="settings_alertas_active">Alertas ativos (tocam no intercomunicador/alto-falante)</string>
+    <string name="settings_alertas_tts">Voz (TTS): alertas falados e tempos de 0 a 100</string>
+    <string name="settings_alertas_voice_categories">Alertas de voz por categoria</string>
+    <string name="settings_alertas_voice_temperature">Temperatura</string>
+    <string name="settings_alertas_voice_voltage">Bateria e carga</string>
+    <string name="settings_alertas_voice_speed_cameras">Radares</string>
+    <string name="settings_alertas_voice_anomalies">Anomalias inteligentes</string>
+    <string name="settings_alertas_voice_mil">Luz de injeção (MIL)</string>
+    <string name="settings_alertas_voice_redline">Corte de giro</string>
+    <string name="settings_alertas_voice_custom_thresholds">Limites personalizados</string>
+    <string name="settings_alertas_voice_sport">Tempos de 0 a 100 e voltas</string>
+    <string name="settings_alertas_voice_pico_placa">Pico y placa ao entrar em outra cidade</string>
+    <string name="settings_alertas_voice_sunset">Aviso de pôr do sol</string>
+    <string name="settings_alertas_voice_sunset_subtitle">Um aviso por dia ~25 min antes do pôr do sol: acenda os faróis e torne-se visível</string>
+    <string name="settings_alertas_voice_potholes">Buracos e lombadas</string>
+    <string name="settings_alertas_voice_potholes_subtitle">Avisa quando você se aproxima de um buraco que a sua própria IMU já detectou</string>
+    <string name="settings_alertas_voice_rain">Chuva e inclinação em pista molhada</string>
+    <string name="settings_alertas_voice_rain_subtitle">Chuva chegando à sua região + proteção de inclinação em pavimento molhado</string>
+    <string name="settings_alertas_voice_fatigue">Fadiga e hidratação</string>
+    <string name="settings_alertas_voice_fatigue_subtitle">Pausa sugerida a cada 2 h; hidratação quando estiver calor</string>
+    <string name="settings_alertas_voice_local_info">Informações locais ao mudar de cidade</string>
+    <string name="settings_alertas_voice_local_info_supported">Usa seu provedor de IA com busca na web (~US$ 0,02 por cidade)</string>
+    <string name="settings_alertas_voice_local_info_unsupported">Exige Claude, OpenAI ou Gemini (indisponível com Nodo ou compatível com OpenAI)</string>
+    <string name="settings_alertas_ai_pico_placa">Pico y placa com IA em qualquer cidade</string>
+    <string name="settings_alertas_ai_pico_placa_supported">Busca a restrição da cidade em que você está (pico y placa, hoy no circula, rodízio…) e a mantém até expirar</string>
+    <string name="settings_alertas_ai_pico_placa_unsupported">Configure primeiro um provedor de IA com busca na web — recomendamos o Gemini pelo plano gratuito</string>
+    <string name="settings_alertas_temp_max">Temp. máx. %1$s</string>
+    <string name="settings_alertas_voltage_min">Tensão mín.</string>
+    <string name="settings_alertas_redline_rpm">RPM do corte de giro</string>
+    <string name="settings_alertas_redline_hint">O corte de giro também controla a luz de troca de marcha do painel.</string>
+    <string name="settings_alertas_save">Salvar alertas</string>
+
+    <!-- Engine sound -->
+    <string name="settings_alertas_engine_sound_title">Som do motor</string>
+    <string name="settings_alertas_engine_sound_description">Sintetiza o som de um motor esportivo (ou de um divertido) seguindo o RPM real do OBD2 — toca pelos alto-falantes ou pelo intercomunicador Bluetooth. Estilo SoundRacer, sem precisar comprar o adaptador.</string>
+    <string name="settings_alertas_engine_sound_toggle">Som do motor ao dirigir</string>
+    <string name="settings_alertas_engine_sound_toggle_subtitle">Ativo somente com a telemetria OBD conectada</string>
+    <string name="settings_alertas_engine_sound_volume">Volume (0-100)</string>
+    <string name="settings_alertas_engine_sound_save_volume">Salvar volume</string>
+    <string name="settings_alertas_engine_sound_pack">Pacote de sons</string>
+
+    <!-- Speed cameras -->
+    <string name="settings_alertas_cameras_title">Radares</string>
+    <string name="settings_alertas_cameras_description">Baixa os radares em um raio de %1$d %2$s ao seu redor. Fontes: OpenStreetMap + cadastro oficial da ANSV · atualiza automaticamente toda semana. Ao dirigir, o app avisa por voz quando você se aproxima (funciona offline após o download).</string>
+    <string name="settings_alertas_cameras_download">Baixar radares da minha região</string>
+    <string name="settings_alertas_cameras_radius">Raio de alerta (%1$s)</string>
+    <string name="settings_alertas_cameras_radius_hint">Distância em que o aviso de voz toca (%1$d-%2$d %3$s). Menos %4$s = menos avisos antecipados.</string>
+    <string name="settings_alertas_cameras_save_radius">Salvar raio</string>
+
+    <!-- Custom Pico y placa -->
+    <string name="settings_alertas_pico_placa_title">Pico y placa personalizado</string>
+    <string name="settings_alertas_pico_placa_description">Suas próprias regras para a sua cidade ou novos rodízios — elas substituem as embutidas quando o cityId coincide.</string>
+    <string name="settings_alertas_pico_placa_json">JSON das regras de pico y placa</string>
+    <string name="settings_alertas_pico_placa_example">Exemplo (Medellín, rodízio por dia da semana):\n{\"cityId\":\"medellin\",\"displayName\":\"Medellín\",\"rotation\":{\"2\":[1,7],\"3\":[0,3]},\"startHour\":5,\"endHour\":20,\"carDigit\":\"LAST\",\"motoDigit\":\"FIRST\",\"validFromMs\":1770008400000,\"validUntilMs\":1785560399000}</string>
+    <string name="settings_alertas_pico_placa_apply">Validar e aplicar</string>
+</resources>

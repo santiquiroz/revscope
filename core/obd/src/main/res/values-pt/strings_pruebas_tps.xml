@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Barrido del TPS: pasos -->
+    <string name="obd_barrido_paso_cerrado_1">Fechado</string>
+    <string name="obd_barrido_paso_medio">Metade</string>
+    <string name="obd_barrido_paso_a_fondo">Totalmente aberto</string>
+    <string name="obd_barrido_paso_cerrado_2">Fechado novamente</string>
+    <string name="obd_barrido_paso_barrido_lento">Varredura lenta</string>
+
+    <!-- Barrido del TPS: comprobaciones -->
+    <string name="obd_barrido_comprobacion_cerrado">Fechado</string>
+    <string name="obd_barrido_comprobacion_fondo">Totalmente aberto</string>
+    <string name="obd_barrido_comprobacion_recorrido">Curso</string>
+    <string name="obd_barrido_comprobacion_ruido">Ruído enquanto mantido (pico a pico)</string>
+    <string name="obd_barrido_comprobacion_repetibilidad">Repetibilidade do fechado</string>
+    <string name="obd_barrido_comprobacion_linealidad">Linearidade (metade)</string>
+    <string name="obd_barrido_comprobacion_orden">Ordem fechado &lt; metade &lt; totalmente aberto</string>
+    <string name="obd_barrido_comprobacion_sin_zonas_muertas">Sem zonas mortas</string>
+
+    <!-- Barrido del TPS: sin datos -->
+    <string name="obd_barrido_sin_datos_titulo">Dados de TPS insuficientes</string>
+    <string name="obd_barrido_sin_datos_interp">Nenhuma amostra de TPS chegou durante: %1$s. Sem elas, as leituras não podem ser comparadas com as faixas.</string>
+    <string name="obd_barrido_sin_datos_siguiente">Verifique se o adaptador continua conectado e repita o teste</string>
+
+    <!-- Barrido del TPS: títulos -->
+    <string name="obd_barrido_titulo_cortes_saltos">Quedas ou picos no sinal</string>
+    <string name="obd_barrido_titulo_senal_baja">Sinal baixo em toda a varredura, suave e estável</string>
+    <string name="obd_barrido_titulo_senal_alta">Sinal alto com o acelerador fechado</string>
+    <string name="obd_barrido_titulo_rango">Sinal fora da faixa ou irregular</string>
+    <string name="obd_barrido_titulo_sin_barrido">Etapas mantidas dentro dos valores típicos, sem varredura lenta</string>
+    <string name="obd_barrido_titulo_normal">Sinal do TPS dentro dos valores típicos</string>
+
+    <!-- Barrido del TPS: siguiente paso -->
+    <string name="obd_barrido_siguiente_cortes_saltos">Verifique o conector e a fiação do TPS e meça o sinal com o multímetro enquanto move o acelerador devagar</string>
+    <string name="obd_barrido_siguiente_senal_baja">Meça a referência de 5 V, a massa e o sinal do TPS com o multímetro (modelo TPS), confirme que a peça é original e verifique o conector</string>
+    <string name="obd_barrido_siguiente_senal_alta">Meça a massa e o sinal do TPS com o multímetro (modelo TPS) com o acelerador fechado</string>
+    <string name="obd_barrido_siguiente_rango">Verifique o batente mecânico do acelerador e repita o teste; se acontecer de novo, meça o sinal com o multímetro</string>
+    <string name="obd_barrido_siguiente_sin_barrido">Repita o teste e, quando o app pedir, varra o acelerador devagar de fechado a totalmente aberto</string>
+
+    <!-- Barrido del TPS: interpretación -->
+    <string name="obd_barrido_interp_cortes_saltos">O sinal teve %1$s e %2$s durante o teste: compatível com P0124 (sinal intermitente do TPS) ou trilha do sensor desgastada.</string>
+    <string name="obd_barrido_interp_senal_alta">Fechado %1$s, acima da faixa (%2$s): compatível com P0123 (sinal alto do TPS): referência em curto com o sinal, sinal em 5 V ou massa aberta.</string>
+    <string name="obd_barrido_interp_rango">O curso é %1$s, mas %2$s: compatível com P0121 (faixa ou desempenho do TPS) ou ajuste do batente mecânico.</string>
+    <string name="obd_barrido_interp_sin_barrido">Fechado %1$s (%2$s), totalmente aberto %3$s (%4$s) e curso %5$s: estável e em ordem nas etapas mantidas, mas %6$s.</string>
+    <string name="obd_barrido_interp_normal">Fechado %1$s (%2$s), totalmente aberto %3$s (%4$s) e curso %5$s: estável, em ordem e sem quedas, picos ou zonas mortas.</string>
+    <string name="obd_barrido_interp_senal_baja">Fechado %1$s (%2$s) e totalmente aberto %3$s (%4$s): o sinal fica baixo em toda a varredura. O curso é %5$s%6$s. Ele sobe em ordem, de forma suave, e repete a leitura de fechado (%7$s): compatível com P0122 (sinal baixo do TPS).</string>
+    <string name="obd_barrido_fraccion">, %1$s%% do típico%2$s</string>
+    <string name="obd_barrido_tipico">(≈%1$s)</string>
+    <string name="obd_barrido_sin_barrido_evaluado">chegaram poucas amostras da varredura lenta, então picos e zonas mortas não foram verificados</string>
+    <string name="obd_barrido_nota_confianza">Detecção de baixa confiança devido à taxa de amostragem de %1$s.</string>
+
+    <!-- Barrido del TPS: hallazgos -->
+    <string name="obd_barrido_hallazgo_baja_confianza">Taxa de amostragem de %1$s, abaixo de 8 Hz: a detecção de picos e zonas mortas tem baixa confiança</string>
+    <string name="obd_barrido_falla_orden">as posições estão fora de ordem (fechado &lt; metade &lt; totalmente aberto)</string>
+    <string name="obd_barrido_falla_zonas_muertas">%1$s ao abrir ou fechar</string>
+    <string name="obd_barrido_falla_sin_valor">não foi possível calcular %1$s</string>
+    <string name="obd_barrido_falla_fuera">%1$s %2$s %3$s a faixa (%4$s)</string>
+    <string name="obd_barrido_sin_banda">sem faixa de referência</string>
+    <plurals name="obd_barrido_cortes">
+        <item quantity="one">%1$d queda</item>
+        <item quantity="other">%1$d quedas</item>
+    </plurals>
+    <plurals name="obd_barrido_saltos">
+        <item quantity="one">%1$d pico</item>
+        <item quantity="other">%1$d picos</item>
+    </plurals>
+    <plurals name="obd_barrido_zonas_muertas">
+        <item quantity="one">%1$d zona morta</item>
+        <item quantity="other">%1$d zonas mortas</item>
+    </plurals>
+</resources>

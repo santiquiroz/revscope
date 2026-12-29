@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Barra de pestañas -->
+    <string name="app_tab_drive">Dirigir</string>
+    <string name="app_tab_map">Mapa</string>
+    <string name="app_tab_workshop">Oficina</string>
+    <string name="app_tab_trips">Viagens</string>
+    <string name="app_tab_settings">Configurações</string>
+
+    <!-- Estado del enlace -->
+    <string name="app_connection_connecting">Conectando…</string>
+    <string name="app_connection_error">Erro de conexão</string>
+    <string name="app_connection_none">Desconectado</string>
+    <string name="app_connection_connected_a11y">%1$s conectado</string>
+
+    <!-- Selector de vehículo -->
+    <string name="app_picker_title">Selecione</string>
+    <string name="app_picker_dont_ask">Não perguntar novamente ao iniciar</string>
+    <string name="app_picker_add_vehicle">Adicionar outro veículo</string>
+    <string name="app_picker_adapter_row">Adaptador: %1$s · Gerenciar</string>
+    <string name="app_picker_active">Ativo</string>
+
+    <!-- Onboarding -->
+    <string name="app_onboarding_back">Voltar</string>
+    <string name="app_onboarding_skip">Pular</string>
+    <string name="app_onboarding_start">Começar</string>
+    <string name="app_onboarding_next">Avançar</string>
+    <string name="app_onboarding_welcome">Bem-vindo ao RevScope</string>
+    <string name="app_onboarding_permissions_intro">Precisamos destas permissões para o app funcionar corretamente. Você pode alterá-las depois nas Configurações do sistema.</string>
+    <string name="app_onboarding_location">Localização</string>
+    <string name="app_onboarding_location_rationale">Para gravar suas rotas e avisar sobre radares de velocidade.</string>
+    <string name="app_onboarding_notifications">Notificações</string>
+    <string name="app_onboarding_notifications_rationale">Para os resumos de viagem e de pico y placa.</string>
+    <string name="app_onboarding_bluetooth">Bluetooth</string>
+    <string name="app_onboarding_bluetooth_rationale">Para conectar o adaptador OBD2.</string>
+    <string name="app_onboarding_vehicle_title">Seu veículo</string>
+    <string name="app_onboarding_vehicle_intro">Crie agora e o app se adapta: indicadores, marchas e alertas conforme seja uma moto ou um carro.</string>
+    <string name="app_onboarding_vehicle_name">Nome</string>
+    <string name="app_onboarding_vehicle_car">Carro</string>
+    <string name="app_onboarding_vehicle_motorcycle">Moto</string>
+    <string name="app_onboarding_vehicle_plate">Placa (opcional)</string>
+    <string name="app_onboarding_vehicle_created">Criado</string>
+    <string name="app_onboarding_vehicle_create">Criar</string>
+    <string name="app_onboarding_adapter_title">Você tem um adaptador OBD2?</string>
+    <string name="app_onboarding_adapter_intro">Um adaptador OBD2 Bluetooth fornece dados do motor em tempo real: RPM, velocidade, temperatura e mais.</string>
+    <string name="app_onboarding_adapter_now">Sim, configurar agora</string>
+    <string name="app_onboarding_adapter_now_subtitle">Vamos levar você direto para a busca do seu adaptador.</string>
+    <string name="app_onboarding_adapter_later">Sim, mas depois</string>
+    <string name="app_onboarding_adapter_later_subtitle">Vamos seguir com o resto da configuração; você pode configurá-lo depois em Configurações.</string>
+    <string name="app_onboarding_adapter_none">Não tenho — usar só o GPS</string>
+    <string name="app_onboarding_adapter_none_subtitle">O RevScope funciona muito bem só com dados de GPS.</string>
+    <string name="app_onboarding_continue">Continuar</string>
+    <string name="app_onboarding_gps_feature_radars">Mapa com radares de velocidade automáticos</string>
+    <string name="app_onboarding_gps_feature_trips">Viagens com GPS e telemetria de movimento</string>
+    <string name="app_onboarding_gps_feature_crash">Detecção de queda ou acidente</string>
+    <string name="app_onboarding_gps_feature_pico_placa">Pico y placa (restrição de circulação)</string>
+    <string name="app_onboarding_gps_feature_history">Histórico e relatórios</string>
+    <string name="app_onboarding_ai_title">Quer a camada de inteligência?</string>
+    <string name="app_onboarding_ai_intro">Com uma chave de API do Gemini gratuita, você ativa o mecânico com IA, o resumo da viagem, o pico y placa com IA e as explicações de códigos de falha.</string>
+    <string name="app_onboarding_done_title">Tudo pronto</string>
+    <string name="app_onboarding_done_body">Você pode alterar tudo isso depois em Configurações.</string>
+    <string name="app_onboarding_allow">Permitir</string>
+    <string name="app_onboarding_granted">Concedida</string>
+    <string name="app_onboarding_not_granted">Não concedida</string>
+
+    <!-- Valor de la IA -->
+    <string name="app_ai_bullet_chat">Chat com mecânico especializado no SEU veículo</string>
+    <string name="app_ai_bullet_debrief">Resumo com IA ao final de cada viagem</string>
+    <string name="app_ai_bullet_pico_placa">Pico y placa com IA em qualquer cidade</string>
+    <string name="app_ai_bullet_dtc">Explicações de códigos de falha (DTC)</string>
+    <string name="app_ai_key_label">Chave de API do Gemini</string>
+    <string name="app_ai_get_key">Obter uma chave gratuita</string>
+    <string name="app_ai_testing">Testando…</string>
+    <string name="app_ai_test">Testar</string>
+    <string name="app_ai_save">Salvar</string>
+    <string name="app_ai_later">Depois</string>
+    <string name="app_ai_title">Inteligência artificial</string>
+    <string name="app_ai_back">Voltar</string>
+
+    <!-- Alarma de caída -->
+    <string name="app_crash_title">Você está bem?</string>
+    <string name="app_crash_detected">Foi detectado um possível acidente com %1$s.</string>
+    <string name="app_crash_countdown">%1$ds</string>
+    <string name="app_crash_sms_warning">Se você não responder, enviaremos um SMS de emergência com sua localização.</string>
+    <string name="app_crash_im_ok">ESTOU BEM</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spoken distance before a maneuver. Units are spoken as words, never abbreviated. -->
+    <plurals name="nav_spoken_meters">
+        <item quantity="one">Em %1$d metro</item>
+        <item quantity="other">Em %1$d metros</item>
+    </plurals>
+    <plurals name="nav_spoken_feet">
+        <item quantity="one">Em %1$d pé</item>
+        <item quantity="other">Em %1$d pés</item>
+    </plurals>
+    <plurals name="nav_spoken_kilometers">
+        <item quantity="one">Em %1$d quilômetro</item>
+        <item quantity="other">Em %1$d quilômetros</item>
+    </plurals>
+    <plurals name="nav_spoken_miles">
+        <item quantity="one">Em %1$d milha</item>
+        <item quantity="other">Em %1$d milhas</item>
+    </plurals>
+    <!-- %1$s = distance with one decimal, e.g. "1.2" -->
+    <string name="nav_spoken_kilometers_decimal">Em %1$s quilômetros</string>
+    <string name="nav_spoken_miles_decimal">Em %1$s milhas</string>
+</resources>

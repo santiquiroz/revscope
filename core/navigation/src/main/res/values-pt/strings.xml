@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spoken before a maneuver that is right ahead. Distances live in strings_units.xml. -->
+    <string name="nav_distance_now">Agora</string>
+    <!-- %1$s = distance, %2$s = action -->
+    <string name="nav_spoken_with_distance">%1$s, %2$s</string>
+
+    <!-- Action + street. %1$s = action, %2$s = street name -->
+    <string name="nav_street_along">%1$s na %2$s</string>
+    <string name="nav_street_toward">%1$s sentido %2$s</string>
+    <string name="nav_street_merge">%1$s para %2$s</string>
+    <string name="nav_street_at">%1$s em %2$s</string>
+
+    <string name="nav_arrived">Você chegou ao seu destino</string>
+    <string name="nav_depart">Iniciar</string>
+    <string name="nav_continue">continue</string>
+    <string name="nav_take_exit">pegue a saída</string>
+    <string name="nav_take_exit_side">pegue a saída %1$s</string>
+    <string name="nav_take_ramp">pegue a rampa</string>
+    <string name="nav_take_ramp_side">pegue a rampa %1$s</string>
+    <string name="nav_merge">faça a junção</string>
+    <string name="nav_merge_side">faça a junção %1$s</string>
+    <!-- %1$s = turn phrase, e.g. "turn left" -->
+    <string name="nav_end_of_road">no fim da via, %1$s</string>
+    <string name="nav_enter_roundabout">entre na rotatória</string>
+    <string name="nav_exit_roundabout">saia da rotatória</string>
+
+    <!-- Side of the exit, ramp or merge -->
+    <string name="nav_side_right">à direita</string>
+    <string name="nav_side_left">à esquerda</string>
+    <string name="nav_side_slight_right">levemente à direita</string>
+    <string name="nav_side_slight_left">levemente à esquerda</string>
+    <string name="nav_side_sharp_right">acentuadamente à direita</string>
+    <string name="nav_side_sharp_left">acentuadamente à esquerda</string>
+    <string name="nav_side_uturn">com um retorno</string>
+
+    <string name="nav_turn_right">vire à direita</string>
+    <string name="nav_turn_left">vire à esquerda</string>
+    <string name="nav_turn_slight_right">vire levemente à direita</string>
+    <string name="nav_turn_slight_left">vire levemente à esquerda</string>
+    <string name="nav_turn_sharp_right">faça uma curva fechada à direita</string>
+    <string name="nav_turn_sharp_left">faça uma curva fechada à esquerda</string>
+    <string name="nav_turn_uturn">faça um retorno</string>
+
+    <string name="nav_keep_right">mantenha-se à direita</string>
+    <string name="nav_keep_left">mantenha-se à esquerda</string>
+    <string name="nav_keep_slight_right">mantenha-se levemente à direita</string>
+    <string name="nav_keep_slight_left">mantenha-se levemente à esquerda</string>
+    <string name="nav_keep_sharp_right">mantenha-se bem à direita</string>
+    <string name="nav_keep_sharp_left">mantenha-se bem à esquerda</string>
+    <string name="nav_keep_uturn">faça um retorno</string>
+
+    <string name="nav_off_route">Fora da rota, recalculando</string>
+
+    <!-- Route alternative chips -->
+    <string name="nav_route_fastest">Mais rápida</string>
+    <string name="nav_route_curvy">Com curvas</string>
+    <string name="nav_route_alt">Alt.</string>
+</resources>

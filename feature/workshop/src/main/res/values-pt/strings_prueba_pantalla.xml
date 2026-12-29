@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PruebaGuiadaContent -->
+    <string name="workshop_prueba_pantalla_titulo">Testes guiados</string>
+    <string name="workshop_prueba_pantalla_cancelada">Teste cancelado</string>
+    <string name="workshop_prueba_pantalla_analizando">Analisando o teste…</string>
+    <string name="workshop_prueba_pantalla_nada_guardado">Nada foi salvo na sessão.</string>
+    <string name="workshop_prueba_pantalla_empezar_de_nuevo">Recomeçar</string>
+    <string name="workshop_prueba_pantalla_fallida">O teste não terminou: %1$s. O que foi gravado ficou salvo na sessão, se houvesse uma aberta.</string>
+    <string name="workshop_prueba_pantalla_volver">Voltar</string>
+    <string name="workshop_prueba_pantalla_descartar_titulo">Descartar o teste?</string>
+    <string name="workshop_prueba_pantalla_descartar">Descartar</string>
+    <string name="workshop_prueba_pantalla_seguir">Continuar o teste</string>
+    <string name="workshop_prueba_pantalla_aviso_detiene">A captura é interrompida e o teste não é analisado.</string>
+    <string name="workshop_prueba_pantalla_aviso_pasos_hechos">%1$d de %2$d etapas concluídas não serão salvas na sessão.</string>
+    <string name="workshop_prueba_pantalla_aviso_paso_en_curso">O que foi gravado na etapa atual não será salvo na sessão.</string>
+
+    <!-- PreparacionPrueba -->
+    <string name="workshop_prueba_pantalla_elegir_intro">Passo a passo, com leitura na taxa máxima e com veredito. Se houver uma sessão aberta, o resultado é salvo nela.</string>
+    <string name="workshop_prueba_pantalla_proxima_version">Em breve, em uma versão futura</string>
+    <string name="workshop_prueba_pantalla_antes_de_empezar">Antes de começar</string>
+    <string name="workshop_prueba_pantalla_comprobando">Verificando o adaptador e a moto…</string>
+    <string name="workshop_prueba_pantalla_pasos">Etapas</string>
+    <string name="workshop_prueba_pantalla_paso_numerado">%1$d. %2$s</string>
+    <string name="workshop_prueba_pantalla_ajustes">Configurações</string>
+    <string name="workshop_prueba_pantalla_empezar">Iniciar teste</string>
+    <string name="workshop_prueba_pantalla_resolver_marcado">Resolva os itens sinalizados para iniciar.</string>
+    <string name="workshop_prueba_pantalla_no_cumple">Não atendido</string>
+    <string name="workshop_prueba_pantalla_aviso">Atenção</string>
+    <string name="workshop_prueba_pantalla_cumple">Atendido</string>
+    <string name="workshop_prueba_pantalla_vref_titulo" formatted="false">Referência para converter % em V</string>
+    <string name="workshop_prueba_pantalla_vref_valor">%1$s V · %2$s</string>
+    <string name="workshop_prueba_pantalla_cambiar">Alterar</string>
+    <string name="workshop_prueba_pantalla_voz">Orientação por voz</string>
+    <string name="workshop_prueba_pantalla_voz_descripcion">Lê em voz alta cada etapa e a contagem regressiva: suas mãos continuam no acelerador</string>
+
+    <!-- PruebaGuiadaViewModel -->
+    <string name="workshop_prueba_pantalla_guardado_sesion_nueva">Resultado salvo em nova sessão</string>
+    <string name="workshop_prueba_pantalla_no_guardado">Não foi possível salvar o resultado</string>
+    <string name="workshop_prueba_pantalla_error_generico">Algo deu errado</string>
+    <string name="workshop_prueba_pantalla_no_calibra">Sem leitura do adaptador ou com mais de 1 V de diferença: não calibrado</string>
+</resources>

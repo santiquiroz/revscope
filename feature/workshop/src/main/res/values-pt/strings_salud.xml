@@ -1,0 +1,88 @@
+<resources>
+    <string name="workshop_health_check_title">Check-up de saúde</string>
+    <string name="workshop_health_check_export">Exportar CSV</string>
+    <string name="workshop_health_check_share">Compartilhar relatório</string>
+    <string name="workshop_health_check_scanning">Fazendo varredura…</string>
+    <string name="workshop_health_check_scan_now">Verificar agora</string>
+    <string name="workshop_health_check_intro">Com um toque, o RevScope verifica os códigos de falha (DTC), os monitores de prontidão para a sua inspeção veicular, a mistura de combustível, a sonda lambda, a bateria e a temperatura.</string>
+    <string name="workshop_health_check_last">Último check-up: %1$s</string>
+    <string name="workshop_health_check_unavailable_ecu">Indisponível nesta ECU</string>
+
+    <string name="workshop_health_check_connect_adapter">Conecte o adaptador primeiro</string>
+    <string name="workshop_health_check_stage_dtcs">Lendo códigos de falha…</string>
+    <string name="workshop_health_check_stage_readiness">Verificando monitores de prontidão…</string>
+    <string name="workshop_health_check_stage_mixture">Amostrando mistura de combustível e sensores (%1$d s)…</string>
+    <string name="workshop_health_check_stage_odometer">Verificando odômetro…</string>
+    <string name="workshop_health_check_stage_battery">Analisando tendência da bateria…</string>
+    <string name="workshop_health_check_failed">Falha no check-up: %1$s</string>
+    <string name="workshop_health_check_vehicle_fallback">Meu veículo</string>
+
+    <string name="workshop_health_report_title">Check-up de saúde</string>
+    <string name="workshop_health_report_vehicle_date">%1$s · %2$s</string>
+    <string name="workshop_health_report_summary">%1$s · %2$s · %3$s</string>
+    <plurals name="workshop_health_report_ok_count">
+        <item quantity="one">%1$d OK</item>
+        <item quantity="other">%1$d OK</item>
+    </plurals>
+    <plurals name="workshop_health_report_attention_count">
+        <item quantity="one">%1$d atenção</item>
+        <item quantity="other">%1$d atenções</item>
+    </plurals>
+    <plurals name="workshop_health_report_fault_count">
+        <item quantity="one">%1$d falha</item>
+        <item quantity="other">%1$d falhas</item>
+    </plurals>
+    <plurals name="workshop_health_report_more_items">
+        <item quantity="one">… e mais %1$d</item>
+        <item quantity="other">… e mais %1$d</item>
+    </plurals>
+
+    <string name="workshop_health_level_ok">OK</string>
+    <string name="workshop_health_level_attention">Atenção</string>
+    <string name="workshop_health_level_expired">Vencido</string>
+    <string name="workshop_health_level_not_configured">Não configurado</string>
+
+    <string name="workshop_health_dtc_area">DTC</string>
+    <string name="workshop_health_dtc_read_incomplete">Leitura de códigos de falha incompleta</string>
+    <plurals name="workshop_health_dtc_codes_found">
+        <item quantity="one">%1$d código: %2$s</item>
+        <item quantity="other">%1$d códigos: %2$s</item>
+    </plurals>
+    <string name="workshop_health_dtc_open_for_ai">Abra-os em Códigos de falha para ver uma explicação da IA</string>
+    <string name="workshop_health_dtc_link_lost">A conexão foi perdida durante a varredura — execute a verificação novamente</string>
+    <string name="workshop_health_dtc_none">Nenhum código de falha</string>
+    <string name="workshop_health_dtc_memory_clear">A memória de códigos de falha está limpa</string>
+    <string name="workshop_health_dtc_pending_suffix">%1$s (pendente)</string>
+    <string name="workshop_health_dtc_permanent_suffix">%1$s (permanente)</string>
+
+    <string name="workshop_health_odometer_area">Odômetro</string>
+    <string name="workshop_health_odometer_read_unavailable">Leitura indisponível</string>
+    <string name="workshop_health_odometer_read_failed">Não foi possível ler o odômetro — execute a verificação novamente</string>
+    <string name="workshop_health_readiness_area">Prontidão</string>
+    <string name="workshop_health_readiness_unavailable">Prontidão indisponível</string>
+
+    <string name="workshop_health_battery_trend_area">Bateria (tendência)</string>
+    <string name="workshop_health_battery_trend_stable">A carga está estável entre as viagens</string>
+    <string name="workshop_health_battery_trend_declining">A tensão de carga está diminuindo</string>
+    <string name="workshop_health_battery_trend_weak">A carga continua fraca</string>
+
+    <string name="workshop_health_parameter_readiness">Monitores de prontidão</string>
+    <string name="workshop_health_parameter_coolant_temperature">Temperatura do motor</string>
+    <string name="workshop_health_parameter_short_trim_b1">Correção de combustível de curto prazo B1</string>
+    <string name="workshop_health_parameter_long_trim_b1">Correção de combustível de longo prazo B1</string>
+    <string name="workshop_health_parameter_long_trim_b2">Correção de combustível de longo prazo B2</string>
+    <string name="workshop_health_parameter_engine_rpm">RPM do motor</string>
+    <string name="workshop_health_parameter_o2_b1s1">Sonda lambda B1S1</string>
+
+    <string name="workshop_mechanic_chat_back">Voltar</string>
+    <string name="workshop_mechanic_chat_title">Mecânico IA</string>
+    <string name="workshop_mechanic_chat_provider_required">Para conversar com o mecânico IA, configure um provedor em Configurações → Inteligência artificial.</string>
+    <string name="workshop_mechanic_chat_go_to_settings">Ir para Configurações</string>
+    <string name="workshop_mechanic_chat_configure_ai">Configurar IA</string>
+    <string name="workshop_mechanic_chat_empty_hint">Pergunte ao mecânico IA sobre o seu veículo — seus dados atuais já estão prontos.</string>
+    <string name="workshop_mechanic_chat_thinking">Pensando…</string>
+    <string name="workshop_mechanic_chat_question_hint">Escreva sua pergunta…</string>
+    <string name="workshop_mechanic_chat_send">Enviar</string>
+    <string name="workshop_mechanic_chat_error">Não foi possível acessar o provedor de IA — verifique as configurações</string>
+    <string name="workshop_health_level_not_checked">Não verificado</string>
+</resources>

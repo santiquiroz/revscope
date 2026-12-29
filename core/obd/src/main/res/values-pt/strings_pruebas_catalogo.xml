@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ControladorPruebaGuiada: rejections on start -->
+    <string name="obd_catalogo_rechazo_ya_en_curso">Já há um teste guiado em andamento: conclua ou cancele</string>
+    <string name="obd_catalogo_rechazo_captura_activa">Pare primeiro a captura rápida</string>
+    <string name="obd_catalogo_rechazo_no_disponible">O teste “%1$s” ainda não está disponível</string>
+
+    <!-- ControladorPruebaGuiada: capture errors -->
+    <string name="obd_catalogo_error_iniciar_captura">Não foi possível iniciar a captura: %1$s</string>
+    <string name="obd_catalogo_moto_en_movimiento">Moto em movimento (%1$s km/h): faça o teste com a moto parada</string>
+
+    <!-- ControladorPruebaGuiada: end/cancel reasons -->
+    <string name="obd_catalogo_motivo_enlace_perdido">Conexão com o adaptador perdida</string>
+    <string name="obd_catalogo_motivo_captura_detenida_otra">A captura rápida foi interrompida em outra tela ou pelo MCP</string>
+    <string name="obd_catalogo_motivo_captura_detenida">A captura parou: %1$s</string>
+    <string name="obd_catalogo_motivo_usuario">Cancelado pelo usuário</string>
+
+    <!-- ControladorPruebaGuiada: rejected actions -->
+    <string name="obd_catalogo_fallo_sin_prueba_anterior">Não há teste anterior para repetir</string>
+    <string name="obd_catalogo_fallo_paso_graba_solo">Esta etapa grava sozinha: aguarde o fim da contagem regressiva</string>
+    <string name="obd_catalogo_fallo_sin_prueba">Nenhum teste guiado em andamento</string>
+    <string name="obd_catalogo_fallo_sin_captura">A captura do teste não está ativa</string>
+
+    <!-- ControladorPruebaGuiada: voice / UI announcements -->
+    <string name="obd_catalogo_anuncio_sostener">Mantenha por %1$d segundos</string>
+    <string name="obd_catalogo_anuncio_grabando_tiempo">Gravando por %1$d segundos.</string>
+    <string name="obd_catalogo_anuncio_posicionando">Quando estiver na posição, toque em Pronto.</string>
+    <string name="obd_catalogo_anuncio_paso">Etapa %1$d de %2$d. %3$s. %4$s. %5$s</string>
+    <string name="obd_catalogo_anuncio_terminada">Teste concluído. %1$s</string>
+    <string name="obd_catalogo_anuncio_cancelada">Teste cancelado</string>
+    <string name="obd_catalogo_anuncio_fallida">O teste não foi concluído. %1$s</string>
+    <string name="obd_catalogo_error_analizar">Não foi possível analisar o teste</string>
+
+    <!-- CatalogoPruebas: step instructions (TPS sweep) -->
+    <string name="obd_catalogo_paso_tps_cerrado_1_instruccion">Solte o acelerador por completo e não toque nele</string>
+    <string name="obd_catalogo_paso_tps_medio_instruccion">Leve o acelerador até a metade e mantenha firme</string>
+    <string name="obd_catalogo_paso_tps_a_fondo_instruccion">Abra o acelerador totalmente e mantenha</string>
+    <string name="obd_catalogo_paso_tps_cerrado_2_instruccion">Solte o acelerador por completo novamente</string>
+    <string name="obd_catalogo_paso_tps_barrido_lento_instruccion">De fechado a totalmente aberto e de volta, devagar e de forma uniforme</string>
+
+    <!-- CatalogoPruebas: step instructions (idle and return) -->
+    <string name="obd_catalogo_paso_minimo_instruccion">Não toque no acelerador: deixe o motor em marcha lenta</string>
+    <string name="obd_catalogo_paso_retorno_instruccion">Acelere até cerca de 3.000 rpm e solte bruscamente</string>
+
+    <!-- CatalogoPruebas: step instructions (cold start) -->
+    <string name="obd_catalogo_paso_arranque_contacto_instruccion">Ignição ligada, motor desligado: não dê a partida ainda</string>
+    <string name="obd_catalogo_paso_arranque_instruccion">Dê a partida agora, como faz normalmente</string>
+    <string name="obd_catalogo_paso_calentamiento_instruccion">Deixe em marcha lenta sem acelerar; você pode terminar antes de chegar a 60 °C</string>
+
+    <!-- CatalogoPruebas: step instructions (battery and charging) -->
+    <string name="obd_catalogo_paso_bateria_contacto_instruccion">Ignição ligada, motor desligado: não dê a partida ainda</string>
+    <string name="obd_catalogo_paso_bateria_arranque_instruccion">Dê a partida agora, como faz normalmente</string>
+    <string name="obd_catalogo_paso_bateria_minimo_instruccion">Deixe em marcha lenta sem acelerar</string>
+    <string name="obd_catalogo_paso_bateria_rpm_altas_instruccion">Acelere em neutro até cerca de 3.000–4.000 rpm e mantenha</string>
+
+    <!-- CatalogoPruebas: step instructions (MAP vs barometric) -->
+    <string name="obd_catalogo_paso_mapbaro_contacto_instruccion">Ignição ligada, motor desligado: não toque no acelerador</string>
+
+    <!-- CatalogoPruebas: precondition texts not in strings_pruebas_precondicion.xml -->
+    <string name="obd_catalogo_precondicion_tps_motor_apagado_que_hacer">Desligue o motor e deixe a ignição ligada: não é seguro fazer uma varredura de acelerador totalmente aberto com o motor funcionando</string>
+    <string name="obd_catalogo_precondicion_tps_pid_no_disponible_que_hacer">Meça o sinal do TPS com o multímetro (modelo TPS)</string>
+    <string name="obd_catalogo_precondicion_minimo_rpm_no_disponible_que_hacer">Não é possível medir a marcha lenta sem RPM: verifique a conexão com a ECU</string>
+    <string name="obd_catalogo_precondicion_ect_nombre">Temperatura do motor</string>
+    <string name="obd_catalogo_precondicion_arranque_motor_apagado_que_hacer">Desligue o motor e deixe a ignição ligada: o teste começa antes da partida</string>
+    <string name="obd_catalogo_precondicion_ect_no_disponible_que_hacer">Sem ele não é possível acompanhar o aquecimento: meça o sensor com o multímetro (modelo ECT)</string>
+    <string name="obd_catalogo_precondicion_bateria_motor_apagado_que_hacer">Desligue o motor e deixe a ignição ligada: o teste mede a tensão em repouso antes da partida</string>
+    <string name="obd_catalogo_precondicion_mapbaro_motor_apagado_que_hacer">Desligue o motor e deixe a ignição ligada: com o motor funcionando há vácuo e o MAP cai</string>
+    <string name="obd_catalogo_precondicion_mapbaro_pid_no_disponible_que_hacer">Meça o sinal do MAP com o multímetro (modelo MAP)</string>
+</resources>
